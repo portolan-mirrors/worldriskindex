@@ -21,8 +21,8 @@
 ## Computation
 
 1. ceiling: none (rashid 0 errors, 0 warnings)
-2. area grades: lowest A; 6 of 8 areas A
-3. combine: all areas A -> A
+2. area grades: lowest B; 6 of 8 areas A
+3. combine: start at the lowest area grade, B; 6 of the other 7 areas are A (at least five), so raise one step -> A
 4. honesty cap: 0 invented claims, no cap
 5. grade limit: none
 6. A requirements: git, ci, logo met; registry waived (submission) -> A

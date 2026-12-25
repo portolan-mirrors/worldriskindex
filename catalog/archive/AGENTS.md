@@ -19,13 +19,14 @@ GROUP BY ALL
 ORDER BY first;
 ```
 
-Rows whose W, E or V differ from the trend data for the same country and year. The check returns 0 when every stand-alone file was recalculated with the trend data's methodology (the query above shows each file's `methodology`); a nonzero count means the archive holds older calculations:
+Country-years compared with the trend data, and those whose W, E or V differ. A nonzero `differing` count means some stand-alone values differ from the trend data; the query above shows whether the files' `methodology` differs:
 
 ```sql
-SELECT count(*) AS differing_rows
+SELECT count(*) AS compared,
+       count(*) FILTER (WHERE t.W IS DISTINCT FROM a.W OR t.E IS DISTINCT FROM a.E
+                        OR t.V IS DISTINCT FROM a.V) AS differing
 FROM read_parquet('https://data.source.coop/portolan-mirrors/worldriskindex/trend/trend.parquet') t
-JOIN read_parquet('https://data.source.coop/portolan-mirrors/worldriskindex/archive/archive.parquet') a USING (iso3, year)
-WHERE t.W IS DISTINCT FROM a.W OR t.E IS DISTINCT FROM a.E OR t.V IS DISTINCT FROM a.V;
+JOIN read_parquet('https://data.source.coop/portolan-mirrors/worldriskindex/archive/archive.parquet') a USING (iso3, year);
 ```
 
 ## Quirks
