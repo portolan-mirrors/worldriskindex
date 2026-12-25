@@ -1,0 +1,139 @@
+{
+ "schema": "catalog-grader-report/1",
+ "catalog": "/home/ubuntu/worldriskindex-work/grade-tree (local copy of catalog/ at 5c26438, data files copied in at their relative paths)",
+ "repo": "/home/ubuntu/worldriskindex",
+ "grade": "A",
+ "complete": true,
+ "incomplete_reasons": [],
+ "ceiling": {
+  "grade": "none",
+  "reason": "rashid 0.5.2: 0 errors, 0 warnings, 2 infos (PTL-PRO-002)."
+ },
+ "invented_claims": 0,
+ "areas": {
+  "machine-contract": {
+   "grade": "A",
+   "summary": "rashid 0 errors, 0 warnings, 2 infos (PTL-PRO-002; upstream has no STAC). 248 and 252 table:columns all described; join on iso3+year documented with a uniqueness check."
+  },
+  "honesty": {
+   "grade": "B",
+   "summary": "Claims checked against the HDX record, metadata XLSX, WRR 2022/2026 and the data; 0 claim checks failed; counts generated. One hand-written current-release statement (F1)."
+  },
+  "documentation": {
+   "grade": "A",
+   "summary": "README and AGENTS at every level: description, producers, rows, vintage, schema, quick start, known issues, joins, CRS/antimeridian quirk, recipes, related drought mirror, provenance, full indicator dictionary."
+  },
+  "access": {
+   "grade": "A",
+   "summary": "11 blocks (10 SQL, 1 Python) against published URLs all succeed; includes a trend/archive join check and a geopandas recipe."
+  },
+  "visuals": {
+   "grade": "A",
+   "summary": "Both thumbnails viewed and pass; 7 + 3 described step styles with one default each; report classes for W/E/V; distinct default palettes; tiles start at z0."
+  },
+  "organization": {
+   "grade": "A",
+   "summary": "Two single-dataset collections (trend, archive) with short lowercase ids and descriptive titles."
+  },
+  "maintenance": {
+   "grade": "B",
+   "summary": "updated current, via links to the HDX record, email contact, nav links at every level, docs generated from the build report. One link 404 at collection time (F2)."
+  },
+  "concision": {
+   "grade": "A",
+   "summary": "No filler; AGENTS do not repeat extents, licenses or row counts; similarity checks report no near copies."
+  }
+ },
+ "a_requirements": {
+  "met": true,
+  "requirements": {
+   "git": {
+    "met": true,
+    "evidence": "tools/make_catalog.py builds catalog/; vcs and issues links match the remote (/repo/vcs_link_matches_remote)."
+   },
+   "ci": {
+    "met": true,
+    "evidence": "ci.yml runs rashid on pull_request; docs-check.yml runs tests/test_queries.py against the bucket weekly (/repo/ci_checks_docs_on_schedule)."
+   },
+   "logo": {
+    "met": true,
+    "evidence": "_assets/icon.png 64x64 loads; viewed, globe over risk bands reads at small size."
+   },
+   "registry": {
+    "met": true,
+    "evidence": "Waived: registry submission review."
+   }
+  }
+ },
+ "a_plus": {
+  "awarded": false,
+  "requirements": {
+   "rashid-clean": {
+    "met": true,
+    "evidence": "0 errors, 0 warnings."
+   },
+   "candid": {
+    "met": false,
+    "evidence": "Suited and unsuited uses quoted from WRR 2022, gaps and the missing uncertainty named; no linked real applications and no bias mitigations."
+   },
+   "narrative": {
+    "met": true,
+    "evidence": "READMEs describe what the index measures and how it is built."
+   },
+   "experience": {
+    "met": true,
+    "evidence": "Thumbnails pass; styles show W, E, V, S, C, A and change; cross-collection join runs."
+   }
+  }
+ },
+ "computation": [
+  "ceiling: none (rashid 0 errors, 0 warnings)",
+  "area grades: lowest A; 6 of 8 areas A",
+  "combine: all areas A -> A",
+  "honesty cap: 0 invented claims, no cap",
+  "grade limit: none",
+  "A requirements: git, ci, logo met; registry waived (submission) -> A",
+  "A+: candid not met -> A"
+ ],
+ "findings": [
+  {
+   "id": "F1",
+   "area": "honesty",
+   "severity": "minor",
+   "kind": "drift-prone",
+   "where": {
+    "node": "archive",
+    "file": "docs/archive/AGENTS.md",
+    "line": null
+   },
+   "quote": "In the current release every file was recalculated with the same methodology, and the check returns 0:",
+   "fact": "/queries/10",
+   "evidence": "True today (query returns 0, read-me.csv says Revision 2026 for every file), but hand-written and wrong after a release whose archive differs; the weekly docs check would fail rather than the text updating.",
+   "fix": "State the expected result conditionally and point at the methodology query instead of asserting the current release."
+  },
+  {
+   "id": "F2",
+   "area": "maintenance",
+   "severity": "minor",
+   "kind": "broken",
+   "where": {
+    "node": "trend",
+    "file": "docs/trend/README.md",
+    "line": null
+   },
+   "quote": null,
+   "fact": "/links/broken/0",
+   "evidence": "https://github.com/portolan-mirrors/worldriskindex/blob/main/tools/build_data.py returned 404 because the repo had not been pushed when facts were collected.",
+   "fix": "Push the repository before publishing (done; the URL now returns 200)."
+  }
+ ],
+ "checked": {
+  "collections_read": [
+   ".",
+   "trend",
+   "archive"
+  ],
+  "claims_checked": 24,
+  "unverified": []
+ }
+}

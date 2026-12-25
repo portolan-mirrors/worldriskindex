@@ -19,7 +19,7 @@ GROUP BY ALL
 ORDER BY first;
 ```
 
-Rows whose W, E or V differ from the trend data for the same country and year. In the current release every file was recalculated with the same methodology, and the check returns 0:
+Rows whose W, E or V differ from the trend data for the same country and year. The check returns 0 when every stand-alone file was recalculated with the trend data's methodology (the query above shows each file's `methodology`); a nonzero count means the archive holds older calculations:
 
 ```sql
 SELECT count(*) AS differing_rows
