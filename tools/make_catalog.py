@@ -44,8 +44,8 @@ EXT = [SCHEMA,
        "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
        "https://stac-extensions.github.io/scientific/v1.0.0/schema.json"]
 DROUGHT = "https://data.source.coop/portolan-mirrors/global-drought-hazard/catalog.json"
-CITATION = ("Bündnis Entwicklung Hilft / IFHV (2026): WorldRiskReport 2026. Berlin: Bündnis "
-            "Entwicklung Hilft. ISBN 978-3-946785-22-4.")
+CITATION = (f"Bündnis Entwicklung Hilft / IFHV ({wri.EDITION}): WorldRiskReport {wri.EDITION}. "
+            f"Berlin: Bündnis Entwicklung Hilft. ISBN {wri.REPORT_ISBN}.")
 ATTRIBUTION = ("WorldRiskIndex by Bündnis Entwicklung Hilft and the Institute for International "
                "Law of Peace and Armed Conflict (IFHV), Ruhr University Bochum, CC BY 4.0. "
                "Country polygons: Natural Earth")
@@ -306,14 +306,36 @@ KNOWN_ISSUES = {
         "`SI_11_Base`.",
     ],
     "archive": [
-        "In this release every stand-alone file was recalculated with 'Revision 2026' "
-        "(read-me.csv), so the archive matches the trend data value for value; AGENTS.md has "
-        "the check. IFHV states the two can differ, and the files of older methodologies are "
-        "in the separate legacy archive on HDX, not in this collection.",
+        "{methodology}",
         "The index covers latent risk from natural hazards and climate change; conflicts, "
         "wars and pandemics are only partly or not at all considered (HDX record, caveats).",
     ],
 }
+
+
+def archive_methodology(rep: dict) -> str:
+    """The archive's methodology statement, from its read-me.csv and the
+    measured comparison with the trend data."""
+    methods = sorted({m["methodology"] for m in rep["archive"]["readme"].values()})
+    n = rep["archive"]["rows_differing_from_trend"]
+    text = ("In this release every stand-alone file was calculated with "
+            + " or ".join(f"'{m}'" for m in methods) + " (read-me.csv)")
+    if n == 0:
+        text += ", and the archive matches the trend data value for value; AGENTS.md has the check."
+    else:
+        text += f"; {n:,} country-years differ from the trend data."
+    return (text + " IFHV states the two can differ, and the files of older methodologies are "
+            "in the separate legacy archive on HDX, not in this collection.")
+
+
+def check_edition(rep: dict) -> None:
+    """Stop when the data is newer than the report the citation and classes
+    come from (tools/wri.py EDITION)."""
+    if rep["_latest_year"] != wri.EDITION:
+        raise SystemExit(
+            f"the data's latest year is {rep['_latest_year']}, but tools/wri.py describes the "
+            f"WorldRiskReport {wri.EDITION}. Update EDITION, REPORT_URL, REPORT_ISBN and "
+            "REPORT_CLASSES from the new report, then rerun.")
 
 
 def build_collection(cid: str, rep: dict, up: dict, data_dir: Path | None,
@@ -480,7 +502,7 @@ def legend_table(cid: str, rep: dict) -> str:
         labels = class_labels(st, s["breaks"])
         cls = "; ".join(f"{lb}: {n}" for lb, n in zip(labels, s["counts"]))
         title = st["title"].replace("latest year", str(rep[cid]["years"][1]))
-        src = ("WorldRiskReport 2026" if st["breaks"] in wri.REPORT_CLASSES else
+        src = (f"WorldRiskReport {wri.EDITION}" if st["breaks"] in wri.REPORT_CLASSES else
                "quintiles of the data" if st["breaks"] == wri.QUINTILE else "fixed steps")
         out.append(f"| `{st['id']}`{' (default)' if st['default'] else ''} | {title} | "
                    f"`{st['column']}` | {src} | {cls} |")
@@ -522,7 +544,8 @@ def collection_readme(cid: str, coll: dict, rep: dict, up: dict) -> str:
     url = f"{PUBLIC}/{cid}/collection.json"
     data_url = f"{PUBLIC}/{cid}/{cid}.parquet"
     r = rep[cid]
-    known = "\n".join(f"- {k}" for k in KNOWN_ISSUES[cid])
+    known = "\n".join(f"- {k}" for k in KNOWN_ISSUES[cid]).replace(
+        "{methodology}", archive_methodology(rep))
     if cid == "trend":
         dict_section = ("## Indicator dictionary\n\nEvery row of IFHV's [metadata XLSX]("
                         f"{rep['_source']['meta_xlsx']['url']}) (first sheet), as written there. "
@@ -568,7 +591,7 @@ Every column has a description in `table:columns` in [collection.json](collectio
 
 {legend_table(cid, rep)}
 
-The classes of W, E and V are the WorldRiskReport 2026's ([report]({wri.REPORT_2026}), "Overall Risk" classification). IFHV publishes none for S, C and A, so those styles use quintiles of the mapped year.
+The classes of W, E and V are the WorldRiskReport {wri.EDITION}'s ([report]({wri.REPORT_URL}), "Overall Risk" classification). IFHV publishes none for S, C and A, so those styles use quintiles of the mapped year.
 
 {dict_section}
 
@@ -676,6 +699,7 @@ def main() -> None:
         cid, label, path = a.split(":", 2)
         archives[cid] = (label, Path(path))
     rep = json.loads((ROOT / "tools" / "build_report.json").read_text())
+    check_edition(rep)
     up = json.loads((ROOT / "tools" / "upstream.json").read_text())
     colls = [build_collection(cid, rep, up, args.data_dir.resolve() if args.data_dir else None,
                               archives, refresh)

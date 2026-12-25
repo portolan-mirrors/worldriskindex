@@ -54,7 +54,13 @@ Monday with no person or agent involved:
    `version-*` asset), so each earlier edition stays available. Then the new data and the
    metadata are uploaded with the portolan-mirrors org OIDC role, and a separate job commits
    the new metadata.
-3. **New resource**: a resource with a name the mirror does not know fails the run and opens
+3. **New edition**: the citation and the class limits of W, E and V come from the
+   WorldRiskReport of one edition (`EDITION` in [`tools/wri.py`](tools/wri.py)). When the data's
+   latest year moves past it, `tools/make_catalog.py` stops before anything is published and the
+   run opens an issue. A person copies the new report's citation and class limits into
+   `tools/wri.py` and reruns the workflow, which then publishes the edition and archives the
+   previous one. Corrections within an edition publish with no person involved.
+4. **New resource**: a resource with a name the mirror does not know fails the run and opens
    an issue. A person reviews it; nothing is ingested automatically.
 
 A [Docs check](.github/workflows/docs-check.yml) runs every documented query against the bucket

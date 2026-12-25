@@ -31,7 +31,9 @@ rebuild (only when a tracked resource changed, or with --force)
        versions/<previous data sync time>.parquet (never replaced). If the
        bucket already serves the rebuilt rows, an earlier run failed after its
        data upload: the archive it uploaded is verified instead.
-    4. tools/make_catalog.py with the new files, then tools/thumbnail.py if a
+    4. tools/make_catalog.py with the new files (it stops when the data's
+       latest year is newer than tools/wri.py EDITION, so a new edition waits
+       for a person to copy in the new report's citation and class limits), then tools/thumbnail.py if a
        chiitiler server is up (all thumbnails replaced or none).
     5. Stage the files to publish, hard-linked: archives under
        <work>/stage-archive, the changed collections' GeoParquet and PMTiles

@@ -71,12 +71,15 @@ jobs:
 
       # GitHub disables a schedule after 60 days with no repository activity,
       # and a yearly release gives the job nothing to commit for months. Re-enabling the
-      # workflow through the API keeps the schedule alive without a commit.
+      # workflow through the API keeps the schedule alive without a commit. The
+      # docs check has its own schedule and goes quiet the same way.
       - name: Keep the schedule alive
         if: github.event_name == 'schedule'
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh workflow enable sync.yml --repo "${{ github.repository }}"
+        run: |
+          gh workflow enable sync.yml --repo "${{ github.repository }}"
+          gh workflow enable docs-check.yml --repo "${{ github.repository }}"
 
   rebuild:
     needs: probe
@@ -158,7 +161,7 @@ jobs:
       # bucket that already serves the rebuilt file if the archive is there.
       - name: Save the metadata for the commit job and for recovery
         if: steps.sync.outputs.changed == 'true' || steps.sync.outputs.changed == 'metadata'
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: synced-metadata
           path: |
@@ -177,7 +180,7 @@ jobs:
 
       - name: Assume the Source Cooperative write role
         if: steps.sync.outputs.changed == 'true' || steps.sync.outputs.changed == 'metadata'
-        uses: aws-actions/configure-aws-credentials@v4
+        uses: aws-actions/configure-aws-credentials@7474bc4690e29a8392af63c5b98e7449536d5c3a # v4.3.1
         with:
           role-to-assume: arn:aws:iam::939788573396:role/source-coop-portolan-mirrors
           role-session-name: ${{ github.event.repository.name }}-${{ github.run_id }}
@@ -208,7 +211,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
         with:
           name: synced-metadata
 

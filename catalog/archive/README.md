@@ -50,7 +50,7 @@ The columns are the trend collection's. Its [README](../trend/README.md#indicato
 
 ## Known limitations
 
-- In this release every stand-alone file was recalculated with 'Revision 2026' (read-me.csv), so the archive matches the trend data value for value; AGENTS.md has the check. IFHV states the two can differ, and the files of older methodologies are in the separate legacy archive on HDX, not in this collection.
+- In this release every stand-alone file was calculated with 'Revision 2026' (read-me.csv), and the archive matches the trend data value for value; AGENTS.md has the check. IFHV states the two can differ, and the files of older methodologies are in the separate legacy archive on HDX, not in this collection.
 - The index covers latent risk from natural hazards and climate change; conflicts, wars and pandemics are only partly or not at all considered (HDX record, caveats).
 
 ## Provenance

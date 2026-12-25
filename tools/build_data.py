@@ -118,9 +118,14 @@ def valid_zip(path: Path) -> bool:
         return False
 
 
-def download(url: str, dest: Path, fresh: bool) -> Path:
-    """Download url to dest unless a copy is cached and `fresh` is unset."""
-    if dest.exists() and not fresh:
+def download(url: str, dest: Path, fresh: bool, stamp: dict | None = None) -> Path:
+    """Download url to dest. A cached copy is reused only when `fresh` is
+    unset and it was downloaded for the same `stamp` (the HDX resource's url,
+    size and last_modified), so a replaced resource is always fetched again."""
+    side = dest.with_name(dest.name + ".source.json")
+    want = json.dumps(stamp, sort_keys=True) if stamp is not None else None
+    if dest.exists() and not fresh and (stamp is None or
+                                        (side.exists() and side.read_text() == want)):
         return dest
     dest.parent.mkdir(parents=True, exist_ok=True)
     tmp = dest.with_name(dest.name + ".part")
@@ -131,6 +136,10 @@ def download(url: str, dest: Path, fresh: bool) -> Path:
         tmp.unlink()
         raise SystemExit(f"the download of {url} is not a valid zip container")
     tmp.replace(dest)
+    if want is not None:
+        side.write_text(want)
+    else:
+        side.unlink(missing_ok=True)
     return dest
 
 
@@ -428,7 +437,8 @@ def main() -> None:
     for key in wri.BUILD_RESOURCES:
         r = res[key]
         name = Path(urllib.request.urlparse(r["url"]).path).name
-        path = download(r["url"], work / "src" / name, args.fresh)
+        stamp = {k: r.get(k) for k in ("url", "size", "last_modified")}
+        path = download(r["url"], work / "src" / name, args.fresh, stamp)
         src[key] = path
         source[key] = {"url": r["url"], "file": name, "sha256": sha256(path),
                        "size": path.stat().st_size, "last_modified": r.get("last_modified")}

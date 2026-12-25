@@ -69,7 +69,13 @@ REPORT_CLASSES = {
     "E": [0.23, 0.75, 2.14, 8.77],
     "V": [10.10, 15.98, 23.41, 32.90],
 }
-CLASS_EDITION = 2026
+# The WorldRiskReport edition the citation and the W, E and V class limits
+# come from. tools/make_catalog.py stops when the data's latest year differs:
+# a new edition needs a person to update EDITION, REPORT_ISBN, REPORT_URL and
+# REPORT_CLASSES from the new report before anything is published.
+EDITION = 2026
+REPORT_URL = REPORT_2026
+REPORT_ISBN = "978-3-946785-22-4"
 CLASS_NAMES = ["very low", "low", "medium", "high", "very high"]
 QUINTILE = "quintile"
 CHANGE_BREAKS = [-2.0, -0.5, 0.5, 2.0]
@@ -100,14 +106,14 @@ def style(sid, title, column, palette, breaks, description, default=False, kind=
 STYLES = {
     "trend": [
         style("worldriskindex", "WorldRiskIndex, latest year", "W", "risk", "W",
-              "WorldRiskIndex (W) of the latest year in the five classes of the WorldRiskReport "
-              "2026, from very low (pale yellow) to very high (dark red).", default=True),
+              f"WorldRiskIndex (W) of the latest year in the five classes of the WorldRiskReport "
+              f"{EDITION}, from very low (pale yellow) to very high (dark red).", default=True),
         style("exposure", "Exposure, latest year", "E", "blues", "E",
               "Exposure (E) to earthquakes, tsunamis, coastal and riverine floods, cyclones, "
-              "droughts and sea level rise, in the WorldRiskReport 2026 classes."),
+              f"droughts and sea level rise, in the WorldRiskReport {EDITION} classes."),
         style("vulnerability", "Vulnerability, latest year", "V", "purples", "V",
               "Vulnerability (V), the geometric mean of susceptibility, lack of coping "
-              "capacities and lack of adaptive capacities, in the WorldRiskReport 2026 classes."),
+              f"capacities and lack of adaptive capacities, in the WorldRiskReport {EDITION} classes."),
         style("susceptibility", "Susceptibility, latest year", "S", "oranges", QUINTILE,
               "Susceptibility (S) in five quintile classes of the latest year. IFHV publishes "
               "no classes for S; these are this mirror's."),
@@ -128,13 +134,13 @@ STYLES = {
         style("worldriskindex-2000", "WorldRiskIndex 2000 (stand-alone dataset)", "W_2000",
               "magenta", "W",
               "W of the stand-alone 2000 dataset in the five classes of the WorldRiskReport "
-              "2026.", default=True),
+              f"{EDITION}.", default=True),
         style("worldriskindex-2010", "WorldRiskIndex 2010 (stand-alone dataset)", "W_2010",
               "magenta", "W",
-              "W of the stand-alone 2010 dataset in the WorldRiskReport 2026 classes."),
+              f"W of the stand-alone 2010 dataset in the WorldRiskReport {EDITION} classes."),
         style("worldriskindex-2020", "WorldRiskIndex 2020 (stand-alone dataset)", "W_2020",
               "magenta", "W",
-              "W of the stand-alone 2020 dataset in the WorldRiskReport 2026 classes."),
+              f"W of the stand-alone 2020 dataset in the WorldRiskReport {EDITION} classes."),
     ],
 }
 
