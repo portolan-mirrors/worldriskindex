@@ -1,0 +1,108 @@
+{
+ "schema": "catalog-grader-report/1",
+ "catalog": "/home/ubuntu/worldriskindex-work/grade-tree (local copy of catalog/ at 3b0db65, data files copied in at their relative paths)",
+ "repo": "/home/ubuntu/worldriskindex",
+ "grade": "A",
+ "complete": true,
+ "incomplete_reasons": [],
+ "ceiling": {
+  "grade": "none",
+  "reason": "rashid 0.5.2: 0 errors, 0 warnings, 2 infos (PTL-PRO-002)."
+ },
+ "invented_claims": 0,
+ "areas": {
+  "machine-contract": {
+   "grade": "A",
+   "summary": "rashid 0 errors, 0 warnings, 2 infos (PTL-PRO-002; upstream has no STAC). 248 and 252 table:columns all described; join on iso3+year documented with a uniqueness check."
+  },
+  "honesty": {
+   "grade": "A",
+   "summary": "Claims checked against the HDX record, metadata XLSX, WRR 2022/2026 and the data; 0 claim checks failed; counts generated."
+  },
+  "documentation": {
+   "grade": "A",
+   "summary": "README and AGENTS at every level: description, producers, rows, vintage, schema, quick start, known issues, joins, CRS/antimeridian quirk, recipes, related drought mirror, provenance, full indicator dictionary."
+  },
+  "access": {
+   "grade": "A",
+   "summary": "11 blocks (10 SQL, 1 Python) against published URLs all succeed; includes a trend/archive join check and a geopandas recipe."
+  },
+  "visuals": {
+   "grade": "A",
+   "summary": "Both thumbnails viewed and pass; 7 + 3 described step styles with one default each; report classes for W/E/V; distinct default palettes; tiles start at z0."
+  },
+  "organization": {
+   "grade": "A",
+   "summary": "Two single-dataset collections (trend, archive) with short lowercase ids and descriptive titles."
+  },
+  "maintenance": {
+   "grade": "A",
+   "summary": "updated current, via links to the HDX record, email contact, nav links at every level, docs generated from the build report. All links resolve."
+  },
+  "concision": {
+   "grade": "A",
+   "summary": "No filler; AGENTS do not repeat extents, licenses or row counts; similarity checks report no near copies."
+  }
+ },
+ "a_requirements": {
+  "met": true,
+  "requirements": {
+   "git": {
+    "met": true,
+    "evidence": "tools/make_catalog.py builds catalog/; vcs and issues links match the remote (/repo/vcs_link_matches_remote)."
+   },
+   "ci": {
+    "met": true,
+    "evidence": "ci.yml runs rashid on pull_request; docs-check.yml runs tests/test_queries.py against the bucket weekly (/repo/ci_checks_docs_on_schedule)."
+   },
+   "logo": {
+    "met": true,
+    "evidence": "_assets/icon.png 64x64 loads; viewed, globe over risk bands reads at small size."
+   },
+   "registry": {
+    "met": true,
+    "evidence": "Waived: registry submission review."
+   }
+  }
+ },
+ "a_plus": {
+  "awarded": false,
+  "requirements": {
+   "rashid-clean": {
+    "met": true,
+    "evidence": "0 errors, 0 warnings."
+   },
+   "candid": {
+    "met": false,
+    "evidence": "Suited and unsuited uses quoted from WRR 2022, gaps and the missing uncertainty named; no linked real applications and no bias mitigations."
+   },
+   "narrative": {
+    "met": true,
+    "evidence": "READMEs describe what the index measures and how it is built."
+   },
+   "experience": {
+    "met": true,
+    "evidence": "Thumbnails pass; styles show W, E, V, S, C, A and change; cross-collection join runs."
+   }
+  }
+ },
+ "computation": [
+  "ceiling: none (rashid 0 errors, 0 warnings)",
+  "area grades: lowest A; 8 of 8 areas A",
+  "combine: start at the lowest area grade, A; all areas A -> A",
+  "honesty cap: 0 invented claims, no cap",
+  "grade limit: none",
+  "A requirements: git, ci, logo met; registry waived (submission) -> A",
+  "A+: candid not met -> A"
+ ],
+ "findings": [],
+ "checked": {
+  "collections_read": [
+   ".",
+   "trend",
+   "archive"
+  ],
+  "claims_checked": 24,
+  "unverified": []
+ }
+}
