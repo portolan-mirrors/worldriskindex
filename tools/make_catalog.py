@@ -335,7 +335,9 @@ def check_edition(rep: dict) -> None:
         raise SystemExit(
             f"the data's latest year is {rep['_latest_year']}, but tools/wri.py describes the "
             f"WorldRiskReport {wri.EDITION}. Update EDITION, REPORT_URL, REPORT_ISBN and "
-            "REPORT_CLASSES from the new report, then rerun.")
+            "REPORT_CLASSES in tools/wri.py from the new report, and the edition named in "
+            "catalog/AGENTS.md. Merge that to main, then start a new Sync run "
+            "(workflow_dispatch); re-running the failed run uses the old commit.")
 
 
 def build_collection(cid: str, rep: dict, up: dict, data_dir: Path | None,
@@ -661,7 +663,17 @@ License: [CC BY 4.0]({wri.LICENSE_URL}), as the producers state on the [WorldRis
 
 {desc}
 
-The WorldRiskIndex is part of the WorldRiskReport, published every year by Bündnis Entwicklung Hilft and IFHV. Humanitarian agencies, donors and journalists use it to compare countries. This mirror covers {y0} to {y1}.
+The WorldRiskIndex is part of the WorldRiskReport, published every year by Bündnis Entwicklung Hilft and IFHV. This mirror covers {y0} to {y1}.
+
+## Uses and limits
+
+Quoted from the method chapter of the [WorldRiskReport 2022]({wri.REPORT_2022}) and the [HDX record]({wri.DATASET_PAGE}):
+
+- **Suited to:** "At the global level, risk analyses provide opportunities for comparison and an overview of the distribution of global disaster risks. They are particularly useful for strategic decision-making at the program level of humanitarian organizations and in lobbying and advocacy work."
+- **Not suited to project planning:** "global risk analyses can rarely be used at project level. Moreover, local perceptions and assessments of disaster risks are not taken into account due to methodological limitations."
+- **Not a measure of conflict, war or pandemic risk:** "A transfer of the WorldRiskIndex results to these areas is therefore not possible, or only possible to a limited degree."
+- **Known gaps:** infrastructure, social networks and material security "could not be included in the calculation despite their practical relevance due to a lack of data availability". Missing indicator values are imputed, and the newest year often carries the last available value of an indicator ("the data values of 2018 were taken as the latest data value, unless more recent data was available", 2022 model).
+- **Uncertainty:** IFHV publishes no uncertainty or confidence range for the scores. Compare countries by class or rank rather than by small score differences.
 
 ## Collections
 

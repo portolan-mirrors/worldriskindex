@@ -29,9 +29,9 @@ The data is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4
 producers state on the [WorldRiskReport page](https://weltrisikobericht.de/worldriskreport/):
 "The data of the WorldRiskIndex by Bündnis Entwicklung Hilft and Institute of International
 Law of Peace and Armed Conflict is licensed under a Creative Commons Attribution 4.0
-International license (CC BY 4.0)." HDX lists the record as "cc-by" without a version. Cite:
-
-> Bündnis Entwicklung Hilft / IFHV (2026): WorldRiskReport 2026. Berlin: Bündnis Entwicklung Hilft.
+International license (CC BY 4.0)." HDX lists the record as "cc-by" without a version. Cite the
+WorldRiskReport of the edition mirrored, as given in the
+[catalog README](catalog/README.md#citation).
 
 The country polygons are [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/)
 1:50m admin 0 countries v5.1.2, in the public domain. The code in this repository is under the
@@ -58,8 +58,9 @@ Monday with no person or agent involved:
    WorldRiskReport of one edition (`EDITION` in [`tools/wri.py`](tools/wri.py)). When the data's
    latest year moves past it, `tools/make_catalog.py` stops before anything is published and the
    run opens an issue. A person copies the new report's citation and class limits into
-   `tools/wri.py` and reruns the workflow, which then publishes the edition and archives the
-   previous one. Corrections within an edition publish with no person involved.
+   `tools/wri.py`, updates the edition named in `catalog/AGENTS.md`, merges that to `main` and
+   starts a new Sync run (workflow_dispatch; re-running the failed run would use the old
+   commit). That run publishes the edition and archives the previous one. Corrections within an edition publish with no person involved.
 4. **New resource**: a resource with a name the mirror does not know fails the run and opens
    an issue. A person reviews it; nothing is ingested automatically.
 

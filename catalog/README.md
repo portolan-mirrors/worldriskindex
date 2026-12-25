@@ -6,7 +6,17 @@ License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), as the produ
 
 Mirror of the WorldRiskIndex of [Bündnis Entwicklung Hilft](https://weltrisikobericht.de/worldriskreport/) and [IFHV](https://www.ifhv.de/publications/world-risk-report), Ruhr University Bochum: a disaster risk score for 193 countries from exposure to natural hazards and societal vulnerability, with every component and indicator. The trend data and the archive of stand-alone yearly datasets, joined to Natural Earth country polygons, as GeoParquet with PMTiles and map styles. Converted from the [HDX record](https://data.humdata.org/dataset/worldriskindex) with values unchanged, under CC BY 4.0. Start with the [agent guide](AGENTS.md).
 
-The WorldRiskIndex is part of the WorldRiskReport, published every year by Bündnis Entwicklung Hilft and IFHV. Humanitarian agencies, donors and journalists use it to compare countries. This mirror covers 2000 to 2026.
+The WorldRiskIndex is part of the WorldRiskReport, published every year by Bündnis Entwicklung Hilft and IFHV. This mirror covers 2000 to 2026.
+
+## Uses and limits
+
+Quoted from the method chapter of the [WorldRiskReport 2022](https://weltrisikobericht.de/download/2952/) and the [HDX record](https://data.humdata.org/dataset/worldriskindex):
+
+- **Suited to:** "At the global level, risk analyses provide opportunities for comparison and an overview of the distribution of global disaster risks. They are particularly useful for strategic decision-making at the program level of humanitarian organizations and in lobbying and advocacy work."
+- **Not suited to project planning:** "global risk analyses can rarely be used at project level. Moreover, local perceptions and assessments of disaster risks are not taken into account due to methodological limitations."
+- **Not a measure of conflict, war or pandemic risk:** "A transfer of the WorldRiskIndex results to these areas is therefore not possible, or only possible to a limited degree."
+- **Known gaps:** infrastructure, social networks and material security "could not be included in the calculation despite their practical relevance due to a lack of data availability". Missing indicator values are imputed, and the newest year often carries the last available value of an indicator ("the data values of 2018 were taken as the latest data value, unless more recent data was available", 2022 model).
+- **Uncertainty:** IFHV publishes no uncertainty or confidence range for the scores. Compare countries by class or rank rather than by small score differences.
 
 ## Collections
 

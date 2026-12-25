@@ -72,7 +72,8 @@ REPORT_CLASSES = {
 # The WorldRiskReport edition the citation and the W, E and V class limits
 # come from. tools/make_catalog.py stops when the data's latest year differs:
 # a new edition needs a person to update EDITION, REPORT_ISBN, REPORT_URL and
-# REPORT_CLASSES from the new report before anything is published.
+# REPORT_CLASSES from the new report, and the edition named in
+# catalog/AGENTS.md, before anything is published (see README.md).
 EDITION = 2026
 REPORT_URL = REPORT_2026
 REPORT_ISBN = "978-3-946785-22-4"
