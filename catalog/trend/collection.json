@@ -198,8 +198,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 272045,
-      "file:checksum": "12200ac5b8e15f11f1b84474d3e389aa96ef52e0407c7b782f42119cc27d290bb2da"
+      "file:size": 256524,
+      "file:checksum": "1220e6d91e6c2f0819fd21b385ea76079d4a088d1f45c701fe3e7beb3648387b4ebc"
     },
     "source": {
       "href": "https://data.humdata.org/dataset/1efb6ee7-051a-440f-a2cf-e652fecccf73/resource/3a2320fa-41b4-4dda-a847-3f397d865378/download/worldriskindex-trend.csv",
