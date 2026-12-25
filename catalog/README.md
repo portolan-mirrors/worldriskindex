@@ -16,7 +16,8 @@ Quoted from the method chapter of the [WorldRiskReport 2022](https://weltrisikob
 - **Not suited to project planning:** "global risk analyses can rarely be used at project level. Moreover, local perceptions and assessments of disaster risks are not taken into account due to methodological limitations."
 - **Not a measure of conflict, war or pandemic risk:** "A transfer of the WorldRiskIndex results to these areas is therefore not possible, or only possible to a limited degree."
 - **Known gaps:** infrastructure, social networks and material security "could not be included in the calculation despite their practical relevance due to a lack of data availability". Missing indicator values are imputed, and the newest year often carries the last available value of an indicator ("the data values of 2018 were taken as the latest data value, unless more recent data was available", 2022 model).
-- **Uncertainty:** IFHV publishes no uncertainty or confidence range for the scores. Compare countries by class or rank rather than by small score differences.
+
+A note from this mirror, not from IFHV: the producers publish no uncertainty or confidence range for the scores, so a small score difference, and the rank order it creates between neighbouring countries, may not be meaningful. Comparing classes is the safer reading.
 
 ## Collections
 

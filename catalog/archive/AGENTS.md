@@ -30,7 +30,7 @@ WHERE t.W IS DISTINCT FROM a.W OR t.E IS DISTINCT FROM a.E OR t.V IS DISTINCT FR
 
 ## Quirks
 
-- **`publication_date` is text as IFHV writes it** ("23th September 2026"), not a date type.
+- **`publication_date` is text as IFHV writes it** (day, month name and year, with ordinals such as "23th"), not a date type.
 - **`year` comes from the file name.** The stand-alone CSVs have no year column.
 - **Older models are not here.** HDX's "WorldRiskIndex Legacy Data Archive" holds the 2011-2021 and 2022-2025 models and "is no longer maintained or updated"; this mirror does not convert it.
 - **The map tiles hold W of every year** as `W_<year>`; the styles show 2000, 2010 and 2020.

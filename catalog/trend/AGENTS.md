@@ -57,5 +57,5 @@ ORDER BY iso3;
 ```
 
 - **The dictionary lists `SI_11a` to `SI_11d`**, but the file has only the domain `SI_11` (`SI_11_Norm`, `SI_11_Base`).
-- **`Latest Year` in the dictionary is the newest data year of each source indicator**, not the index year. Socio-economic indicators lag (for example `SI_01a`, life expectancy, has latest year 2023 in the 2026 release); IFHV imputes missing years ("an algorithm that allows efficient estimation of missing values", WorldRiskReport 2022).
+- **`Latest Year` in the dictionary is the newest data year of each source indicator**, not the index year. Many socio-economic indicators lag the index year (the dictionary's `Latest Year` column in the [README](README.md#indicator-dictionary) gives each one's newest data year); IFHV imputes missing years ("an algorithm that allows efficient estimation of missing values", WorldRiskReport 2022).
 - **The map tiles hold only the latest year** (W, E, V, S, C, A and `W_change_2000`). Query the GeoParquet for other years and for the indicators.
