@@ -1,0 +1,1559 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/scientific/v1.0.0/schema.json"
+  ],
+  "id": "trend",
+  "title": "WorldRiskIndex trend data (longitudinal)",
+  "description": "The longitudinal WorldRiskIndex dataset of [Bündnis Entwicklung Hilft](https://weltrisikobericht.de/worldriskreport/) and [IFHV](https://www.ifhv.de/publications/world-risk-report): the index (W), exposure (E), vulnerability (V) and every component, domain and indicator behind them, recalculated for all years with the current methodology. IFHV revises it every year and says only this dataset should be used for trend analyses. One row per country and year (2000-2026), joined to [Natural Earth](https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/) country polygons, as GeoParquet with a PMTiles copy for maps. Values are copied unchanged from IFHV's CSV on the [Humanitarian Data Exchange](https://data.humdata.org/dataset/worldriskindex). Read the [agent guide](AGENTS.md) before you query.",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "WorldRiskIndex",
+    "WorldRiskReport",
+    "disaster risk",
+    "exposure",
+    "vulnerability",
+    "natural hazards",
+    "climate change",
+    "country",
+    "global",
+    "IFHV",
+    "Bündnis Entwicklung Hilft",
+    "license:open",
+    "trend",
+    "longitudinal",
+    "time series"
+  ],
+  "providers": [
+    {
+      "name": "Bündnis Entwicklung Hilft",
+      "description": "Publishes the WorldRiskReport, with the WorldRiskIndex, every year since 2011.",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://weltrisikobericht.de/worldriskreport/"
+    },
+    {
+      "name": "Institute for International Law of Peace and Armed Conflict (IFHV), Ruhr University Bochum",
+      "description": "Has developed and calculated the WorldRiskIndex since 2018 and uploads the data to the Humanitarian Data Exchange.",
+      "roles": [
+        "producer",
+        "licensor",
+        "processor"
+      ],
+      "url": "https://www.ifhv.de/publications/world-risk-report"
+    },
+    {
+      "name": "Portolan Mirrors",
+      "description": "Joins the WorldRiskIndex tables to Natural Earth country polygons, converts them to GeoParquet and PMTiles, writes the documentation and map styles, and hosts the mirror on Source Cooperative. Values are copied unchanged; see the processing notes.",
+      "roles": [
+        "processor",
+        "host"
+      ],
+      "url": "https://github.com/portolan-mirrors/worldriskindex",
+      "email": "nissim@radiant.earth"
+    }
+  ],
+  "attribution": "WorldRiskIndex by Bündnis Entwicklung Hilft and the Institute for International Law of Peace and Armed Conflict (IFHV), Ruhr University Bochum, CC BY 4.0. Country polygons: Natural Earth",
+  "sci:citation": "Bündnis Entwicklung Hilft / IFHV (2026): WorldRiskReport 2026. Berlin: Bündnis Entwicklung Hilft. ISBN 978-3-946785-22-4.",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -180.0,
+          -55.891699,
+          180.0,
+          83.116113
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2000-01-01T00:00:00Z",
+          "2026-12-31T23:59:59Z"
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-25T04:53:40Z",
+  "worldrisk:source_updated": "2026-09-23T06:06:56.496053",
+  "assets": {
+    "data": {
+      "href": "./trend.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "WorldRiskIndex trend data (longitudinal), GeoParquet (country polygons, all columns)",
+      "description": "Every column of IFHV's table, one row per country and year, joined to Natural Earth country polygons. Hilbert-ordered, with a bbox covering column.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 3670569,
+      "file:checksum": "1220dd4884a42a060e871389d0b34faf88aff7b8c8359a171608e3251d3e4433a497",
+      "table:primary_geometry": "geometry",
+      "table:row_count": 5211
+    },
+    "pmtiles": {
+      "href": "./trend.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "WorldRiskIndex trend data (longitudinal), PMTiles (layer: trend)",
+      "description": "Vector tiles, zoom 0 to 6, one feature per country. Values of 2026, plus `W_change_2000` (W in 2026 minus W in 2000). Columns: `iso3`, `country`, `year`, `W`, `E`, `V`, `S`, `C`, `A`, `W_change_2000`. Query the GeoParquet for the rest.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 1467631,
+      "file:checksum": "12204571655dbb62bb4afef8c2b99b861d8ebea381b5294891318fd257e24d32fe27",
+      "pmtiles:layers": [
+        "trend"
+      ]
+    },
+    "style-worldriskindex": {
+      "href": "./styles/worldriskindex.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "WorldRiskIndex, 2026",
+      "description": "WorldRiskIndex (W) of the latest year in the five classes of the WorldRiskReport 2026, from very low (pale yellow) to very high (dark red).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 1319,
+      "file:checksum": "12208d722e8cc8b26855ab438e95ab6c3914b862cfef4c1b68a30e11e036a5d2382b"
+    },
+    "style-exposure": {
+      "href": "./styles/exposure.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Exposure, 2026",
+      "description": "Exposure (E) to earthquakes, tsunamis, coastal and riverine floods, cyclones, droughts and sea level rise, in the WorldRiskReport 2026 classes.",
+      "roles": [
+        "style"
+      ],
+      "file:size": 1304,
+      "file:checksum": "1220628bdc1e7f75612158cdd57c8b75499e0ed0b962e22731e4b18286cb4d39ed7b"
+    },
+    "style-vulnerability": {
+      "href": "./styles/vulnerability.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Vulnerability, 2026",
+      "description": "Vulnerability (V), the geometric mean of susceptibility, lack of coping capacities and lack of adaptive capacities, in the WorldRiskReport 2026 classes.",
+      "roles": [
+        "style"
+      ],
+      "file:size": 1330,
+      "file:checksum": "1220c12929d8dd49ae87b9b43e38a37676c2181ecf6f08b676147268d0f39ddcb156"
+    },
+    "style-susceptibility": {
+      "href": "./styles/susceptibility.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Susceptibility, 2026",
+      "description": "Susceptibility (S) in five quintile classes of the latest year. IFHV publishes no classes for S; these are this mirror's.",
+      "roles": [
+        "style"
+      ],
+      "file:size": 1303,
+      "file:checksum": "1220022a7c2972446c7556b9ed293532e17b2b24ea800a9d63e3db41beb0e7570286"
+    },
+    "style-lack-of-coping-capacities": {
+      "href": "./styles/lack-of-coping-capacities.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Lack of coping capacities, 2026",
+      "description": "Lack of coping capacities (C) in five quintile classes of the latest year. IFHV publishes no classes for C; these are this mirror's.",
+      "roles": [
+        "style"
+      ],
+      "file:size": 1346,
+      "file:checksum": "1220bf7307ccf047b2af4aebdca8e578f595f131defeb8e245f1b7d5197cc54f1940"
+    },
+    "style-lack-of-adaptive-capacities": {
+      "href": "./styles/lack-of-adaptive-capacities.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Lack of adaptive capacities, 2026",
+      "description": "Lack of adaptive capacities (A) in five quintile classes of the latest year. IFHV publishes no classes for A; these are this mirror's.",
+      "roles": [
+        "style"
+      ],
+      "file:size": 1356,
+      "file:checksum": "1220d59591e4fa0c9464c846bc133304ac53fbcdfa2539527c35bffd73e28c9a50e5"
+    },
+    "style-change-since-2000": {
+      "href": "./styles/change-since-2000.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Change in the WorldRiskIndex since 2000",
+      "description": "Latest-year W minus the 2000 W of the same longitudinal series, in index points. Teal: risk fell, red: risk rose.",
+      "roles": [
+        "style"
+      ],
+      "file:size": 1320,
+      "file:checksum": "1220bfd43c1f1cb6d7cfc8348138ee200815805afb17fdc6096c9b1180c1adb1b029"
+    },
+    "thumbnail": {
+      "href": "./thumbnail.png",
+      "type": "image/png",
+      "title": "WorldRiskIndex trend data (longitudinal): default style over a light basemap",
+      "description": "Whole-world render of the default style.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 272045,
+      "file:checksum": "12200ac5b8e15f11f1b84474d3e389aa96ef52e0407c7b782f42119cc27d290bb2da"
+    },
+    "source": {
+      "href": "https://data.humdata.org/dataset/1efb6ee7-051a-440f-a2cf-e652fecccf73/resource/3a2320fa-41b4-4dda-a847-3f397d865378/download/worldriskindex-trend.csv",
+      "type": "text/csv",
+      "title": "WorldRiskIndex Trend Data CSV (HDX resource)",
+      "description": "The longitudinal CSV this collection was converted from, on HDX.",
+      "roles": [
+        "source"
+      ],
+      "file:size": 7388728,
+      "file:checksum": "1220750cabad9ddbd01365b9eaf030d6ccaa8ca39ce0152b50669d90038185867880"
+    },
+    "indicator-metadata": {
+      "href": "https://data.humdata.org/dataset/1efb6ee7-051a-440f-a2cf-e652fecccf73/resource/6aca2f09-ab01-4ff7-a17d-8cac9686cbba/download/worldriskindex-meta.xlsx",
+      "type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "title": "WorldRiskIndex Meta Data (XLSX, IFHV)",
+      "description": "IFHV's indicator dictionary: code, name, type, unit, latest year, data provider and calculation of every element of the index, plus the imputation variables.",
+      "roles": [
+        "metadata"
+      ],
+      "file:size": 41637,
+      "file:checksum": "1220b6693a6f1623dda8f673b10ac7d9b6e6f8dd047bce8e4dc10306c5d6229581d0"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "WorldRiskIndex"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "WorldRiskIndex"
+    },
+    {
+      "rel": "self",
+      "href": "https://data.source.coop/portolan-mirrors/worldriskindex/trend/collection.json",
+      "type": "application/json",
+      "title": "WorldRiskIndex trend data (longitudinal)"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Collection README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Collection agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://data.humdata.org/dataset/worldriskindex",
+      "type": "text/html",
+      "title": "WorldRiskIndex on the Humanitarian Data Exchange (original source)"
+    },
+    {
+      "rel": "license",
+      "href": "https://creativecommons.org/licenses/by/4.0/",
+      "type": "text/html",
+      "title": "Creative Commons Attribution 4.0 International (CC BY 4.0)"
+    },
+    {
+      "rel": "license",
+      "href": "https://weltrisikobericht.de/worldriskreport/",
+      "type": "text/html",
+      "title": "WorldRiskReport downloads page with the producers' CC BY 4.0 statement"
+    },
+    {
+      "rel": "related",
+      "href": "https://data.source.coop/portolan-mirrors/global-drought-hazard/catalog.json",
+      "type": "application/json",
+      "title": "Global Drought Hazard (IFHV), the source of the drought exposure indicators EI_06a to EI_06f"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./trend.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "WorldRiskIndex trend data (longitudinal), PMTiles (layer: trend)",
+      "pmtiles:layers": [
+        "trend"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/worldriskindex/trend/collection.json",
+      "type": "text/html",
+      "title": "WorldRiskIndex trend data (longitudinal) in the Portolan data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/portolan-mirrors/worldriskindex",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/portolan-mirrors/worldriskindex/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/portolan-mirrors/worldriskindex",
+      "type": "text/html",
+      "title": "Hosting page on Source Cooperative"
+    }
+  ],
+  "table:row_count": 5211,
+  "table:columns": [
+    {
+      "name": "country",
+      "type": "string",
+      "description": "Source column `WRI.Country`, renamed. Country name as IFHV writes it (the dictionary's `Country`, from the UN Statistics Division M49 list)."
+    },
+    {
+      "name": "iso3",
+      "type": "string",
+      "description": "Source column `ISO3.Code`, renamed. ISO 3166-1 alpha-3 country code; the key to the Natural Earth polygons and between the two collections."
+    },
+    {
+      "name": "year",
+      "type": "int64",
+      "description": "Source column `Year`, renamed. The year the values describe."
+    },
+    {
+      "name": "W",
+      "type": "float64",
+      "description": "WorldRiskIndex (index `W`). Score from 0 to 100, higher is worse. Geometric Mean of E And V."
+    },
+    {
+      "name": "E",
+      "type": "float64",
+      "description": "Exposition (sphere `E`). Score from 0 to 100, higher is worse. Geometric Mean Of EI_01, EI_02, EI_03, EI_04, EI_05, EI_06 And EI_07."
+    },
+    {
+      "name": "V",
+      "type": "float64",
+      "description": "Vulnerability (sphere `V`). Score from 0 to 100, higher is worse. Geometric Mean Of S, C And A."
+    },
+    {
+      "name": "S",
+      "type": "float64",
+      "description": "Susceptibility (dimension `S`). Score from 0 to 100, higher is worse. Geometric Mean Of S_01, S_02, S_03, S_04 And S_05."
+    },
+    {
+      "name": "C",
+      "type": "float64",
+      "description": "Lack Of Coping Capacities (dimension `C`). Score from 0 to 100, higher is worse. Geometric Mean Of C_01, C_02 And C_03."
+    },
+    {
+      "name": "A",
+      "type": "float64",
+      "description": "Lack Of Adaptive Capacities (dimension `A`). Score from 0 to 100, higher is worse. Geometric Mean Of A_01, A_02 And A_03."
+    },
+    {
+      "name": "S_01",
+      "type": "float64",
+      "description": "Socio-Economic Development (component `S_01`). Score from 0 to 100, higher is worse. Geometric Mean Of SI_01, SI_02, SI_03 And SI_04."
+    },
+    {
+      "name": "S_02",
+      "type": "float64",
+      "description": "Socio-Economic Deprivation (component `S_02`). Score from 0 to 100, higher is worse. Geometric Mean Of SI_05, SI_06, SI_07 And SI_08."
+    },
+    {
+      "name": "S_03",
+      "type": "float64",
+      "description": "Societal Disparities (component `S_03`). Score from 0 to 100, higher is worse. Geometric Mean Of SI_09, SI_10 And SI_11."
+    },
+    {
+      "name": "S_04",
+      "type": "float64",
+      "description": "Vulnerable Populations Due To Violence, Conflicts And Disaster (component `S_04`). Score from 0 to 100, higher is worse. Geometric Mean Of SI_12, SI_13 And SI_14."
+    },
+    {
+      "name": "S_05",
+      "type": "float64",
+      "description": "Vulnerable Populations Due To Diseases And Epidemics (component `S_05`). Score from 0 to 100, higher is worse. Geometric Mean Of SI_15a, SI_15b, SI_15c And SI_15d."
+    },
+    {
+      "name": "C_01",
+      "type": "float64",
+      "description": "Recent Societal Shocks (component `C_01`). Score from 0 to 100, higher is worse. Geometric Mean Of CI_01 And CI_02."
+    },
+    {
+      "name": "C_02",
+      "type": "float64",
+      "description": "State And Government (component `C_02`). Score from 0 to 100, higher is worse. Geometric Mean Of CI_03 And CI_04."
+    },
+    {
+      "name": "C_03",
+      "type": "float64",
+      "description": "Health Care Capacities (component `C_03`). Score from 0 to 100, higher is worse. Geometric Mean Of CI_05, CI_06 And CI_07."
+    },
+    {
+      "name": "A_01",
+      "type": "float64",
+      "description": "Research And Educaction (component `A_01`). Score from 0 to 100, higher is worse. Geometric Mean Of AI_01 And AI_02."
+    },
+    {
+      "name": "A_02",
+      "type": "float64",
+      "description": "Long-Term Health And Deprivation Effects (component `A_02`). Score from 0 to 100, higher is worse. Gemetric Mean OF AI_03 And AI_04."
+    },
+    {
+      "name": "A_03",
+      "type": "float64",
+      "description": "Investment Capacities (component `A_03`). Score from 0 to 100, higher is worse. Geometric Mean Of AI_05a And AI_05b."
+    },
+    {
+      "name": "EI_01a_Norm",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Strong Intensity (Peak Ground Acceleration 0.1 g Or Higher) (indicator `EI_01a`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`EI_01a_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "EI_01b_Norm",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Strong Intensity (Peak Ground Acceleration 0.1 g Or Higher) (indicator `EI_01b`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`EI_01b_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "EI_01c_Norm",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Severe Intensity (Peak Ground Acceleration 0.2 g Or Higher) (indicator `EI_01c`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`EI_01c_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "EI_01d_Norm",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Severe Intensity (Peak Ground Acceleration 0.2 g Or Higher) (indicator `EI_01d`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`EI_01d_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "EI_01e_Norm",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Extreme Intensity (Peak Ground Acceleration 0.4 g Or Higher) (indicator `EI_01e`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`EI_01e_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "EI_01f_Norm",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Extreme Intensity (Peak Ground Acceleration 0.4 g Or Higher) (indicator `EI_01f`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`EI_01f_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "EI_02a_Norm",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Strong Intensity (Coastal Run-Up Height 1.0 m Or Higher) (indicator `EI_02a`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`EI_02a_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "EI_02b_Norm",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Strong Intensity (Coastal Run-Up Height 1.0 m Or Higher) (indicator `EI_02b`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`EI_02b_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "EI_02c_Norm",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Severe Intensity (Coastal Run-Up Height 3.0 m Or Higher) (indicator `EI_02c`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`EI_02c_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "EI_02d_Norm",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Severe Intensity (Coastal Run-Up Height 3.0 m Or Higher) (indicator `EI_02d`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`EI_02d_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "EI_02e_Norm",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Extreme Intensity (Coastal Run-Up Height 5.0 m Or Higher) (indicator `EI_02e`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`EI_02e_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "EI_02f_Norm",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Extreme Intensity (Coastal Run-Up Height 5.0 m Or Higher) (indicator `EI_02f`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`EI_02f_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "EI_03a_Norm",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Strong Intensity (Inundation Height 0.5 m Or Higher) (indicator `EI_03a`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`EI_03a_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "EI_03b_Norm",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Strong Intensity (Inundation Height 0.5 m Or Higher) (indicator `EI_03b`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`EI_03b_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "EI_03c_Norm",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Severe Intensity (Inundation Height 1.0 m Or Higher) (indicator `EI_03c`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`EI_03c_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "EI_03d_Norm",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Severe Intensity (Inundation Height 1.0 m Or Higher) (indicator `EI_03d`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`EI_03d_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "EI_03e_Norm",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Extreme Intensity (Inundation Height 2.0 m Or Higher) (indicator `EI_03e`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`EI_03e_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "EI_03f_Norm",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Extreme Intensity (Inundation Height 2.0 m Or Higher) (indicator `EI_03f`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`EI_03f_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "EI_04a_Norm",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Strong Intensity (Inundation Height 0.5 m Or Higher) (indicator `EI_04a`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`EI_04a_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "EI_04b_Norm",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Strong Intensity (Inundation Height 0.5 m Or Higher) (indicator `EI_04b`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`EI_04b_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "EI_04c_Norm",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Severe Intensity (Inundation Height 1.0 m Or Higher) (indicator `EI_04c`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`EI_04c_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "EI_04d_Norm",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Severe Intensity (Inundation Height 1.0 m Or Higher) (indicator `EI_04d`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`EI_04d_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "EI_04e_Norm",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Extreme Intensity (Inundation Height 2.0 m Or Higher) (indicator `EI_04e`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`EI_04e_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "EI_04f_Norm",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Extreme Intensity (Inundation Height 2.0 m Or Higher) (indicator `EI_04f`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`EI_04f_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "EI_05a_Norm",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Strong Intensity (Sustained Speeds 119 km/h Or Higher) (indicator `EI_05a`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`EI_05a_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "EI_05b_Norm",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Strong Intensity (Sustained Speeds 119 km/h Or Higher) (indicator `EI_05b`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`EI_05b_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "EI_05c_Norm",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Severe Intensity (Sustained Speeds 154 km/h Or Higher) (indicator `EI_05c`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`EI_05c_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "EI_05d_Norm",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Severe Intensity (Sustained Speeds 154 km/h Or Higher) (indicator `EI_05d`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`EI_05d_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "EI_05e_Norm",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Extreme Intensity (Sustained Speeds 178 km/h Or Higher) (indicator `EI_05e`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`EI_05e_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "EI_05f_Norm",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Extreme Intensity (Sustained Speeds 178 km/h Or Higher) (indicator `EI_05f`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`EI_05f_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "EI_06a_Norm",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Strong Intensity (6-Month SPEI 2.0 Or Higher) (indicator `EI_06a`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`EI_06a_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "EI_06b_Norm",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Strong Intensity (6-Month SPEI 2.0 Or Higher) (indicator `EI_06b`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`EI_06b_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "EI_06c_Norm",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Severe Intensity (6-Month SPEI 2.5 Or Higher) (indicator `EI_06c`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`EI_06c_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "EI_06d_Norm",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Severe Intensity (6-Month SPEI 2.5 Or Higher) (indicator `EI_06d`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`EI_06d_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "EI_06e_Norm",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Extreme Intensity (6-Month SPEI 3.0 Or Higher) (indicator `EI_06e`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`EI_06e_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "EI_06f_Norm",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Extreme Intensity (6-Month SPEI 3.0 Or Higher) (indicator `EI_06f`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`EI_06f_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "EI_07a_Norm",
+      "type": "float64",
+      "description": "Potentially Exposed Population To Projected Sea Level Rise (Inundation Height Up To 1.0 m) (indicator `EI_07a`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`EI_07a_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "EI_07b_Norm",
+      "type": "float64",
+      "description": "Potentially Exposed Population To Projected Sea Level Rise (Inundation Height Up To 1.0 m) (indicator `EI_07b`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`EI_07b_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "EI_01_Norm",
+      "type": "float64",
+      "description": "Earthquakes (domain `EI_01`). Score from 0 to 100, higher is worse: Geometric Mean Of EI_01a, EI_01b, EI_01c, EI_01d, EI_01e And EI_01f of the normalized indicators."
+    },
+    {
+      "name": "EI_02_Norm",
+      "type": "float64",
+      "description": "Tsunamis (domain `EI_02`). Score from 0 to 100, higher is worse: Geometric Mean Of EI_02a, EI_02b, EI_02c, EI_02d, EI_02e And EI_02f of the normalized indicators."
+    },
+    {
+      "name": "EI_03_Norm",
+      "type": "float64",
+      "description": "Coastal Floodings (domain `EI_03`). Score from 0 to 100, higher is worse: Geometric Mean Of EI_03a, EI_03b, EI_03c, EI_03d, EI_03e And EI_03f of the normalized indicators."
+    },
+    {
+      "name": "EI_04_Norm",
+      "type": "float64",
+      "description": "Riverine Floodings (domain `EI_04`). Score from 0 to 100, higher is worse: Geometric Mean Of EI_04a, EI_04b, EI_04c, EI_04d, EI_04e And EI_04f of the normalized indicators."
+    },
+    {
+      "name": "EI_05_Norm",
+      "type": "float64",
+      "description": "Cyclones (domain `EI_05`). Score from 0 to 100, higher is worse: Geometric Mean Of EI_05a, EI_05b, EI_05c, EI_05d, EI_05e And EI_05f of the normalized indicators."
+    },
+    {
+      "name": "EI_06_Norm",
+      "type": "float64",
+      "description": "Droughts (domain `EI_06`). Score from 0 to 100, higher is worse: Geometric Mean Of EI_06a, EI_06b, EI_06c, EI_06d, EI_06e And EI_06f of the normalized indicators."
+    },
+    {
+      "name": "EI_07_Norm",
+      "type": "float64",
+      "description": "Sea Level Rise (domain `EI_07`). Score from 0 to 100, higher is worse: Geometric Mean Of EI_07a And EI_07b of the normalized indicators."
+    },
+    {
+      "name": "SI_01a_Norm",
+      "type": "float64",
+      "description": "Life Expectancy At Birth (indicator `SI_01a`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`SI_01a_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "SI_01b_Norm",
+      "type": "float64",
+      "description": "Life Expectancy At Age 70 (indicator `SI_01b`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`SI_01b_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "SI_02a_Norm",
+      "type": "float64",
+      "description": "Mean Years Of Schooling (indicator `SI_02a`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`SI_02a_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "SI_02b_Norm",
+      "type": "float64",
+      "description": "School Life Expectancy From Primary To Tertiary Education (indicator `SI_02b`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`SI_02b_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "SI_03a_Norm",
+      "type": "float64",
+      "description": "Gross National Income Per Capita (indicator `SI_03a`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`SI_03a_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "SI_03b_Norm",
+      "type": "float64",
+      "description": "Gross National Savings Per Capita (indicator `SI_03b`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`SI_03b_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "SI_04a_Norm",
+      "type": "float64",
+      "description": "Net Volume Of Official Aid Received Per Capita (indicator `SI_04a`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`SI_04a_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "SI_04b_Norm",
+      "type": "float64",
+      "description": "Net Volume Of Personal Remittances Received Per Capita (indicator `SI_04b`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`SI_04b_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "SI_05a_Norm",
+      "type": "float64",
+      "description": "Access To At Least Basic Drinking Water Services (indicator `SI_05a`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`SI_05a_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "SI_05b_Norm",
+      "type": "float64",
+      "description": "Access To At Least Basic Sanitation Services (indicator `SI_05b`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`SI_05b_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "SI_06a_Norm",
+      "type": "float64",
+      "description": "Access To Electricity (indicator `SI_06a`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`SI_06a_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "SI_06b_Norm",
+      "type": "float64",
+      "description": "Access To Clean Cooking Fuels (indicator `SI_06b`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`SI_06b_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "SI_07a_Norm",
+      "type": "float64",
+      "description": "Fixed Broadband Subscriptions (indicator `SI_07a`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`SI_07a_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "SI_07b_Norm",
+      "type": "float64",
+      "description": "Mobile Cellular Subscriptions (indicator `SI_07b`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`SI_07b_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "SI_08a_Norm",
+      "type": "float64",
+      "description": "Prevalence Of Undernourishment (indicator `SI_08a`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`SI_08a_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "SI_08b_Norm",
+      "type": "float64",
+      "description": "Average Dietary Energy Supply Adequacy (indicator `SI_08b`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`SI_08b_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "SI_09a_Norm",
+      "type": "float64",
+      "description": "Pre-Tax Income Gini Coefficient (indicator `SI_09a`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`SI_09a_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "SI_09b_Norm",
+      "type": "float64",
+      "description": "Pre-Tax Top-Buttom Decile Income Share Ratio (indicator `SI_09b`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`SI_09b_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "SI_10_Norm",
+      "type": "float64",
+      "description": "Demographic Disparities (domain `SI_10`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`SI_10_Base`) and scales it min-max or max-min. Sum Of SI_10a And SI_10b."
+    },
+    {
+      "name": "SI_10a_Norm",
+      "type": "float64",
+      "description": "Young Age Dependency (indicator `SI_10a`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`SI_10a_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "SI_10b_Norm",
+      "type": "float64",
+      "description": "Old Age Dependency (indicator `SI_10b`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`SI_10b_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "SI_11_Norm",
+      "type": "float64",
+      "description": "Gender Disparities (domain `SI_11`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`SI_11_Base`) and scales it min-max or max-min. Reproduction Of UNDP Gender Inequality Index With SI_11a, SI_11b, SI_11c And SI_11d."
+    },
+    {
+      "name": "SI_12a_Norm",
+      "type": "float64",
+      "description": "Refugees, Asylum Seekers, Returned Refugees And Other Displaced (indicator `SI_12a`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`SI_12a_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "SI_12b_Norm",
+      "type": "float64",
+      "description": "Refugees, Asylum Seekers, Returned Refugees And Other Displaced (indicator `SI_12b`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`SI_12b_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "SI_13a_Norm",
+      "type": "float64",
+      "description": "Internally Displaced Persons Due To Natural Disasters (indicator `SI_13a`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`SI_13a_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "SI_13b_Norm",
+      "type": "float64",
+      "description": "Internally Displaced Persons Due To Natural Disasters (indicator `SI_13b`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`SI_13b_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "SI_14a_Norm",
+      "type": "float64",
+      "description": "Internally Displaced Persons Due To Violence And Conflict (indicator `SI_14a`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`SI_14a_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "SI_14b_Norm",
+      "type": "float64",
+      "description": "Internally Displaced Persons Due To Violence And Conflict (indicator `SI_14b`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`SI_14b_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "SI_15a_Norm",
+      "type": "float64",
+      "description": "Prevalence Of HIV And AIDS (indicator `SI_15a`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`SI_15a_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "SI_15b_Norm",
+      "type": "float64",
+      "description": "Prevalence Of Tuberculosis And Respiratory Diseases (indicator `SI_15b`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`SI_15b_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "SI_15c_Norm",
+      "type": "float64",
+      "description": "Prevalence Of Neglegted Tropical Diseases And Malaria (indicator `SI_15c`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`SI_15c_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "SI_15d_Norm",
+      "type": "float64",
+      "description": "Prevalence Of Other Infectious Diseases (indicator `SI_15d`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`SI_15d_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "SI_01_Norm",
+      "type": "float64",
+      "description": "Prospects Of Healthy Lifespans (domain `SI_01`). Score from 0 to 100, higher is worse: Geometric Mean Of SI_01a And SI_01b of the normalized indicators."
+    },
+    {
+      "name": "SI_02_Norm",
+      "type": "float64",
+      "description": "Prospects Of Education And Training (domain `SI_02`). Score from 0 to 100, higher is worse: Geometric Mean Of SI_02a And SI_02b of the normalized indicators."
+    },
+    {
+      "name": "SI_03_Norm",
+      "type": "float64",
+      "description": "Prospects Of High Standards Of Living (domain `SI_03`). Score from 0 to 100, higher is worse: Geometric Mean Of SI_03a And SI_03b of the normalized indicators."
+    },
+    {
+      "name": "SI_04_Norm",
+      "type": "float64",
+      "description": "Prospects Of Self-Reliance (domain `SI_04`). Score from 0 to 100, higher is worse: Geometric Mean Of SI_04a And SI_04b of the normalized indicators."
+    },
+    {
+      "name": "SI_05_Norm",
+      "type": "float64",
+      "description": "Lacking Access To Civil Infrastructure (domain `SI_05`). Score from 0 to 100, higher is worse: Geometric Mean Of SI_05a And SI_05b of the normalized indicators."
+    },
+    {
+      "name": "SI_06_Norm",
+      "type": "float64",
+      "description": "Lacking Access To Energy Infrastructure (domain `SI_06`). Score from 0 to 100, higher is worse: Geometric Mean Of SI_06a And SI_06b of the normalized indicators."
+    },
+    {
+      "name": "SI_07_Norm",
+      "type": "float64",
+      "description": "Lacking Access To Communication Technology (domain `SI_07`). Score from 0 to 100, higher is worse: Geometric Mean Of SI_07a And SI_07b of the normalized indicators."
+    },
+    {
+      "name": "SI_08_Norm",
+      "type": "float64",
+      "description": "Lacking Food Security (domain `SI_08`). Score from 0 to 100, higher is worse: Geometric Mean Of SI_08a And SI_08b of the normalized indicators."
+    },
+    {
+      "name": "SI_09_Norm",
+      "type": "float64",
+      "description": "Economic Disparities (domain `SI_09`). Score from 0 to 100, higher is worse: Geometric Mean Of SI_09a And SI_09b of the normalized indicators."
+    },
+    {
+      "name": "SI_12_Norm",
+      "type": "float64",
+      "description": "Refugees, Asylum Seekers, Returned Refugees And Other Displaced (domain `SI_12`). Score from 0 to 100, higher is worse: Sum Of SI_12a And SI_12b of the normalized indicators."
+    },
+    {
+      "name": "SI_13_Norm",
+      "type": "float64",
+      "description": "Internally Displaced Persons Due To Natural Disasters (domain `SI_13`). Score from 0 to 100, higher is worse: Sum Of SI_13a And SI_13b of the normalized indicators."
+    },
+    {
+      "name": "SI_14_Norm",
+      "type": "float64",
+      "description": "Internally Displaced Persons Due To Violence And Conflict (domain `SI_14`). Score from 0 to 100, higher is worse: Sum Of SI_14a And SI_14b of the normalized indicators."
+    },
+    {
+      "name": "CI_01a_Norm",
+      "type": "float64",
+      "description": "Average Population Affected By Disasters In The Last 5 Years (indicator `CI_01a`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`CI_01a_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "CI_01b_Norm",
+      "type": "float64",
+      "description": "Average Population Affected By Disasters In The Last 5 Years (indicator `CI_01b`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`CI_01b_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "CI_02a_Norm",
+      "type": "float64",
+      "description": "Average Population Killed In Conflicts In The Last 5 Years (indicator `CI_02a`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`CI_02a_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "CI_02b_Norm",
+      "type": "float64",
+      "description": "Average Population Killed In Conflicts In The Last 5 Years (indicator `CI_02b`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`CI_02b_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "CI_03a_Norm",
+      "type": "float64",
+      "description": "Control Of Corrpution (indicator `CI_03a`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`CI_03a_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "CI_03b_Norm",
+      "type": "float64",
+      "description": "Rule Of Law (indicator `CI_03b`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`CI_03b_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "CI_04a_Norm",
+      "type": "float64",
+      "description": "Government Effectiveness (indicator `CI_04a`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`CI_04a_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "CI_04b_Norm",
+      "type": "float64",
+      "description": "Political Stability And Abscence Of Violence And Terror (indicator `CI_04b`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`CI_04b_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "CI_05a_Norm",
+      "type": "float64",
+      "description": "Medical Doctors And Practitioners (indicator `CI_05a`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`CI_05a_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "CI_05b_Norm",
+      "type": "float64",
+      "description": "Nurses And Midwives (indicator `CI_05b`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`CI_05b_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "CI_06a_Norm",
+      "type": "float64",
+      "description": "Hospital Beds (indicator `CI_06a`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`CI_06a_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "CI_06b_Norm",
+      "type": "float64",
+      "description": "Current Health Expenditures per Capita (indicator `CI_06b`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`CI_06b_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "CI_07a_Norm",
+      "type": "float64",
+      "description": "Maternal Mortality Rate (indicator `CI_07a`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`CI_07a_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "CI_07b_Norm",
+      "type": "float64",
+      "description": "U5 Child Mortality Rate (indicator `CI_07b`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`CI_07b_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "CI_01_Norm",
+      "type": "float64",
+      "description": "Recent Societal Shocks Due To Natural Disasters (domain `CI_01`). Score from 0 to 100, higher is worse: Geometric Mean Of CI_01a And CI_01b of the normalized indicators."
+    },
+    {
+      "name": "CI_02_Norm",
+      "type": "float64",
+      "description": "Recent Societal Shocks Due To Violence And Conflicts (domain `CI_02`). Score from 0 to 100, higher is worse: Geometric Mean Of CI_02a And CI_02b of the normalized indicators."
+    },
+    {
+      "name": "CI_03_Norm",
+      "type": "float64",
+      "description": "Democratic Principles (domain `CI_03`). Score from 0 to 100, higher is worse: Geometric Mean Of CI_03a And CI_03b of the normalized indicators."
+    },
+    {
+      "name": "CI_04_Norm",
+      "type": "float64",
+      "description": "Governmental Responsibilities (domain `CI_04`). Score from 0 to 100, higher is worse: Geometric Mean Of CI_04a And CI_04b of the normalized indicators."
+    },
+    {
+      "name": "CI_05_Norm",
+      "type": "float64",
+      "description": "Personnel Capacities (domain `CI_05`). Score from 0 to 100, higher is worse: Geometric Mean Of CI_05a And CI_05b of the normalized indicators."
+    },
+    {
+      "name": "CI_06_Norm",
+      "type": "float64",
+      "description": "Structural Capacities (domain `CI_06`). Score from 0 to 100, higher is worse: Geometric Mean Of CI_06a And CI_06b of the normalized indicators."
+    },
+    {
+      "name": "CI_07_Norm",
+      "type": "float64",
+      "description": "Vulnerabale Groups (domain `CI_07`). Score from 0 to 100, higher is worse: Geometric Mean Of CI_07a And CI_07b of the normalized indicators."
+    },
+    {
+      "name": "AI_01a_Norm",
+      "type": "float64",
+      "description": "Government Expenditure On Primary And Secondary Education Per Capita (indicator `AI_01a`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`AI_01a_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "AI_01b_Norm",
+      "type": "float64",
+      "description": "Number Of Teachers In Primary And Secondary Education (indicator `AI_01b`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`AI_01b_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "AI_01c_Norm",
+      "type": "float64",
+      "description": "Gross Enrolment Rate In Primary And Secondary Education (indicator `AI_01c`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`AI_01c_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "AI_02a_Norm",
+      "type": "float64",
+      "description": "Government Expenditure On Research And Development Per Capita (indicator `AI_02a`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`AI_02a_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "AI_02b_Norm",
+      "type": "float64",
+      "description": "Personnel In Research And Development (indicator `AI_02b`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`AI_02b_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "AI_02c_Norm",
+      "type": "float64",
+      "description": "Gross Enrolment Rate In Tertiary Education (indicator `AI_02c`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`AI_02c_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "AI_03a_Norm",
+      "type": "float64",
+      "description": "Risk Due To Unsafe Water And Sanitation Sources (indicator `AI_03a`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`AI_03a_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "AI_03b_Norm",
+      "type": "float64",
+      "description": "Risk Due To Particulate Matter Air Pollution (indicator `AI_03b`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`AI_03b_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "AI_03c_Norm",
+      "type": "float64",
+      "description": "Risk Due To Child And Maternal Malnutrition (indicator `AI_03c`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`AI_03c_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "AI_04a_Norm",
+      "type": "float64",
+      "description": "Percentage Of Children With Third DTP Dosage (indicator `AI_04a`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`AI_04a_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "AI_04b_Norm",
+      "type": "float64",
+      "description": "Percentage Of Children With Third Polio Dosage (indicator `AI_04b`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`AI_04b_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "AI_04c_Norm",
+      "type": "float64",
+      "description": "Percentage Of Children With Second Measles Dosage (indicator `AI_04c`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`AI_04c_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "AI_05a_Norm",
+      "type": "float64",
+      "description": "Gross Fixed Capital Formation Per Capita (indicator `AI_05a`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`AI_05a_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "AI_05b_Norm",
+      "type": "float64",
+      "description": "General Consumer Price Instability (indicator `AI_05b`). Normalized value, 0 to 100, higher is worse: IFHV transforms the base value (`AI_05b_Base`) and scales it min-max or max-min."
+    },
+    {
+      "name": "AI_01_Norm",
+      "type": "float64",
+      "description": "Education Dimension (domain `AI_01`). Score from 0 to 100, higher is worse: Geometric Mean Of AI_01a, AI_01b And AI_01c of the normalized indicators."
+    },
+    {
+      "name": "AI_02_Norm",
+      "type": "float64",
+      "description": "Research Dimension (domain `AI_02`). Score from 0 to 100, higher is worse: Geometric Mean Of AI_02a, AI_02b And AI_02c of the normalized indicators."
+    },
+    {
+      "name": "AI_03_Norm",
+      "type": "float64",
+      "description": "Long-Term Deprivative Effects (domain `AI_03`). Score from 0 to 100, higher is worse: Geometric Mean Of AI_03a, AI_03b And AI_03c of the normalized indicators."
+    },
+    {
+      "name": "AI_04_Norm",
+      "type": "float64",
+      "description": "Long-Term Health Effects (domain `AI_04`). Score from 0 to 100, higher is worse: Geometric Mean Of AI_04a, AI_04b And AI_04c of the normalized indicators."
+    },
+    {
+      "name": "EI_01a_Base",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Strong Intensity (Peak Ground Acceleration 0.1 g Or Higher) (indicator `EI_01a`). Base value before normalization. Unit of the base value: Number; latest data year 2026; source: Global Facility For Disaster Reduction And Recovery / WorldPop Population Data; IFHV's note: Weighted Mean Of Sums Of Affected Raster Cell Counts; Weights Given By Inverse Of Return Periods."
+    },
+    {
+      "name": "EI_01b_Base",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Strong Intensity (Peak Ground Acceleration 0.1 g Or Higher) (indicator `EI_01b`). Base value before normalization. Unit of the base value: Percent; latest data year 2026; source: Global Facility For Disaster Reduction And Recovery / WorldPop Population Data; IFHV's note: Weighted Mean Of Sums Of Affected Raster Cell Shares; Weights Given By Inverse Of Return Periods."
+    },
+    {
+      "name": "EI_01c_Base",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Severe Intensity (Peak Ground Acceleration 0.2 g Or Higher) (indicator `EI_01c`). Base value before normalization. Unit of the base value: Number; latest data year 2026; source: Global Facility For Disaster Reduction And Recovery / WorldPop Population Data; IFHV's note: Weighted Mean Of Sums Of Affected Raster Cell Counts; Weights Given By Inverse Of Return Periods."
+    },
+    {
+      "name": "EI_01d_Base",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Severe Intensity (Peak Ground Acceleration 0.2 g Or Higher) (indicator `EI_01d`). Base value before normalization. Unit of the base value: Percent; latest data year 2026; source: Global Facility For Disaster Reduction And Recovery / WorldPop Population Data; IFHV's note: Weighted Mean Of Sums Of Affected Raster Cell Shares; Weights Given By Inverse Of Return Periods."
+    },
+    {
+      "name": "EI_01e_Base",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Extreme Intensity (Peak Ground Acceleration 0.4 g Or Higher) (indicator `EI_01e`). Base value before normalization. Unit of the base value: Number; latest data year 2026; source: Global Facility For Disaster Reduction And Recovery / WorldPop Population Data; IFHV's note: Weighted Mean Of Sums Of Affected Raster Cell Counts; Weights Given By Inverse Of Return Periods."
+    },
+    {
+      "name": "EI_01f_Base",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Extreme Intensity (Peak Ground Acceleration 0.4 g Or Higher) (indicator `EI_01f`). Base value before normalization. Unit of the base value: Percent; latest data year 2026; source: Global Facility For Disaster Reduction And Recovery / WorldPop Population Data; IFHV's note: Weighted Mean Of Sums Of Affected Raster Cell Shares; Weights Given By Inverse Of Return Periods."
+    },
+    {
+      "name": "EI_02a_Base",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Strong Intensity (Coastal Run-Up Height 1.0 m Or Higher) (indicator `EI_02a`). Base value before normalization. Unit of the base value: Number; latest data year 2026; source: Global Facility For Disaster Reduction And Recovery / WorldPop Population Data; IFHV's note: Weighted Mean Of Sums Of Affected Raster Cell Counts; Weights Given By Inverse Of Return Periods."
+    },
+    {
+      "name": "EI_02b_Base",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Strong Intensity (Coastal Run-Up Height 1.0 m Or Higher) (indicator `EI_02b`). Base value before normalization. Unit of the base value: Percent; latest data year 2026; source: Global Facility For Disaster Reduction And Recovery / WorldPop Population Data; IFHV's note: Weighted Mean Of Sums Of Affected Raster Cell Shares; Weights Given By Inverse Of Return Periods."
+    },
+    {
+      "name": "EI_02c_Base",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Severe Intensity (Coastal Run-Up Height 3.0 m Or Higher) (indicator `EI_02c`). Base value before normalization. Unit of the base value: Number; latest data year 2026; source: Global Facility For Disaster Reduction And Recovery / WorldPop Population Data; IFHV's note: Weighted Mean Of Sums Of Affected Raster Cell Counts; Weights Given By Inverse Of Return Periods."
+    },
+    {
+      "name": "EI_02d_Base",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Severe Intensity (Coastal Run-Up Height 3.0 m Or Higher) (indicator `EI_02d`). Base value before normalization. Unit of the base value: Percent; latest data year 2026; source: Global Facility For Disaster Reduction And Recovery / WorldPop Population Data; IFHV's note: Weighted Mean Of Sums Of Affected Raster Cell Shares; Weights Given By Inverse Of Return Periods."
+    },
+    {
+      "name": "EI_02e_Base",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Extreme Intensity (Coastal Run-Up Height 5.0 m Or Higher) (indicator `EI_02e`). Base value before normalization. Unit of the base value: Number; latest data year 2026; source: Global Facility For Disaster Reduction And Recovery / WorldPop Population Data; IFHV's note: Weighted Mean Of Sums Of Affected Raster Cell Counts; Weights Given By Inverse Of Return Periods."
+    },
+    {
+      "name": "EI_02f_Base",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Extreme Intensity (Coastal Run-Up Height 5.0 m Or Higher) (indicator `EI_02f`). Base value before normalization. Unit of the base value: Percent; latest data year 2026; source: Global Facility For Disaster Reduction And Recovery / WorldPop Population Data; IFHV's note: Weighted Mean Of Sums Of Affected Raster Cell Shares; Weights Given By Inverse Of Return Periods."
+    },
+    {
+      "name": "EI_03a_Base",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Strong Intensity (Inundation Height 0.5 m Or Higher) (indicator `EI_03a`). Base value before normalization. Unit of the base value: Number; latest data year 2026; source: Global Facility For Disaster Reduction And Recovery / WorldPop Population Data; IFHV's note: Weighted Mean Of Sums Of Affected Raster Cell Counts; Weights Given By Inverse Of Return Periods."
+    },
+    {
+      "name": "EI_03b_Base",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Strong Intensity (Inundation Height 0.5 m Or Higher) (indicator `EI_03b`). Base value before normalization. Unit of the base value: Percent; latest data year 2026; source: Global Facility For Disaster Reduction And Recovery / WorldPop Population Data; IFHV's note: Weighted Mean Of Sums Of Affected Raster Cell Shares; Weights Given By Inverse Of Return Periods."
+    },
+    {
+      "name": "EI_03c_Base",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Severe Intensity (Inundation Height 1.0 m Or Higher) (indicator `EI_03c`). Base value before normalization. Unit of the base value: Number; latest data year 2026; source: Global Facility For Disaster Reduction And Recovery / WorldPop Population Data; IFHV's note: Weighted Mean Of Sums Of Affected Raster Cell Counts; Weights Given By Inverse Of Return Periods."
+    },
+    {
+      "name": "EI_03d_Base",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Severe Intensity (Inundation Height 1.0 m Or Higher) (indicator `EI_03d`). Base value before normalization. Unit of the base value: Percent; latest data year 2026; source: Global Facility For Disaster Reduction And Recovery / WorldPop Population Data; IFHV's note: Weighted Mean Of Sums Of Affected Raster Cell Shares; Weights Given By Inverse Of Return Periods."
+    },
+    {
+      "name": "EI_03e_Base",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Extreme Intensity (Inundation Height 2.0 m Or Higher) (indicator `EI_03e`). Base value before normalization. Unit of the base value: Number; latest data year 2026; source: Global Facility For Disaster Reduction And Recovery / WorldPop Population Data; IFHV's note: Weighted Mean Of Sums Of Affected Raster Cell Counts; Weights Given By Inverse Of Return Periods."
+    },
+    {
+      "name": "EI_03f_Base",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Extreme Intensity (Inundation Height 2.0 m Or Higher) (indicator `EI_03f`). Base value before normalization. Unit of the base value: Percent; latest data year 2026; source: Global Facility For Disaster Reduction And Recovery / WorldPop Population Data; IFHV's note: Weighted Mean Of Sums Of Affected Raster Cell Shares; Weights Given By Inverse Of Return Periods."
+    },
+    {
+      "name": "EI_04a_Base",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Strong Intensity (Inundation Height 0.5 m Or Higher) (indicator `EI_04a`). Base value before normalization. Unit of the base value: Number; latest data year 2026; source: Joint Research Center & WorldPop Population Data; IFHV's note: Weighted Mean Of Sums Of Affected Raster Cell Counts; Weights Given By Inverse Of Return Periods."
+    },
+    {
+      "name": "EI_04b_Base",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Strong Intensity (Inundation Height 0.5 m Or Higher) (indicator `EI_04b`). Base value before normalization. Unit of the base value: Percent; latest data year 2026; source: Joint Research Center & WorldPop Population Data; IFHV's note: Weighted Mean Of Sums Of Affected Raster Cell Shares; Weights Given By Inverse Of Return Periods."
+    },
+    {
+      "name": "EI_04c_Base",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Severe Intensity (Inundation Height 1.0 m Or Higher) (indicator `EI_04c`). Base value before normalization. Unit of the base value: Number; latest data year 2026; source: Joint Research Center & WorldPop Population Data; IFHV's note: Weighted Mean Of Sums Of Affected Raster Cell Counts; Weights Given By Inverse Of Return Periods."
+    },
+    {
+      "name": "EI_04d_Base",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Severe Intensity (Inundation Height 1.0 m Or Higher) (indicator `EI_04d`). Base value before normalization. Unit of the base value: Percent; latest data year 2026; source: Joint Research Center & WorldPop Population Data; IFHV's note: Weighted Mean Of Sums Of Affected Raster Cell Shares; Weights Given By Inverse Of Return Periods."
+    },
+    {
+      "name": "EI_04e_Base",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Extreme Intensity (Inundation Height 2.0 m Or Higher) (indicator `EI_04e`). Base value before normalization. Unit of the base value: Number; latest data year 2026; source: Joint Research Center & WorldPop Population Data; IFHV's note: Weighted Mean Of Sums Of Affected Raster Cell Counts; Weights Given By Inverse Of Return Periods."
+    },
+    {
+      "name": "EI_04f_Base",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Extreme Intensity (Inundation Height 2.0 m Or Higher) (indicator `EI_04f`). Base value before normalization. Unit of the base value: Percent; latest data year 2026; source: Joint Research Center & WorldPop Population Data; IFHV's note: Weighted Mean Of Sums Of Affected Raster Cell Shares; Weights Given By Inverse Of Return Periods."
+    },
+    {
+      "name": "EI_05a_Base",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Strong Intensity (Sustained Speeds 119 km/h Or Higher) (indicator `EI_05a`). Base value before normalization. Unit of the base value: Number; latest data year 2026; source: Global Facility For Disaster Reduction And Recovery / WorldPop Population Data; IFHV's note: Weighted Mean Of Sums Of Affected Raster Cell Counts; Weights Given By Inverse Of Return Periods."
+    },
+    {
+      "name": "EI_05b_Base",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Strong Intensity (Sustained Speeds 119 km/h Or Higher) (indicator `EI_05b`). Base value before normalization. Unit of the base value: Percent; latest data year 2026; source: Global Facility For Disaster Reduction And Recovery / WorldPop Population Data; IFHV's note: Weighted Mean Of Sums Of Affected Raster Cell Shares; Weights Given By Inverse Of Return Periods."
+    },
+    {
+      "name": "EI_05c_Base",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Severe Intensity (Sustained Speeds 154 km/h Or Higher) (indicator `EI_05c`). Base value before normalization. Unit of the base value: Number; latest data year 2026; source: Global Facility For Disaster Reduction And Recovery / WorldPop Population Data; IFHV's note: Weighted Mean Of Sums Of Affected Raster Cell Counts; Weights Given By Inverse Of Return Periods."
+    },
+    {
+      "name": "EI_05d_Base",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Severe Intensity (Sustained Speeds 154 km/h Or Higher) (indicator `EI_05d`). Base value before normalization. Unit of the base value: Percent; latest data year 2026; source: Global Facility For Disaster Reduction And Recovery / WorldPop Population Data; IFHV's note: Weighted Mean Of Sums Of Affected Raster Cell Shares; Weights Given By Inverse Of Return Periods."
+    },
+    {
+      "name": "EI_05e_Base",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Extreme Intensity (Sustained Speeds 178 km/h Or Higher) (indicator `EI_05e`). Base value before normalization. Unit of the base value: Number; latest data year 2026; source: Global Facility For Disaster Reduction And Recovery / WorldPop Population Data; IFHV's note: Weighted Mean Of Sums Of Affected Raster Cell Counts; Weights Given By Inverse Of Return Periods."
+    },
+    {
+      "name": "EI_05f_Base",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Extreme Intensity (Sustained Speeds 178 km/h Or Higher) (indicator `EI_05f`). Base value before normalization. Unit of the base value: Percent; latest data year 2026; source: Global Facility For Disaster Reduction And Recovery / WorldPop Population Data; IFHV's note: Weighted Mean Of Sums Of Affected Raster Cell Shares; Weights Given By Inverse Of Return Periods."
+    },
+    {
+      "name": "EI_06a_Base",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Strong Intensity (6-Month SPEI 2.0 Or Higher) (indicator `EI_06a`). Base value before normalization. Unit of the base value: Number; latest data year 2026; source: Institute for International Law of Peace and Armed Conflict / WorldPop Population Data; IFHV's note: Weighted Mean Of Sums Of Affected Raster Cell Counts; Weights Given By Inverse Of Return Periods."
+    },
+    {
+      "name": "EI_06b_Base",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Strong Intensity (6-Month SPEI 2.0 Or Higher) (indicator `EI_06b`). Base value before normalization. Unit of the base value: Percent; latest data year 2026; source: Institute for International Law of Peace and Armed Conflict / WorldPop Population Data; IFHV's note: Weighted Mean Of Sums Of Affected Raster Cell Shares; Weights Given By Inverse Of Return Periods."
+    },
+    {
+      "name": "EI_06c_Base",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Severe Intensity (6-Month SPEI 2.5 Or Higher) (indicator `EI_06c`). Base value before normalization. Unit of the base value: Number; latest data year 2026; source: Institute for International Law of Peace and Armed Conflict / WorldPop Population Data; IFHV's note: Weighted Mean Of Sums Of Affected Raster Cell Counts; Weights Given By Inverse Of Return Periods."
+    },
+    {
+      "name": "EI_06d_Base",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Severe Intensity (6-Month SPEI 2.5 Or Higher) (indicator `EI_06d`). Base value before normalization. Unit of the base value: Percent; latest data year 2026; source: Institute for International Law of Peace and Armed Conflict / WorldPop Population Data; IFHV's note: Weighted Mean Of Sums Of Affected Raster Cell Shares; Weights Given By Inverse Of Return Periods."
+    },
+    {
+      "name": "EI_06e_Base",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Extreme Intensity (6-Month SPEI 3.0 Or Higher) (indicator `EI_06e`). Base value before normalization. Unit of the base value: Number; latest data year 2026; source: Institute for International Law of Peace and Armed Conflict / WorldPop Population Data; IFHV's note: Weighted Mean Of Sums Of Affected Raster Cell Counts; Weights Given By Inverse Of Return Periods."
+    },
+    {
+      "name": "EI_06f_Base",
+      "type": "float64",
+      "description": "Annually Averaged Population Exposed To Extreme Intensity (6-Month SPEI 3.0 Or Higher) (indicator `EI_06f`). Base value before normalization. Unit of the base value: Percent; latest data year 2026; source: Institute for International Law of Peace and Armed Conflict / WorldPop Population Data; IFHV's note: Weighted Mean Of Sums Of Affected Raster Cell Shares; Weights Given By Inverse Of Return Periods."
+    },
+    {
+      "name": "EI_07a_Base",
+      "type": "float64",
+      "description": "Potentially Exposed Population To Projected Sea Level Rise (Inundation Height Up To 1.0 m) (indicator `EI_07a`). Base value before normalization. Unit of the base value: Number; latest data year 2026; source: Center For Remote Sensing Of Ice Sheets / WorldPop Population Data; IFHV's note: Weighted Mean Of Sums Of Affected Raster Cell Counts; Weights Given By Inverse Of Return Periods."
+    },
+    {
+      "name": "EI_07b_Base",
+      "type": "float64",
+      "description": "Potentially Exposed Population To Projected Sea Level Rise (Inundation Height Up To 1.0 m) (indicator `EI_07b`). Base value before normalization. Unit of the base value: Percent; latest data year 2026; source: Center For Remote Sensing Of Ice Sheets / WorldPop Population Data; IFHV's note: Weighted Mean Of Sums Of Affected Raster Cell Shares; Weights Given By Inverse Of Return Periods."
+    },
+    {
+      "name": "SI_01a_Base",
+      "type": "float64",
+      "description": "Life Expectancy At Birth (indicator `SI_01a`). Base value before normalization. Unit of the base value: Years; latest data year 2023; source: United Nations Population Division; IFHV's note: World Population Prospects 2022."
+    },
+    {
+      "name": "SI_01b_Base",
+      "type": "float64",
+      "description": "Life Expectancy At Age 70 (indicator `SI_01b`). Base value before normalization. Unit of the base value: Years; latest data year 2023; source: United Nations Population Division; IFHV's note: World Population Prospects 2022."
+    },
+    {
+      "name": "SI_02a_Base",
+      "type": "float64",
+      "description": "Mean Years Of Schooling (indicator `SI_02a`). Base value before normalization. Unit of the base value: Years; latest data year 2023; source: United Nations Development Program; IFHV's note: mys."
+    },
+    {
+      "name": "SI_02b_Base",
+      "type": "float64",
+      "description": "School Life Expectancy From Primary To Tertiary Education (indicator `SI_02b`). Base value before normalization. Unit of the base value: Years; latest data year 2023; source: United Nations Development Program; IFHV's note: eys."
+    },
+    {
+      "name": "SI_03a_Base",
+      "type": "float64",
+      "description": "Gross National Income Per Capita (indicator `SI_03a`). Base value before normalization. Unit of the base value: USD PPP per Capita; latest data year 2023; source: World Bank; IFHV's note: NY.GNP.MKTP.CN / SP.POP.TOTL."
+    },
+    {
+      "name": "SI_03b_Base",
+      "type": "float64",
+      "description": "Gross National Savings Per Capita (indicator `SI_03b`). Base value before normalization. Unit of the base value: USD PPP per Capita; latest data year 2023; source: World Bank; IFHV's note: NY.GNS.ICTR.CN / SP.POP.TOTL."
+    },
+    {
+      "name": "SI_04a_Base",
+      "type": "float64",
+      "description": "Net Volume Of Official Aid Received Per Capita (indicator `SI_04a`). Base value before normalization. Unit of the base value: USD PPP per Capita; latest data year 2023; source: World Bank; IFHV's note: DT.ODA.ALLD.CD / SP.POP.TOTL."
+    },
+    {
+      "name": "SI_04b_Base",
+      "type": "float64",
+      "description": "Net Volume Of Personal Remittances Received Per Capita (indicator `SI_04b`). Base value before normalization. Unit of the base value: USD PPP per Capita; latest data year 2023; source: World Bank; IFHV's note: (BX.TRF.PWKR.CD.DT – BM.TRF.PWKR.CD.DT) / SP.POP.TOTL."
+    },
+    {
+      "name": "SI_05a_Base",
+      "type": "float64",
+      "description": "Access To At Least Basic Drinking Water Services (indicator `SI_05a`). Base value before normalization. Unit of the base value: Percent; latest data year 2023; source: World Bank; IFHV's note: SH.H2O.BASW.ZS."
+    },
+    {
+      "name": "SI_05b_Base",
+      "type": "float64",
+      "description": "Access To At Least Basic Sanitation Services (indicator `SI_05b`). Base value before normalization. Unit of the base value: Percent; latest data year 2023; source: World Bank; IFHV's note: SH.STA.BASS.ZS."
+    },
+    {
+      "name": "SI_06a_Base",
+      "type": "float64",
+      "description": "Access To Electricity (indicator `SI_06a`). Base value before normalization. Unit of the base value: Percent; latest data year 2023; source: World Bank; IFHV's note: EG.ELC.ACCS.ZS."
+    },
+    {
+      "name": "SI_06b_Base",
+      "type": "float64",
+      "description": "Access To Clean Cooking Fuels (indicator `SI_06b`). Base value before normalization. Unit of the base value: Percent; latest data year 2022; source: World Health Organization; IFHV's note: PHE_HHAIR_PROP_POP_CLEAN_FUELS (5651)."
+    },
+    {
+      "name": "SI_07a_Base",
+      "type": "float64",
+      "description": "Fixed Broadband Subscriptions (indicator `SI_07a`). Base value before normalization. Unit of the base value: Units per 1'000 Persons; latest data year 2023; source: World Bank; IFHV's note: IT.NET.BBND / (SP.POP.TOTL / 1000)."
+    },
+    {
+      "name": "SI_07b_Base",
+      "type": "float64",
+      "description": "Mobile Cellular Subscriptions (indicator `SI_07b`). Base value before normalization. Unit of the base value: Units per 1'000 Persons; latest data year 2023; source: World Bank; IFHV's note: IT.CEL.SETS / (SP.POP.TOTL / 1000)."
+    },
+    {
+      "name": "SI_08a_Base",
+      "type": "float64",
+      "description": "Prevalence Of Undernourishment (indicator `SI_08a`). Base value before normalization. Unit of the base value: Percent; latest data year 2023; source: FAO Food Security Suite; IFHV's note: 210041."
+    },
+    {
+      "name": "SI_08b_Base",
+      "type": "float64",
+      "description": "Average Dietary Energy Supply Adequacy (indicator `SI_08b`). Base value before normalization. Unit of the base value: Percent; latest data year 2023; source: FAO Food Security Suite; IFHV's note: 21010."
+    },
+    {
+      "name": "SI_09a_Base",
+      "type": "float64",
+      "description": "Pre-Tax Income Gini Coefficient (indicator `SI_09a`). Base value before normalization. Unit of the base value: Coefficient; latest data year 2023; source: World Inequality Database; IFHV's note: Pre-Tax Income Shares."
+    },
+    {
+      "name": "SI_09b_Base",
+      "type": "float64",
+      "description": "Pre-Tax Top-Buttom Decile Income Share Ratio (indicator `SI_09b`). Base value before normalization. Unit of the base value: Coefficient; latest data year 2023; source: World Inequality Database; IFHV's note: Pre-Tax Income Shares."
+    },
+    {
+      "name": "SI_10_Base",
+      "type": "float64",
+      "description": "Demographic Disparities (domain `SI_10`). Base value before normalization."
+    },
+    {
+      "name": "SI_10a_Base",
+      "type": "float64",
+      "description": "Young Age Dependency (indicator `SI_10a`). Base value before normalization. Unit of the base value: Coefficient; latest data year 2023; source: World Bank; IFHV's note: SP.POP.DPND.YG."
+    },
+    {
+      "name": "SI_10b_Base",
+      "type": "float64",
+      "description": "Old Age Dependency (indicator `SI_10b`). Base value before normalization. Unit of the base value: Coefficient; latest data year 2023; source: World Bank; IFHV's note: SP.POP.DPND.OL."
+    },
+    {
+      "name": "SI_11_Base",
+      "type": "float64",
+      "description": "Gender Disparities (domain `SI_11`). Base value before normalization."
+    },
+    {
+      "name": "SI_12a_Base",
+      "type": "float64",
+      "description": "Refugees, Asylum Seekers, Returned Refugees And Other Displaced (indicator `SI_12a`). Base value before normalization. Unit of the base value: Number; latest data year 2025; source: UNHCR Refugee Data Finder; IFHV's note: REF + ROC + ASY + IDP + IOC + VDA + OOC + STA + RET + RDP."
+    },
+    {
+      "name": "SI_12b_Base",
+      "type": "float64",
+      "description": "Refugees, Asylum Seekers, Returned Refugees And Other Displaced (indicator `SI_12b`). Base value before normalization. Unit of the base value: Percent; latest data year 2025; source: UNHCR Refugee Data Finder / World Bank; IFHV's note: (REF + ROC + ASY + IDP + IOC + VDA + OOC + STA + RET + RDP) / SP.POP.TOTL."
+    },
+    {
+      "name": "SI_13a_Base",
+      "type": "float64",
+      "description": "Internally Displaced Persons Due To Natural Disasters (indicator `SI_13a`). Base value before normalization. Unit of the base value: Number; latest data year 2024; source: International Displacement Monitoring Center; IFHV's note: Total Number Of IDPs Due To Disasters (Prior To 2008 Extreme Gradient Boosting Is Used To Plausibly Estimate Counts)."
+    },
+    {
+      "name": "SI_13b_Base",
+      "type": "float64",
+      "description": "Internally Displaced Persons Due To Natural Disasters (indicator `SI_13b`). Base value before normalization. Unit of the base value: Percent; latest data year 2024; source: International Displacement Monitoring Center / World Bank; IFHV's note: Total Number Of IDPs Due To Disasters / SP.POP.TOTL."
+    },
+    {
+      "name": "SI_14a_Base",
+      "type": "float64",
+      "description": "Internally Displaced Persons Due To Violence And Conflict (indicator `SI_14a`). Base value before normalization. Unit of the base value: Number; latest data year 2024; source: International Displacement Monitoring Center; IFHV's note: Total Number Of IDPs Due To Conflict (Prior To 2009 Extreme Gradient Boosting Is Used To Plausibly Estimate Counts)."
+    },
+    {
+      "name": "SI_14b_Base",
+      "type": "float64",
+      "description": "Internally Displaced Persons Due To Violence And Conflict (indicator `SI_14b`). Base value before normalization. Unit of the base value: Percent; latest data year 2024; source: International Displacement Monitoring Center / World Bank; IFHV's note: Total Number Of IDPs Due To Conflict / SP.POP.TOTL."
+    },
+    {
+      "name": "SI_15a_Base",
+      "type": "float64",
+      "description": "Prevalence Of HIV And AIDS (indicator `SI_15a`). Base value before normalization. Unit of the base value: Cases per 100'000 Persons; latest data year 2023; source: Institute for Health Metrics and Evaluation Global Burden Of Disease Study; IFHV's note: Measure: Prevalence - Cause: 'HIV/AIDS'."
+    },
+    {
+      "name": "SI_15b_Base",
+      "type": "float64",
+      "description": "Prevalence Of Tuberculosis And Respiratory Diseases (indicator `SI_15b`). Base value before normalization. Unit of the base value: Cases per 100'000 Persons; latest data year 2023; source: Institute for Health Metrics and Evaluation Global Burden Of Disease Study; IFHV's note: Measure: Prevalence - Cause: 'Respiratory Infections and Tuberculosis'."
+    },
+    {
+      "name": "SI_15c_Base",
+      "type": "float64",
+      "description": "Prevalence Of Neglegted Tropical Diseases And Malaria (indicator `SI_15c`). Base value before normalization. Unit of the base value: Cases per 100'000 Persons; latest data year 2023; source: Institute for Health Metrics and Evaluation Global Burden Of Disease Study; IFHV's note: Measure: Prevalence - Cause: 'Neglected Tropical Diseases and Malaria'."
+    },
+    {
+      "name": "SI_15d_Base",
+      "type": "float64",
+      "description": "Prevalence Of Other Infectious Diseases (indicator `SI_15d`). Base value before normalization. Unit of the base value: Cases per 100'000 Persons; latest data year 2023; source: Institute for Health Metrics and Evaluation Global Burden Of Disease Study; IFHV's note: Measure: Prevalence - Cause: 'Other Infectious Diseases'."
+    },
+    {
+      "name": "CI_01a_Base",
+      "type": "float64",
+      "description": "Average Population Affected By Disasters In The Last 5 Years (indicator `CI_01a`). Base value before normalization. Unit of the base value: Number; latest data year 2025; source: Emergency Event Database; IFHV's note: Five-Year-Average Of Total Number Of Affected (Linearly Weighted 5-Year Moving Average With Higher Weight On Recent Years)."
+    },
+    {
+      "name": "CI_01b_Base",
+      "type": "float64",
+      "description": "Average Population Affected By Disasters In The Last 5 Years (indicator `CI_01b`). Base value before normalization. Unit of the base value: Percent; latest data year 2025; source: Emergency Event Database / World Bank; IFHV's note: Five-Year-Average Of Total Number Of Affected / SP.POP.TOTL (Linearly Weighted 5-Year Moving Average With Higher Weight On Recent Years)."
+    },
+    {
+      "name": "CI_02a_Base",
+      "type": "float64",
+      "description": "Average Population Killed In Conflicts In The Last 5 Years (indicator `CI_02a`). Base value before normalization. Unit of the base value: Number; latest data year 2024; source: Uppsala Conflict Data Program; IFHV's note: Five-Year-Average Of Total Number Of Fatalities."
+    },
+    {
+      "name": "CI_02b_Base",
+      "type": "float64",
+      "description": "Average Population Killed In Conflicts In The Last 5 Years (indicator `CI_02b`). Base value before normalization. Unit of the base value: Percent; latest data year 2024; source: Uppsala Conflict Data Program / World Bank; IFHV's note: Five-Year-Average Of Total Number Of Fatalities / SP.POP.TOTL."
+    },
+    {
+      "name": "CI_03a_Base",
+      "type": "float64",
+      "description": "Control Of Corrpution (indicator `CI_03a`). Base value before normalization. Unit of the base value: Score; latest data year 2023; source: World Bank; IFHV's note: CC.EST."
+    },
+    {
+      "name": "CI_03b_Base",
+      "type": "float64",
+      "description": "Rule Of Law (indicator `CI_03b`). Base value before normalization. Unit of the base value: Score; latest data year 2023; source: World Bank; IFHV's note: RL.EST."
+    },
+    {
+      "name": "CI_04a_Base",
+      "type": "float64",
+      "description": "Government Effectiveness (indicator `CI_04a`). Base value before normalization. Unit of the base value: Score; latest data year 2023; source: World Bank; IFHV's note: GE.EST."
+    },
+    {
+      "name": "CI_04b_Base",
+      "type": "float64",
+      "description": "Political Stability And Abscence Of Violence And Terror (indicator `CI_04b`). Base value before normalization. Unit of the base value: Score; latest data year 2023; source: World Bank; IFHV's note: PV.EST."
+    },
+    {
+      "name": "CI_05a_Base",
+      "type": "float64",
+      "description": "Medical Doctors And Practitioners (indicator `CI_05a`). Base value before normalization. Unit of the base value: Persons per 1'000 Persons; latest data year 2023; source: World Health Organization / World Bank; IFHV's note: 5315 / SP.POP.TOTL."
+    },
+    {
+      "name": "CI_05b_Base",
+      "type": "float64",
+      "description": "Nurses And Midwives (indicator `CI_05b`). Base value before normalization. Unit of the base value: Persons per 1'000 Persons; latest data year 2023; source: World Health Organization / World Bank; IFHV's note: 5320 / SP.POP.TOTL."
+    },
+    {
+      "name": "CI_06a_Base",
+      "type": "float64",
+      "description": "Hospital Beds (indicator `CI_06a`). Base value before normalization. Unit of the base value: Units per 1'000 Persons; latest data year 2023; source: World Health Organization / World Bank; IFHV's note: 97 / SP.POP.TOTL."
+    },
+    {
+      "name": "CI_06b_Base",
+      "type": "float64",
+      "description": "Current Health Expenditures per Capita (indicator `CI_06b`). Base value before normalization. Unit of the base value: USD PPP per Capita; latest data year 2023; source: World Bank; IFHV's note: (SH.XPD.CHEX.PC.CD * NY.GDP.MKTP.CD) / PA.NUS.PPP / SP.POP.TOTL."
+    },
+    {
+      "name": "CI_07a_Base",
+      "type": "float64",
+      "description": "Maternal Mortality Rate (indicator `CI_07a`). Base value before normalization. Unit of the base value: Deaths per 100'000 Births; latest data year 2023; source: United Nations Development Program; IFHV's note: mmr."
+    },
+    {
+      "name": "CI_07b_Base",
+      "type": "float64",
+      "description": "U5 Child Mortality Rate (indicator `CI_07b`). Base value before normalization. Unit of the base value: Deaths per 100'000 Births; latest data year 2023; source: World Bank; IFHV's note: SH.DYN.MORT."
+    },
+    {
+      "name": "AI_01a_Base",
+      "type": "float64",
+      "description": "Government Expenditure On Primary And Secondary Education Per Capita (indicator `AI_01a`). Base value before normalization. Unit of the base value: USD PPP per Capita; latest data year 2024; source: UNESCO Institute for Statistics; IFHV's note: XGDP_1_FSGOV + XGDP_2T3_FSGOV."
+    },
+    {
+      "name": "AI_01b_Base",
+      "type": "float64",
+      "description": "Number Of Teachers In Primary And Secondary Education (indicator `AI_01b`). Base value before normalization. Unit of the base value: Persons per 1'000 Students; latest data year 2024; source: UNESCO Institute for Statistics; IFHV's note: (20162 + 20182) / (20062 + 20082) / 1000)."
+    },
+    {
+      "name": "AI_01c_Base",
+      "type": "float64",
+      "description": "Gross Enrolment Rate In Primary And Secondary Education (indicator `AI_01c`). Base value before normalization. Unit of the base value: Rate; latest data year 2024; source: UNESCO Institute for Statistics; IFHV's note: GER_1T3."
+    },
+    {
+      "name": "AI_02a_Base",
+      "type": "float64",
+      "description": "Government Expenditure On Research And Development Per Capita (indicator `AI_02a`). Base value before normalization. Unit of the base value: USD PPP per Capita; latest data year 2023; source: UNESCO Institute for Statistics / World Bank; IFHV's note: 20600 / SP.POP.TOTL."
+    },
+    {
+      "name": "AI_02b_Base",
+      "type": "float64",
+      "description": "Personnel In Research And Development (indicator `AI_02b`). Base value before normalization. Unit of the base value: Persons per 1'000 Persons; latest data year 2023; source: UNESCO Institute for Statistics; IFHV's note: RESDEN_INHAB_TFTE."
+    },
+    {
+      "name": "AI_02c_Base",
+      "type": "float64",
+      "description": "Gross Enrolment Rate In Tertiary Education (indicator `AI_02c`). Base value before normalization. Unit of the base value: Rate; latest data year 2023; source: World Bank; IFHV's note: SE.TER.ENRR."
+    },
+    {
+      "name": "AI_03a_Base",
+      "type": "float64",
+      "description": "Risk Due To Unsafe Water And Sanitation Sources (indicator `AI_03a`). Base value before normalization. Unit of the base value: Disability-Adjusted Years Of Lost Life; latest data year 2023; source: Institute for Health Metrics and Evaluation Global Burden Of Disease Study; IFHV's note: Measure: Disability-Adjusted Years Of Lost Life - Risk: 'Unsafe Water, Sanitation and Handwashing'."
+    },
+    {
+      "name": "AI_03b_Base",
+      "type": "float64",
+      "description": "Risk Due To Particulate Matter Air Pollution (indicator `AI_03b`). Base value before normalization. Unit of the base value: Disability-Adjusted Years Of Lost Life; latest data year 2023; source: Institute for Health Metrics and Evaluation Global Burden Of Disease Study; IFHV's note: Measure: Disability-Adjusted Years Of Lost Life - Risk: 'Particulate Matter Pollution'."
+    },
+    {
+      "name": "AI_03c_Base",
+      "type": "float64",
+      "description": "Risk Due To Child And Maternal Malnutrition (indicator `AI_03c`). Base value before normalization. Unit of the base value: Disability-Adjusted Years Of Lost Life; latest data year 2023; source: Institute for Health Metrics and Evaluation Global Burden Of Disease Study; IFHV's note: Measure: Disability-Adjusted Years Of Lost Life - Risk: 'Child and Maternal Malnutrition'."
+    },
+    {
+      "name": "AI_04a_Base",
+      "type": "int64",
+      "description": "Percentage Of Children With Third DTP Dosage (indicator `AI_04a`). Base value before normalization. Unit of the base value: Percent; latest data year 2023; source: World Health Organization; IFHV's note: WHS4_100."
+    },
+    {
+      "name": "AI_04b_Base",
+      "type": "int64",
+      "description": "Percentage Of Children With Third Polio Dosage (indicator `AI_04b`). Base value before normalization. Unit of the base value: Percent; latest data year 2023; source: World Health Organization; IFHV's note: WHS4_544."
+    },
+    {
+      "name": "AI_04c_Base",
+      "type": "int64",
+      "description": "Percentage Of Children With Second Measles Dosage (indicator `AI_04c`). Base value before normalization. Unit of the base value: Percent; latest data year 2023; source: World Health Organization; IFHV's note: MCV2."
+    },
+    {
+      "name": "AI_05a_Base",
+      "type": "float64",
+      "description": "Gross Fixed Capital Formation Per Capita (indicator `AI_05a`). Base value before normalization. Unit of the base value: USD PPP per Capita; latest data year 2024; source: World Bank; IFHV's note: NE.GDI.FTOT.CD / SP.POP.TOTL (Linearly Weighted 5-Year Moving Average With Higher Weight On Recent Years)."
+    },
+    {
+      "name": "AI_05b_Base",
+      "type": "float64",
+      "description": "General Consumer Price Instability (indicator `AI_05b`). Base value before normalization. Unit of the base value: Rate; latest data year 2025; source: International Monetary Fund; IFHV's note: Average Consumer Price Inflation Rate (Linearly Weighted 5-Year Moving Average With Higher Weight On Recent Years)."
+    },
+    {
+      "name": "geometry",
+      "type": "geometry",
+      "description": "Derived. Country polygon from Natural Earth 1:50m admin 0 countries (v5.1.2), dissolved by `ISO_A3_EH`, in OGC:CRS84 (longitude, latitude). Not part of IFHV's data."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "Derived. Bounding box of `geometry` (GeoParquet 1.1 covering)."
+    }
+  ]
+}

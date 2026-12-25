@@ -1,0 +1,52 @@
+{
+  "version": 8,
+  "name": "WorldRiskIndex trend: Lack of coping capacities, latest year",
+  "metadata": {
+    "portolan:collection": "trend",
+    "description": "Lack of coping capacities (C) in five quintile classes of the latest year. IFHV publishes no classes for C; these are this mirror's."
+  },
+  "sources": {
+    "trend": {
+      "type": "vector",
+      "url": "pmtiles://../trend.pmtiles",
+      "attribution": "WorldRiskIndex by Bündnis Entwicklung Hilft and the Institute for International Law of Peace and Armed Conflict (IFHV), Ruhr University Bochum, CC BY 4.0. Country polygons: Natural Earth"
+    }
+  },
+  "layers": [
+    {
+      "id": "lack-of-coping-capacities",
+      "type": "fill",
+      "source": "trend",
+      "source-layer": "trend",
+      "paint": {
+        "fill-color": [
+          "step",
+          [
+            "get",
+            "C"
+          ],
+          "#ffffd4",
+          6.28,
+          "#fed98e",
+          10.51,
+          "#fe9929",
+          12.55,
+          "#d95f0e",
+          45.1,
+          "#993404"
+        ],
+        "fill-opacity": 0.85
+      }
+    },
+    {
+      "id": "lack-of-coping-capacities-outline",
+      "type": "line",
+      "source": "trend",
+      "source-layer": "trend",
+      "paint": {
+        "line-color": "rgba(60,60,60,0.45)",
+        "line-width": 0.4
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+ "package": {
+  "id": "1efb6ee7-051a-440f-a2cf-e652fecccf73",
+  "name": "worldriskindex",
+  "metadata_modified": "2026-09-23T06:13:35.150036",
+  "license_id": "cc-by"
+ },
+ "resources": {
+  "trend_csv": {
+   "name": "WorldRiskIndex Trend Data CSV",
+   "id": "3a2320fa-41b4-4dda-a847-3f397d865378",
+   "url": "https://data.humdata.org/dataset/1efb6ee7-051a-440f-a2cf-e652fecccf73/resource/3a2320fa-41b4-4dda-a847-3f397d865378/download/worldriskindex-trend.csv",
+   "size": 7388728,
+   "last_modified": "2026-09-23T06:06:56.496053"
+  },
+  "archive_csv": {
+   "name": "WorldRiskIndex CSV Data Archive",
+   "id": "9dd7ca94-94fe-473a-9f53-277bf6544df1",
+   "url": "https://data.humdata.org/dataset/1efb6ee7-051a-440f-a2cf-e652fecccf73/resource/9dd7ca94-94fe-473a-9f53-277bf6544df1/download/worldriskindex-datasets.zip",
+   "size": 2775065,
+   "last_modified": "2026-09-23T06:07:25.131977"
+  },
+  "meta_xlsx": {
+   "name": "WorldRiskIndex Meta Data",
+   "id": "6aca2f09-ab01-4ff7-a17d-8cac9686cbba",
+   "url": "https://data.humdata.org/dataset/1efb6ee7-051a-440f-a2cf-e652fecccf73/resource/6aca2f09-ab01-4ff7-a17d-8cac9686cbba/download/worldriskindex-meta.xlsx",
+   "size": 41637,
+   "last_modified": "2026-09-23T06:06:32.210899"
+  },
+  "trend_gpkg": {
+   "name": "WorldRiskIndex Trend Data GPKG",
+   "id": "360962d8-ddc6-49e6-a932-127f9b445565",
+   "url": "https://data.humdata.org/dataset/1efb6ee7-051a-440f-a2cf-e652fecccf73/resource/360962d8-ddc6-49e6-a932-127f9b445565/download/worldriskindex-trend.gpkg",
+   "size": 1961984,
+   "last_modified": "2026-09-23T06:07:07.057254"
+  },
+  "archive_gpkg": {
+   "name": "WorldRiskIndex GPKG Data Archive",
+   "id": "09a641cd-d07f-4de9-8cf6-b0fbaa48ff21",
+   "url": "https://data.humdata.org/dataset/1efb6ee7-051a-440f-a2cf-e652fecccf73/resource/09a641cd-d07f-4de9-8cf6-b0fbaa48ff21/download/worldriskindex-geopackages.zip",
+   "size": 20220193,
+   "last_modified": "2026-09-23T06:08:57.014693"
+  },
+  "special_exposure": {
+   "name": "Special Exposure Archive",
+   "id": "b9f8b354-675c-471d-aa17-11a2689823cd",
+   "url": "https://data.humdata.org/dataset/1efb6ee7-051a-440f-a2cf-e652fecccf73/resource/b9f8b354-675c-471d-aa17-11a2689823cd/download/special-exposure-analyses.zip",
+   "size": 160842,
+   "last_modified": "2026-09-23T06:08:59.885187"
+  },
+  "legacy": {
+   "name": "WorldRiskIndex Legacy Data Archive",
+   "id": "a00f93fa-a159-4868-9ce0-7d90f58e3d20",
+   "url": "https://data.humdata.org/dataset/1efb6ee7-051a-440f-a2cf-e652fecccf73/resource/a00f93fa-a159-4868-9ce0-7d90f58e3d20/download/worldriskindex-legacy.zip",
+   "size": 39612087,
+   "last_modified": "2026-09-23T06:11:32.379951"
+  }
+ },
+ "other_resources": [],
+ "checked": "2026-12-25T04:53:40Z",
+ "synced": "2026-12-25T04:53:40Z",
+ "data_synced": "2026-12-25T04:53:40Z"
+}

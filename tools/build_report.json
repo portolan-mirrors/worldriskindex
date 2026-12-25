@@ -1,0 +1,4067 @@
+{
+ "trend": {
+  "rows": 5211,
+  "countries": 193,
+  "years": [
+   2000,
+   2026
+  ],
+  "row_hash": "48182255447822664114318:5211",
+  "bbox": [
+   -180.0,
+   -55.891699,
+   180.0,
+   83.116113
+  ],
+  "columns": [
+   [
+    "country",
+    "VARCHAR"
+   ],
+   [
+    "iso3",
+    "VARCHAR"
+   ],
+   [
+    "year",
+    "BIGINT"
+   ],
+   [
+    "W",
+    "DOUBLE"
+   ],
+   [
+    "E",
+    "DOUBLE"
+   ],
+   [
+    "V",
+    "DOUBLE"
+   ],
+   [
+    "S",
+    "DOUBLE"
+   ],
+   [
+    "C",
+    "DOUBLE"
+   ],
+   [
+    "A",
+    "DOUBLE"
+   ],
+   [
+    "S_01",
+    "DOUBLE"
+   ],
+   [
+    "S_02",
+    "DOUBLE"
+   ],
+   [
+    "S_03",
+    "DOUBLE"
+   ],
+   [
+    "S_04",
+    "DOUBLE"
+   ],
+   [
+    "S_05",
+    "DOUBLE"
+   ],
+   [
+    "C_01",
+    "DOUBLE"
+   ],
+   [
+    "C_02",
+    "DOUBLE"
+   ],
+   [
+    "C_03",
+    "DOUBLE"
+   ],
+   [
+    "A_01",
+    "DOUBLE"
+   ],
+   [
+    "A_02",
+    "DOUBLE"
+   ],
+   [
+    "A_03",
+    "DOUBLE"
+   ],
+   [
+    "EI_01a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_01b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_01c_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_01d_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_01e_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_01f_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_02a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_02b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_02c_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_02d_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_02e_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_02f_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_03a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_03b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_03c_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_03d_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_03e_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_03f_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_04a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_04b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_04c_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_04d_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_04e_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_04f_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_05a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_05b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_05c_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_05d_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_05e_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_05f_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_06a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_06b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_06c_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_06d_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_06e_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_06f_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_07a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_07b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_01_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_02_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_03_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_04_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_05_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_06_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_07_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_01a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_01b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_02a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_02b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_03a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_03b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_04a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_04b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_05a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_05b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_06a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_06b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_07a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_07b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_08a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_08b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_09a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_09b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_10_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_10a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_10b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_11_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_12a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_12b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_13a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_13b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_14a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_14b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_15a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_15b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_15c_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_15d_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_01_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_02_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_03_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_04_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_05_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_06_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_07_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_08_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_09_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_12_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_13_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_14_Norm",
+    "DOUBLE"
+   ],
+   [
+    "CI_01a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "CI_01b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "CI_02a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "CI_02b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "CI_03a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "CI_03b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "CI_04a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "CI_04b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "CI_05a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "CI_05b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "CI_06a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "CI_06b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "CI_07a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "CI_07b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "CI_01_Norm",
+    "DOUBLE"
+   ],
+   [
+    "CI_02_Norm",
+    "DOUBLE"
+   ],
+   [
+    "CI_03_Norm",
+    "DOUBLE"
+   ],
+   [
+    "CI_04_Norm",
+    "DOUBLE"
+   ],
+   [
+    "CI_05_Norm",
+    "DOUBLE"
+   ],
+   [
+    "CI_06_Norm",
+    "DOUBLE"
+   ],
+   [
+    "CI_07_Norm",
+    "DOUBLE"
+   ],
+   [
+    "AI_01a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "AI_01b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "AI_01c_Norm",
+    "DOUBLE"
+   ],
+   [
+    "AI_02a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "AI_02b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "AI_02c_Norm",
+    "DOUBLE"
+   ],
+   [
+    "AI_03a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "AI_03b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "AI_03c_Norm",
+    "DOUBLE"
+   ],
+   [
+    "AI_04a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "AI_04b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "AI_04c_Norm",
+    "DOUBLE"
+   ],
+   [
+    "AI_05a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "AI_05b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "AI_01_Norm",
+    "DOUBLE"
+   ],
+   [
+    "AI_02_Norm",
+    "DOUBLE"
+   ],
+   [
+    "AI_03_Norm",
+    "DOUBLE"
+   ],
+   [
+    "AI_04_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_01a_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_01b_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_01c_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_01d_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_01e_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_01f_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_02a_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_02b_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_02c_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_02d_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_02e_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_02f_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_03a_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_03b_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_03c_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_03d_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_03e_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_03f_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_04a_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_04b_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_04c_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_04d_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_04e_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_04f_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_05a_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_05b_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_05c_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_05d_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_05e_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_05f_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_06a_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_06b_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_06c_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_06d_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_06e_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_06f_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_07a_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_07b_Base",
+    "DOUBLE"
+   ],
+   [
+    "SI_01a_Base",
+    "DOUBLE"
+   ],
+   [
+    "SI_01b_Base",
+    "DOUBLE"
+   ],
+   [
+    "SI_02a_Base",
+    "DOUBLE"
+   ],
+   [
+    "SI_02b_Base",
+    "DOUBLE"
+   ],
+   [
+    "SI_03a_Base",
+    "DOUBLE"
+   ],
+   [
+    "SI_03b_Base",
+    "DOUBLE"
+   ],
+   [
+    "SI_04a_Base",
+    "DOUBLE"
+   ],
+   [
+    "SI_04b_Base",
+    "DOUBLE"
+   ],
+   [
+    "SI_05a_Base",
+    "DOUBLE"
+   ],
+   [
+    "SI_05b_Base",
+    "DOUBLE"
+   ],
+   [
+    "SI_06a_Base",
+    "DOUBLE"
+   ],
+   [
+    "SI_06b_Base",
+    "DOUBLE"
+   ],
+   [
+    "SI_07a_Base",
+    "DOUBLE"
+   ],
+   [
+    "SI_07b_Base",
+    "DOUBLE"
+   ],
+   [
+    "SI_08a_Base",
+    "DOUBLE"
+   ],
+   [
+    "SI_08b_Base",
+    "DOUBLE"
+   ],
+   [
+    "SI_09a_Base",
+    "DOUBLE"
+   ],
+   [
+    "SI_09b_Base",
+    "DOUBLE"
+   ],
+   [
+    "SI_10_Base",
+    "DOUBLE"
+   ],
+   [
+    "SI_10a_Base",
+    "DOUBLE"
+   ],
+   [
+    "SI_10b_Base",
+    "DOUBLE"
+   ],
+   [
+    "SI_11_Base",
+    "DOUBLE"
+   ],
+   [
+    "SI_12a_Base",
+    "DOUBLE"
+   ],
+   [
+    "SI_12b_Base",
+    "DOUBLE"
+   ],
+   [
+    "SI_13a_Base",
+    "DOUBLE"
+   ],
+   [
+    "SI_13b_Base",
+    "DOUBLE"
+   ],
+   [
+    "SI_14a_Base",
+    "DOUBLE"
+   ],
+   [
+    "SI_14b_Base",
+    "DOUBLE"
+   ],
+   [
+    "SI_15a_Base",
+    "DOUBLE"
+   ],
+   [
+    "SI_15b_Base",
+    "DOUBLE"
+   ],
+   [
+    "SI_15c_Base",
+    "DOUBLE"
+   ],
+   [
+    "SI_15d_Base",
+    "DOUBLE"
+   ],
+   [
+    "CI_01a_Base",
+    "DOUBLE"
+   ],
+   [
+    "CI_01b_Base",
+    "DOUBLE"
+   ],
+   [
+    "CI_02a_Base",
+    "DOUBLE"
+   ],
+   [
+    "CI_02b_Base",
+    "DOUBLE"
+   ],
+   [
+    "CI_03a_Base",
+    "DOUBLE"
+   ],
+   [
+    "CI_03b_Base",
+    "DOUBLE"
+   ],
+   [
+    "CI_04a_Base",
+    "DOUBLE"
+   ],
+   [
+    "CI_04b_Base",
+    "DOUBLE"
+   ],
+   [
+    "CI_05a_Base",
+    "DOUBLE"
+   ],
+   [
+    "CI_05b_Base",
+    "DOUBLE"
+   ],
+   [
+    "CI_06a_Base",
+    "DOUBLE"
+   ],
+   [
+    "CI_06b_Base",
+    "DOUBLE"
+   ],
+   [
+    "CI_07a_Base",
+    "DOUBLE"
+   ],
+   [
+    "CI_07b_Base",
+    "DOUBLE"
+   ],
+   [
+    "AI_01a_Base",
+    "DOUBLE"
+   ],
+   [
+    "AI_01b_Base",
+    "DOUBLE"
+   ],
+   [
+    "AI_01c_Base",
+    "DOUBLE"
+   ],
+   [
+    "AI_02a_Base",
+    "DOUBLE"
+   ],
+   [
+    "AI_02b_Base",
+    "DOUBLE"
+   ],
+   [
+    "AI_02c_Base",
+    "DOUBLE"
+   ],
+   [
+    "AI_03a_Base",
+    "DOUBLE"
+   ],
+   [
+    "AI_03b_Base",
+    "DOUBLE"
+   ],
+   [
+    "AI_03c_Base",
+    "DOUBLE"
+   ],
+   [
+    "AI_04a_Base",
+    "BIGINT"
+   ],
+   [
+    "AI_04b_Base",
+    "BIGINT"
+   ],
+   [
+    "AI_04c_Base",
+    "BIGINT"
+   ],
+   [
+    "AI_05a_Base",
+    "DOUBLE"
+   ],
+   [
+    "AI_05b_Base",
+    "DOUBLE"
+   ],
+   [
+    "geometry",
+    "GEOMETRY('OGC:CRS84')"
+   ],
+   [
+    "bbox",
+    "STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE)"
+   ]
+  ],
+  "tile_columns": [
+   "iso3",
+   "country",
+   "year",
+   "W",
+   "E",
+   "V",
+   "S",
+   "C",
+   "A",
+   "W_change_2000"
+  ],
+  "styles": {
+   "worldriskindex": {
+    "breaks": [
+     2.08,
+     3.36,
+     6.32,
+     13.73
+    ],
+    "counts": [
+     37,
+     39,
+     44,
+     34,
+     39
+    ]
+   },
+   "exposure": {
+    "breaks": [
+     0.23,
+     0.75,
+     2.14,
+     8.77
+    ],
+    "counts": [
+     42,
+     42,
+     35,
+     34,
+     40
+    ]
+   },
+   "vulnerability": {
+    "breaks": [
+     10.1,
+     15.98,
+     23.41,
+     32.9
+    ],
+    "counts": [
+     32,
+     40,
+     37,
+     39,
+     45
+    ]
+   },
+   "susceptibility": {
+    "breaks": [
+     8.84,
+     14.44,
+     21.97,
+     44.08
+    ],
+    "counts": [
+     39,
+     38,
+     39,
+     38,
+     39
+    ]
+   },
+   "lack-of-coping-capacities": {
+    "breaks": [
+     6.28,
+     10.51,
+     12.55,
+     45.1
+    ],
+    "counts": [
+     39,
+     38,
+     38,
+     39,
+     39
+    ]
+   },
+   "lack-of-adaptive-capacities": {
+    "breaks": [
+     28.38,
+     39.85,
+     48.66,
+     59.02
+    ],
+    "counts": [
+     39,
+     38,
+     39,
+     38,
+     39
+    ]
+   },
+   "change-since-2000": {
+    "breaks": [
+     -2.0,
+     -0.5,
+     0.5,
+     2.0
+    ],
+    "counts": [
+     21,
+     30,
+     84,
+     35,
+     23
+    ]
+   }
+  }
+ },
+ "archive": {
+  "rows": 5211,
+  "countries": 193,
+  "years": [
+   2000,
+   2026
+  ],
+  "row_hash": "47832917702324173535198:5211",
+  "bbox": [
+   -180.0,
+   -55.891699,
+   180.0,
+   83.116113
+  ],
+  "columns": [
+   [
+    "country",
+    "VARCHAR"
+   ],
+   [
+    "iso3",
+    "VARCHAR"
+   ],
+   [
+    "year",
+    "INTEGER"
+   ],
+   [
+    "source_file",
+    "VARCHAR"
+   ],
+   [
+    "publication_date",
+    "VARCHAR"
+   ],
+   [
+    "methodology",
+    "VARCHAR"
+   ],
+   [
+    "notes",
+    "VARCHAR"
+   ],
+   [
+    "W",
+    "DOUBLE"
+   ],
+   [
+    "E",
+    "DOUBLE"
+   ],
+   [
+    "V",
+    "DOUBLE"
+   ],
+   [
+    "S",
+    "DOUBLE"
+   ],
+   [
+    "C",
+    "DOUBLE"
+   ],
+   [
+    "A",
+    "DOUBLE"
+   ],
+   [
+    "S_01",
+    "DOUBLE"
+   ],
+   [
+    "S_02",
+    "DOUBLE"
+   ],
+   [
+    "S_03",
+    "DOUBLE"
+   ],
+   [
+    "S_04",
+    "DOUBLE"
+   ],
+   [
+    "S_05",
+    "DOUBLE"
+   ],
+   [
+    "C_01",
+    "DOUBLE"
+   ],
+   [
+    "C_02",
+    "DOUBLE"
+   ],
+   [
+    "C_03",
+    "DOUBLE"
+   ],
+   [
+    "A_01",
+    "DOUBLE"
+   ],
+   [
+    "A_02",
+    "DOUBLE"
+   ],
+   [
+    "A_03",
+    "DOUBLE"
+   ],
+   [
+    "EI_01a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_01b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_01c_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_01d_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_01e_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_01f_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_02a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_02b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_02c_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_02d_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_02e_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_02f_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_03a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_03b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_03c_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_03d_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_03e_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_03f_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_04a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_04b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_04c_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_04d_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_04e_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_04f_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_05a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_05b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_05c_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_05d_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_05e_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_05f_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_06a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_06b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_06c_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_06d_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_06e_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_06f_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_07a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_07b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_01_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_02_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_03_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_04_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_05_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_06_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_07_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_01a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_01b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_02a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_02b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_03a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_03b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_04a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_04b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_05a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_05b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_06a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_06b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_07a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_07b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_08a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_08b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_09a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_09b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_10_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_10a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_10b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_11_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_12a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_12b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_13a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_13b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_14a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_14b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_15a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_15b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_15c_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_15d_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_01_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_02_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_03_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_04_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_05_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_06_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_07_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_08_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_09_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_12_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_13_Norm",
+    "DOUBLE"
+   ],
+   [
+    "SI_14_Norm",
+    "DOUBLE"
+   ],
+   [
+    "CI_01a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "CI_01b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "CI_02a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "CI_02b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "CI_03a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "CI_03b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "CI_04a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "CI_04b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "CI_05a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "CI_05b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "CI_06a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "CI_06b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "CI_07a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "CI_07b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "CI_01_Norm",
+    "DOUBLE"
+   ],
+   [
+    "CI_02_Norm",
+    "DOUBLE"
+   ],
+   [
+    "CI_03_Norm",
+    "DOUBLE"
+   ],
+   [
+    "CI_04_Norm",
+    "DOUBLE"
+   ],
+   [
+    "CI_05_Norm",
+    "DOUBLE"
+   ],
+   [
+    "CI_06_Norm",
+    "DOUBLE"
+   ],
+   [
+    "CI_07_Norm",
+    "DOUBLE"
+   ],
+   [
+    "AI_01a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "AI_01b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "AI_01c_Norm",
+    "DOUBLE"
+   ],
+   [
+    "AI_02a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "AI_02b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "AI_02c_Norm",
+    "DOUBLE"
+   ],
+   [
+    "AI_03a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "AI_03b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "AI_03c_Norm",
+    "DOUBLE"
+   ],
+   [
+    "AI_04a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "AI_04b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "AI_04c_Norm",
+    "DOUBLE"
+   ],
+   [
+    "AI_05a_Norm",
+    "DOUBLE"
+   ],
+   [
+    "AI_05b_Norm",
+    "DOUBLE"
+   ],
+   [
+    "AI_01_Norm",
+    "DOUBLE"
+   ],
+   [
+    "AI_02_Norm",
+    "DOUBLE"
+   ],
+   [
+    "AI_03_Norm",
+    "DOUBLE"
+   ],
+   [
+    "AI_04_Norm",
+    "DOUBLE"
+   ],
+   [
+    "EI_01a_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_01b_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_01c_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_01d_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_01e_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_01f_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_02a_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_02b_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_02c_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_02d_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_02e_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_02f_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_03a_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_03b_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_03c_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_03d_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_03e_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_03f_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_04a_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_04b_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_04c_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_04d_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_04e_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_04f_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_05a_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_05b_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_05c_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_05d_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_05e_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_05f_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_06a_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_06b_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_06c_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_06d_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_06e_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_06f_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_07a_Base",
+    "DOUBLE"
+   ],
+   [
+    "EI_07b_Base",
+    "DOUBLE"
+   ],
+   [
+    "SI_01a_Base",
+    "DOUBLE"
+   ],
+   [
+    "SI_01b_Base",
+    "DOUBLE"
+   ],
+   [
+    "SI_02a_Base",
+    "DOUBLE"
+   ],
+   [
+    "SI_02b_Base",
+    "DOUBLE"
+   ],
+   [
+    "SI_03a_Base",
+    "DOUBLE"
+   ],
+   [
+    "SI_03b_Base",
+    "DOUBLE"
+   ],
+   [
+    "SI_04a_Base",
+    "DOUBLE"
+   ],
+   [
+    "SI_04b_Base",
+    "DOUBLE"
+   ],
+   [
+    "SI_05a_Base",
+    "DOUBLE"
+   ],
+   [
+    "SI_05b_Base",
+    "DOUBLE"
+   ],
+   [
+    "SI_06a_Base",
+    "DOUBLE"
+   ],
+   [
+    "SI_06b_Base",
+    "DOUBLE"
+   ],
+   [
+    "SI_07a_Base",
+    "DOUBLE"
+   ],
+   [
+    "SI_07b_Base",
+    "DOUBLE"
+   ],
+   [
+    "SI_08a_Base",
+    "DOUBLE"
+   ],
+   [
+    "SI_08b_Base",
+    "DOUBLE"
+   ],
+   [
+    "SI_09a_Base",
+    "DOUBLE"
+   ],
+   [
+    "SI_09b_Base",
+    "DOUBLE"
+   ],
+   [
+    "SI_10_Base",
+    "DOUBLE"
+   ],
+   [
+    "SI_10a_Base",
+    "DOUBLE"
+   ],
+   [
+    "SI_10b_Base",
+    "DOUBLE"
+   ],
+   [
+    "SI_11_Base",
+    "DOUBLE"
+   ],
+   [
+    "SI_12a_Base",
+    "BIGINT"
+   ],
+   [
+    "SI_12b_Base",
+    "DOUBLE"
+   ],
+   [
+    "SI_13a_Base",
+    "BIGINT"
+   ],
+   [
+    "SI_13b_Base",
+    "DOUBLE"
+   ],
+   [
+    "SI_14a_Base",
+    "DOUBLE"
+   ],
+   [
+    "SI_14b_Base",
+    "DOUBLE"
+   ],
+   [
+    "SI_15a_Base",
+    "DOUBLE"
+   ],
+   [
+    "SI_15b_Base",
+    "DOUBLE"
+   ],
+   [
+    "SI_15c_Base",
+    "DOUBLE"
+   ],
+   [
+    "SI_15d_Base",
+    "DOUBLE"
+   ],
+   [
+    "CI_01a_Base",
+    "DOUBLE"
+   ],
+   [
+    "CI_01b_Base",
+    "DOUBLE"
+   ],
+   [
+    "CI_02a_Base",
+    "DOUBLE"
+   ],
+   [
+    "CI_02b_Base",
+    "DOUBLE"
+   ],
+   [
+    "CI_03a_Base",
+    "DOUBLE"
+   ],
+   [
+    "CI_03b_Base",
+    "DOUBLE"
+   ],
+   [
+    "CI_04a_Base",
+    "DOUBLE"
+   ],
+   [
+    "CI_04b_Base",
+    "DOUBLE"
+   ],
+   [
+    "CI_05a_Base",
+    "DOUBLE"
+   ],
+   [
+    "CI_05b_Base",
+    "DOUBLE"
+   ],
+   [
+    "CI_06a_Base",
+    "DOUBLE"
+   ],
+   [
+    "CI_06b_Base",
+    "DOUBLE"
+   ],
+   [
+    "CI_07a_Base",
+    "DOUBLE"
+   ],
+   [
+    "CI_07b_Base",
+    "DOUBLE"
+   ],
+   [
+    "AI_01a_Base",
+    "DOUBLE"
+   ],
+   [
+    "AI_01b_Base",
+    "DOUBLE"
+   ],
+   [
+    "AI_01c_Base",
+    "DOUBLE"
+   ],
+   [
+    "AI_02a_Base",
+    "DOUBLE"
+   ],
+   [
+    "AI_02b_Base",
+    "DOUBLE"
+   ],
+   [
+    "AI_02c_Base",
+    "DOUBLE"
+   ],
+   [
+    "AI_03a_Base",
+    "DOUBLE"
+   ],
+   [
+    "AI_03b_Base",
+    "DOUBLE"
+   ],
+   [
+    "AI_03c_Base",
+    "DOUBLE"
+   ],
+   [
+    "AI_04a_Base",
+    "BIGINT"
+   ],
+   [
+    "AI_04b_Base",
+    "BIGINT"
+   ],
+   [
+    "AI_04c_Base",
+    "BIGINT"
+   ],
+   [
+    "AI_05a_Base",
+    "DOUBLE"
+   ],
+   [
+    "AI_05b_Base",
+    "DOUBLE"
+   ],
+   [
+    "geometry",
+    "GEOMETRY('OGC:CRS84')"
+   ],
+   [
+    "bbox",
+    "STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE)"
+   ]
+  ],
+  "tile_columns": [
+   "iso3",
+   "country",
+   "W_2000",
+   "W_2001",
+   "W_2002",
+   "W_2003",
+   "W_2004",
+   "W_2005",
+   "W_2006",
+   "W_2007",
+   "W_2008",
+   "W_2009",
+   "W_2010",
+   "W_2011",
+   "W_2012",
+   "W_2013",
+   "W_2014",
+   "W_2015",
+   "W_2016",
+   "W_2017",
+   "W_2018",
+   "W_2019",
+   "W_2020",
+   "W_2021",
+   "W_2022",
+   "W_2023",
+   "W_2024",
+   "W_2025",
+   "W_2026"
+  ],
+  "styles": {
+   "worldriskindex-2000": {
+    "breaks": [
+     2.08,
+     3.36,
+     6.32,
+     13.73
+    ],
+    "counts": [
+     40,
+     36,
+     39,
+     42,
+     36
+    ]
+   },
+   "worldriskindex-2010": {
+    "breaks": [
+     2.08,
+     3.36,
+     6.32,
+     13.73
+    ],
+    "counts": [
+     39,
+     40,
+     37,
+     40,
+     37
+    ]
+   },
+   "worldriskindex-2020": {
+    "breaks": [
+     2.08,
+     3.36,
+     6.32,
+     13.73
+    ],
+    "counts": [
+     42,
+     38,
+     38,
+     33,
+     42
+    ]
+   }
+  },
+  "readme": {
+   "2000": {
+    "publication_date": "23th September 2026",
+    "methodology": "Revision 2026",
+    "notes": "Retroactive calculation"
+   },
+   "2001": {
+    "publication_date": "23th September 2026",
+    "methodology": "Revision 2026",
+    "notes": "Retroactive calculation"
+   },
+   "2002": {
+    "publication_date": "23th September 2026",
+    "methodology": "Revision 2026",
+    "notes": "Retroactive calculation"
+   },
+   "2003": {
+    "publication_date": "23th September 2026",
+    "methodology": "Revision 2026",
+    "notes": "Retroactive calculation"
+   },
+   "2004": {
+    "publication_date": "23th September 2026",
+    "methodology": "Revision 2026",
+    "notes": "Retroactive calculation"
+   },
+   "2005": {
+    "publication_date": "23th September 2026",
+    "methodology": "Revision 2026",
+    "notes": "Retroactive calculation"
+   },
+   "2006": {
+    "publication_date": "23th September 2026",
+    "methodology": "Revision 2026",
+    "notes": "Retroactive calculation"
+   },
+   "2007": {
+    "publication_date": "23th September 2026",
+    "methodology": "Revision 2026",
+    "notes": "Retroactive calculation"
+   },
+   "2008": {
+    "publication_date": "23th September 2026",
+    "methodology": "Revision 2026",
+    "notes": "Retroactive calculation"
+   },
+   "2009": {
+    "publication_date": "23th September 2026",
+    "methodology": "Revision 2026",
+    "notes": "Retroactive calculation"
+   },
+   "2010": {
+    "publication_date": "23th September 2026",
+    "methodology": "Revision 2026",
+    "notes": "Retroactive calculation"
+   },
+   "2011": {
+    "publication_date": "23th September 2026",
+    "methodology": "Revision 2026",
+    "notes": "Retroactive calculation"
+   },
+   "2012": {
+    "publication_date": "23th September 2026",
+    "methodology": "Revision 2026",
+    "notes": "Retroactive calculation"
+   },
+   "2013": {
+    "publication_date": "23th September 2026",
+    "methodology": "Revision 2026",
+    "notes": "Retroactive calculation"
+   },
+   "2014": {
+    "publication_date": "23th September 2026",
+    "methodology": "Revision 2026",
+    "notes": "Retroactive calculation"
+   },
+   "2015": {
+    "publication_date": "23th September 2026",
+    "methodology": "Revision 2026",
+    "notes": "Retroactive calculation"
+   },
+   "2016": {
+    "publication_date": "23th September 2026",
+    "methodology": "Revision 2026",
+    "notes": "Retroactive calculation"
+   },
+   "2017": {
+    "publication_date": "23th September 2026",
+    "methodology": "Revision 2026",
+    "notes": "Retroactive calculation"
+   },
+   "2018": {
+    "publication_date": "23th September 2026",
+    "methodology": "Revision 2026",
+    "notes": "Retroactive calculation"
+   },
+   "2019": {
+    "publication_date": "23th September 2026",
+    "methodology": "Revision 2026",
+    "notes": "Retroactive calculation"
+   },
+   "2020": {
+    "publication_date": "23th September 2026",
+    "methodology": "Revision 2026",
+    "notes": "Retroactive calculation"
+   },
+   "2021": {
+    "publication_date": "23th September 2026",
+    "methodology": "Revision 2026",
+    "notes": "Retroactive calculation"
+   },
+   "2022": {
+    "publication_date": "23th September 2026",
+    "methodology": "Revision 2026",
+    "notes": "Retroactive calculation"
+   },
+   "2023": {
+    "publication_date": "23th September 2026",
+    "methodology": "Revision 2026",
+    "notes": "Retroactive calculation"
+   },
+   "2024": {
+    "publication_date": "23th September 2026",
+    "methodology": "Revision 2026",
+    "notes": "Retroactive calculation"
+   },
+   "2025": {
+    "publication_date": "23th September 2026",
+    "methodology": "Revision 2026",
+    "notes": "Retroactive calculation"
+   },
+   "2026": {
+    "publication_date": "23th September 2026",
+    "methodology": "Revision 2026",
+    "notes": "None"
+   }
+  },
+  "rows_differing_from_trend": 0
+ },
+ "_dictionary": [
+  {
+   "Code": "Country",
+   "Variable": "Country Name",
+   "Type": null,
+   "Unit": null,
+   "Latest Year": null,
+   "Data Provider": "United Nations Statistics Division",
+   "Data Codes": null,
+   "Last Access": "2026-04-30",
+   "URL": "https://unstats.un.org/unsd/methodology/m49/"
+  },
+  {
+   "Code": "ISO3",
+   "Variable": "Three Digit Country Code",
+   "Type": null,
+   "Unit": null,
+   "Latest Year": null,
+   "Data Provider": "United Nations Statistics Division",
+   "Data Codes": null,
+   "Last Access": "2026-04-30",
+   "URL": "https://unstats.un.org/unsd/methodology/m49/"
+  },
+  {
+   "Code": "W",
+   "Variable": "WorldRiskIndex",
+   "Type": "Index",
+   "Unit": null,
+   "Latest Year": null,
+   "Data Provider": null,
+   "Data Codes": "Geometric Mean of E And V",
+   "Last Access": null,
+   "URL": null
+  },
+  {
+   "Code": "E",
+   "Variable": "Exposition",
+   "Type": "Sphere",
+   "Unit": null,
+   "Latest Year": null,
+   "Data Provider": "Own Calculations",
+   "Data Codes": "Geometric Mean Of EI_01, EI_02, EI_03, EI_04, EI_05, EI_06 And EI_07",
+   "Last Access": null,
+   "URL": null
+  },
+  {
+   "Code": "EI_01",
+   "Variable": "Earthquakes",
+   "Type": "Domain",
+   "Unit": null,
+   "Latest Year": null,
+   "Data Provider": "Own Calculations",
+   "Data Codes": "Geometric Mean Of EI_01a, EI_01b, EI_01c, EI_01d, EI_01e And EI_01f",
+   "Last Access": null,
+   "URL": null
+  },
+  {
+   "Code": "EI_01a",
+   "Variable": "Annually Averaged Population Exposed To Strong Intensity (Peak Ground Acceleration 0.1 g Or Higher)",
+   "Type": "Indicator",
+   "Unit": "Number",
+   "Latest Year": 2026,
+   "Data Provider": "Global Facility For Disaster Reduction And Recovery / WorldPop Population Data",
+   "Data Codes": "Weighted Mean Of Sums Of Affected Raster Cell Counts; Weights Given By Inverse Of Return Periods",
+   "Last Access": "2026-04-30",
+   "URL": "https://www.geonode-gfdrrlab.org/; https://www.worldpop.org/datacatalog/"
+  },
+  {
+   "Code": "EI_01b",
+   "Variable": "Annually Averaged Population Exposed To Strong Intensity (Peak Ground Acceleration 0.1 g Or Higher)",
+   "Type": "Indicator",
+   "Unit": "Percent",
+   "Latest Year": 2026,
+   "Data Provider": "Global Facility For Disaster Reduction And Recovery / WorldPop Population Data",
+   "Data Codes": "Weighted Mean Of Sums Of Affected Raster Cell Shares; Weights Given By Inverse Of Return Periods",
+   "Last Access": "2026-04-30",
+   "URL": "https://www.geonode-gfdrrlab.org/; https://www.worldpop.org/datacatalog/"
+  },
+  {
+   "Code": "EI_01c",
+   "Variable": "Annually Averaged Population Exposed To Severe Intensity (Peak Ground Acceleration 0.2 g Or Higher)",
+   "Type": "Indicator",
+   "Unit": "Number",
+   "Latest Year": 2026,
+   "Data Provider": "Global Facility For Disaster Reduction And Recovery / WorldPop Population Data",
+   "Data Codes": "Weighted Mean Of Sums Of Affected Raster Cell Counts; Weights Given By Inverse Of Return Periods",
+   "Last Access": "2026-04-30",
+   "URL": "https://www.geonode-gfdrrlab.org/; https://www.worldpop.org/datacatalog/"
+  },
+  {
+   "Code": "EI_01d",
+   "Variable": "Annually Averaged Population Exposed To Severe Intensity (Peak Ground Acceleration 0.2 g Or Higher)",
+   "Type": "Indicator",
+   "Unit": "Percent",
+   "Latest Year": 2026,
+   "Data Provider": "Global Facility For Disaster Reduction And Recovery / WorldPop Population Data",
+   "Data Codes": "Weighted Mean Of Sums Of Affected Raster Cell Shares; Weights Given By Inverse Of Return Periods",
+   "Last Access": "2026-04-30",
+   "URL": "https://www.geonode-gfdrrlab.org/; https://www.worldpop.org/datacatalog/"
+  },
+  {
+   "Code": "EI_01e",
+   "Variable": "Annually Averaged Population Exposed To Extreme Intensity (Peak Ground Acceleration 0.4 g Or Higher)",
+   "Type": "Indicator",
+   "Unit": "Number",
+   "Latest Year": 2026,
+   "Data Provider": "Global Facility For Disaster Reduction And Recovery / WorldPop Population Data",
+   "Data Codes": "Weighted Mean Of Sums Of Affected Raster Cell Counts; Weights Given By Inverse Of Return Periods",
+   "Last Access": "2026-04-30",
+   "URL": "https://www.geonode-gfdrrlab.org/; https://www.worldpop.org/datacatalog/"
+  },
+  {
+   "Code": "EI_01f",
+   "Variable": "Annually Averaged Population Exposed To Extreme Intensity (Peak Ground Acceleration 0.4 g Or Higher)",
+   "Type": "Indicator",
+   "Unit": "Percent",
+   "Latest Year": 2026,
+   "Data Provider": "Global Facility For Disaster Reduction And Recovery / WorldPop Population Data",
+   "Data Codes": "Weighted Mean Of Sums Of Affected Raster Cell Shares; Weights Given By Inverse Of Return Periods",
+   "Last Access": "2026-04-30",
+   "URL": "https://www.geonode-gfdrrlab.org/; https://www.worldpop.org/datacatalog/"
+  },
+  {
+   "Code": "EI_02",
+   "Variable": "Tsunamis",
+   "Type": "Domain",
+   "Unit": null,
+   "Latest Year": null,
+   "Data Provider": "Own Calculations",
+   "Data Codes": "Geometric Mean Of EI_02a, EI_02b, EI_02c, EI_02d, EI_02e And EI_02f",
+   "Last Access": null,
+   "URL": null
+  },
+  {
+   "Code": "EI_02a",
+   "Variable": "Annually Averaged Population Exposed To Strong Intensity (Coastal Run-Up Height 1.0 m Or Higher)",
+   "Type": "Indicator",
+   "Unit": "Number",
+   "Latest Year": 2026,
+   "Data Provider": "Global Facility For Disaster Reduction And Recovery / WorldPop Population Data",
+   "Data Codes": "Weighted Mean Of Sums Of Affected Raster Cell Counts; Weights Given By Inverse Of Return Periods",
+   "Last Access": "2026-04-30",
+   "URL": "https://www.geonode-gfdrrlab.org/; https://www.worldpop.org/datacatalog/"
+  },
+  {
+   "Code": "EI_02b",
+   "Variable": "Annually Averaged Population Exposed To Strong Intensity (Coastal Run-Up Height 1.0 m Or Higher)",
+   "Type": "Indicator",
+   "Unit": "Percent",
+   "Latest Year": 2026,
+   "Data Provider": "Global Facility For Disaster Reduction And Recovery / WorldPop Population Data",
+   "Data Codes": "Weighted Mean Of Sums Of Affected Raster Cell Shares; Weights Given By Inverse Of Return Periods",
+   "Last Access": "2026-04-30",
+   "URL": "https://www.geonode-gfdrrlab.org/; https://www.worldpop.org/datacatalog/"
+  },
+  {
+   "Code": "EI_02c",
+   "Variable": "Annually Averaged Population Exposed To Severe Intensity (Coastal Run-Up Height 3.0 m Or Higher)",
+   "Type": "Indicator",
+   "Unit": "Number",
+   "Latest Year": 2026,
+   "Data Provider": "Global Facility For Disaster Reduction And Recovery / WorldPop Population Data",
+   "Data Codes": "Weighted Mean Of Sums Of Affected Raster Cell Counts; Weights Given By Inverse Of Return Periods",
+   "Last Access": "2026-04-30",
+   "URL": "https://www.geonode-gfdrrlab.org/; https://www.worldpop.org/datacatalog/"
+  },
+  {
+   "Code": "EI_02d",
+   "Variable": "Annually Averaged Population Exposed To Severe Intensity (Coastal Run-Up Height 3.0 m Or Higher)",
+   "Type": "Indicator",
+   "Unit": "Percent",
+   "Latest Year": 2026,
+   "Data Provider": "Global Facility For Disaster Reduction And Recovery / WorldPop Population Data",
+   "Data Codes": "Weighted Mean Of Sums Of Affected Raster Cell Shares; Weights Given By Inverse Of Return Periods",
+   "Last Access": "2026-04-30",
+   "URL": "https://www.geonode-gfdrrlab.org/; https://www.worldpop.org/datacatalog/"
+  },
+  {
+   "Code": "EI_02e",
+   "Variable": "Annually Averaged Population Exposed To Extreme Intensity (Coastal Run-Up Height 5.0 m Or Higher)",
+   "Type": "Indicator",
+   "Unit": "Number",
+   "Latest Year": 2026,
+   "Data Provider": "Global Facility For Disaster Reduction And Recovery / WorldPop Population Data",
+   "Data Codes": "Weighted Mean Of Sums Of Affected Raster Cell Counts; Weights Given By Inverse Of Return Periods",
+   "Last Access": "2026-04-30",
+   "URL": "https://www.geonode-gfdrrlab.org/; https://www.worldpop.org/datacatalog/"
+  },
+  {
+   "Code": "EI_02f",
+   "Variable": "Annually Averaged Population Exposed To Extreme Intensity (Coastal Run-Up Height 5.0 m Or Higher)",
+   "Type": "Indicator",
+   "Unit": "Percent",
+   "Latest Year": 2026,
+   "Data Provider": "Global Facility For Disaster Reduction And Recovery / WorldPop Population Data",
+   "Data Codes": "Weighted Mean Of Sums Of Affected Raster Cell Shares; Weights Given By Inverse Of Return Periods",
+   "Last Access": "2026-04-30",
+   "URL": "https://www.geonode-gfdrrlab.org/; https://www.worldpop.org/datacatalog/"
+  },
+  {
+   "Code": "EI_03",
+   "Variable": "Coastal Floodings",
+   "Type": "Domain",
+   "Unit": null,
+   "Latest Year": null,
+   "Data Provider": "Own Calculations",
+   "Data Codes": "Geometric Mean Of EI_03a, EI_03b, EI_03c, EI_03d, EI_03e And EI_03f",
+   "Last Access": null,
+   "URL": null
+  },
+  {
+   "Code": "EI_03a",
+   "Variable": "Annually Averaged Population Exposed To Strong Intensity (Inundation Height 0.5 m Or Higher)",
+   "Type": "Indicator",
+   "Unit": "Number",
+   "Latest Year": 2026,
+   "Data Provider": "Global Facility For Disaster Reduction And Recovery / WorldPop Population Data",
+   "Data Codes": "Weighted Mean Of Sums Of Affected Raster Cell Counts; Weights Given By Inverse Of Return Periods",
+   "Last Access": "2026-04-30",
+   "URL": "https://www.geonode-gfdrrlab.org/; https://www.worldpop.org/datacatalog/"
+  },
+  {
+   "Code": "EI_03b",
+   "Variable": "Annually Averaged Population Exposed To Strong Intensity (Inundation Height 0.5 m Or Higher)",
+   "Type": "Indicator",
+   "Unit": "Percent",
+   "Latest Year": 2026,
+   "Data Provider": "Global Facility For Disaster Reduction And Recovery / WorldPop Population Data",
+   "Data Codes": "Weighted Mean Of Sums Of Affected Raster Cell Shares; Weights Given By Inverse Of Return Periods",
+   "Last Access": "2026-04-30",
+   "URL": "https://www.geonode-gfdrrlab.org/; https://www.worldpop.org/datacatalog/"
+  },
+  {
+   "Code": "EI_03c",
+   "Variable": "Annually Averaged Population Exposed To Severe Intensity (Inundation Height 1.0 m Or Higher)",
+   "Type": "Indicator",
+   "Unit": "Number",
+   "Latest Year": 2026,
+   "Data Provider": "Global Facility For Disaster Reduction And Recovery / WorldPop Population Data",
+   "Data Codes": "Weighted Mean Of Sums Of Affected Raster Cell Counts; Weights Given By Inverse Of Return Periods",
+   "Last Access": "2026-04-30",
+   "URL": "https://www.geonode-gfdrrlab.org/; https://www.worldpop.org/datacatalog/"
+  },
+  {
+   "Code": "EI_03d",
+   "Variable": "Annually Averaged Population Exposed To Severe Intensity (Inundation Height 1.0 m Or Higher)",
+   "Type": "Indicator",
+   "Unit": "Percent",
+   "Latest Year": 2026,
+   "Data Provider": "Global Facility For Disaster Reduction And Recovery / WorldPop Population Data",
+   "Data Codes": "Weighted Mean Of Sums Of Affected Raster Cell Shares; Weights Given By Inverse Of Return Periods",
+   "Last Access": "2026-04-30",
+   "URL": "https://www.geonode-gfdrrlab.org/; https://www.worldpop.org/datacatalog/"
+  },
+  {
+   "Code": "EI_03e",
+   "Variable": "Annually Averaged Population Exposed To Extreme Intensity (Inundation Height 2.0 m Or Higher)",
+   "Type": "Indicator",
+   "Unit": "Number",
+   "Latest Year": 2026,
+   "Data Provider": "Global Facility For Disaster Reduction And Recovery / WorldPop Population Data",
+   "Data Codes": "Weighted Mean Of Sums Of Affected Raster Cell Counts; Weights Given By Inverse Of Return Periods",
+   "Last Access": "2026-04-30",
+   "URL": "https://www.geonode-gfdrrlab.org/; https://www.worldpop.org/datacatalog/"
+  },
+  {
+   "Code": "EI_03f",
+   "Variable": "Annually Averaged Population Exposed To Extreme Intensity (Inundation Height 2.0 m Or Higher)",
+   "Type": "Indicator",
+   "Unit": "Percent",
+   "Latest Year": 2026,
+   "Data Provider": "Global Facility For Disaster Reduction And Recovery / WorldPop Population Data",
+   "Data Codes": "Weighted Mean Of Sums Of Affected Raster Cell Shares; Weights Given By Inverse Of Return Periods",
+   "Last Access": "2026-04-30",
+   "URL": "https://www.geonode-gfdrrlab.org/; https://www.worldpop.org/datacatalog/"
+  },
+  {
+   "Code": "EI_04",
+   "Variable": "Riverine Floodings",
+   "Type": "Domain",
+   "Unit": null,
+   "Latest Year": null,
+   "Data Provider": "Own Calculations",
+   "Data Codes": "Geometric Mean Of EI_04a, EI_04b, EI_04c, EI_04d, EI_04e And EI_04f",
+   "Last Access": null,
+   "URL": null
+  },
+  {
+   "Code": "EI_04a",
+   "Variable": "Annually Averaged Population Exposed To Strong Intensity (Inundation Height 0.5 m Or Higher)",
+   "Type": "Indicator",
+   "Unit": "Number",
+   "Latest Year": 2026,
+   "Data Provider": "Joint Research Center & WorldPop Population Data",
+   "Data Codes": "Weighted Mean Of Sums Of Affected Raster Cell Counts; Weights Given By Inverse Of Return Periods",
+   "Last Access": "2026-04-30",
+   "URL": "https://data.jrc.ec.europa.eu/collection/id-0054#datasets; https://www.worldpop.org/datacatalog/"
+  },
+  {
+   "Code": "EI_04b",
+   "Variable": "Annually Averaged Population Exposed To Strong Intensity (Inundation Height 0.5 m Or Higher)",
+   "Type": "Indicator",
+   "Unit": "Percent",
+   "Latest Year": 2026,
+   "Data Provider": "Joint Research Center & WorldPop Population Data",
+   "Data Codes": "Weighted Mean Of Sums Of Affected Raster Cell Shares; Weights Given By Inverse Of Return Periods",
+   "Last Access": "2026-04-30",
+   "URL": "https://data.jrc.ec.europa.eu/collection/id-0054#datasets; https://www.worldpop.org/datacatalog/"
+  },
+  {
+   "Code": "EI_04c",
+   "Variable": "Annually Averaged Population Exposed To Severe Intensity (Inundation Height 1.0 m Or Higher)",
+   "Type": "Indicator",
+   "Unit": "Number",
+   "Latest Year": 2026,
+   "Data Provider": "Joint Research Center & WorldPop Population Data",
+   "Data Codes": "Weighted Mean Of Sums Of Affected Raster Cell Counts; Weights Given By Inverse Of Return Periods",
+   "Last Access": "2026-04-30",
+   "URL": "https://data.jrc.ec.europa.eu/collection/id-0054#datasets; https://www.worldpop.org/datacatalog/"
+  },
+  {
+   "Code": "EI_04d",
+   "Variable": "Annually Averaged Population Exposed To Severe Intensity (Inundation Height 1.0 m Or Higher)",
+   "Type": "Indicator",
+   "Unit": "Percent",
+   "Latest Year": 2026,
+   "Data Provider": "Joint Research Center & WorldPop Population Data",
+   "Data Codes": "Weighted Mean Of Sums Of Affected Raster Cell Shares; Weights Given By Inverse Of Return Periods",
+   "Last Access": "2026-04-30",
+   "URL": "https://data.jrc.ec.europa.eu/collection/id-0054#datasets; https://www.worldpop.org/datacatalog/"
+  },
+  {
+   "Code": "EI_04e",
+   "Variable": "Annually Averaged Population Exposed To Extreme Intensity (Inundation Height 2.0 m Or Higher)",
+   "Type": "Indicator",
+   "Unit": "Number",
+   "Latest Year": 2026,
+   "Data Provider": "Joint Research Center & WorldPop Population Data",
+   "Data Codes": "Weighted Mean Of Sums Of Affected Raster Cell Counts; Weights Given By Inverse Of Return Periods",
+   "Last Access": "2026-04-30",
+   "URL": "https://data.jrc.ec.europa.eu/collection/id-0054#datasets; https://www.worldpop.org/datacatalog/"
+  },
+  {
+   "Code": "EI_04f",
+   "Variable": "Annually Averaged Population Exposed To Extreme Intensity (Inundation Height 2.0 m Or Higher)",
+   "Type": "Indicator",
+   "Unit": "Percent",
+   "Latest Year": 2026,
+   "Data Provider": "Joint Research Center & WorldPop Population Data",
+   "Data Codes": "Weighted Mean Of Sums Of Affected Raster Cell Shares; Weights Given By Inverse Of Return Periods",
+   "Last Access": "2026-04-30",
+   "URL": "https://data.jrc.ec.europa.eu/collection/id-0054#datasets; https://www.worldpop.org/datacatalog/"
+  },
+  {
+   "Code": "EI_05",
+   "Variable": "Cyclones",
+   "Type": "Domain",
+   "Unit": null,
+   "Latest Year": null,
+   "Data Provider": "Own Calculations",
+   "Data Codes": "Geometric Mean Of EI_05a, EI_05b, EI_05c, EI_05d, EI_05e And EI_05f",
+   "Last Access": null,
+   "URL": null
+  },
+  {
+   "Code": "EI_05a",
+   "Variable": "Annually Averaged Population Exposed To Strong Intensity (Sustained Speeds 119 km/h Or Higher)",
+   "Type": "Indicator",
+   "Unit": "Number",
+   "Latest Year": 2026,
+   "Data Provider": "Global Facility For Disaster Reduction And Recovery / WorldPop Population Data",
+   "Data Codes": "Weighted Mean Of Sums Of Affected Raster Cell Counts; Weights Given By Inverse Of Return Periods",
+   "Last Access": "2026-04-30",
+   "URL": "https://www.geonode-gfdrrlab.org/; https://www.worldpop.org/datacatalog/"
+  },
+  {
+   "Code": "EI_05b",
+   "Variable": "Annually Averaged Population Exposed To Strong Intensity (Sustained Speeds 119 km/h Or Higher)",
+   "Type": "Indicator",
+   "Unit": "Percent",
+   "Latest Year": 2026,
+   "Data Provider": "Global Facility For Disaster Reduction And Recovery / WorldPop Population Data",
+   "Data Codes": "Weighted Mean Of Sums Of Affected Raster Cell Shares; Weights Given By Inverse Of Return Periods",
+   "Last Access": "2026-04-30",
+   "URL": "https://www.geonode-gfdrrlab.org/; https://www.worldpop.org/datacatalog/"
+  },
+  {
+   "Code": "EI_05c",
+   "Variable": "Annually Averaged Population Exposed To Severe Intensity (Sustained Speeds 154 km/h Or Higher)",
+   "Type": "Indicator",
+   "Unit": "Number",
+   "Latest Year": 2026,
+   "Data Provider": "Global Facility For Disaster Reduction And Recovery / WorldPop Population Data",
+   "Data Codes": "Weighted Mean Of Sums Of Affected Raster Cell Counts; Weights Given By Inverse Of Return Periods",
+   "Last Access": "2026-04-30",
+   "URL": "https://www.geonode-gfdrrlab.org/; https://www.worldpop.org/datacatalog/"
+  },
+  {
+   "Code": "EI_05d",
+   "Variable": "Annually Averaged Population Exposed To Severe Intensity (Sustained Speeds 154 km/h Or Higher)",
+   "Type": "Indicator",
+   "Unit": "Percent",
+   "Latest Year": 2026,
+   "Data Provider": "Global Facility For Disaster Reduction And Recovery / WorldPop Population Data",
+   "Data Codes": "Weighted Mean Of Sums Of Affected Raster Cell Shares; Weights Given By Inverse Of Return Periods",
+   "Last Access": "2026-04-30",
+   "URL": "https://www.geonode-gfdrrlab.org/; https://www.worldpop.org/datacatalog/"
+  },
+  {
+   "Code": "EI_05e",
+   "Variable": "Annually Averaged Population Exposed To Extreme Intensity (Sustained Speeds 178 km/h Or Higher)",
+   "Type": "Indicator",
+   "Unit": "Number",
+   "Latest Year": 2026,
+   "Data Provider": "Global Facility For Disaster Reduction And Recovery / WorldPop Population Data",
+   "Data Codes": "Weighted Mean Of Sums Of Affected Raster Cell Counts; Weights Given By Inverse Of Return Periods",
+   "Last Access": "2026-04-30",
+   "URL": "https://www.geonode-gfdrrlab.org/; https://www.worldpop.org/datacatalog/"
+  },
+  {
+   "Code": "EI_05f",
+   "Variable": "Annually Averaged Population Exposed To Extreme Intensity (Sustained Speeds 178 km/h Or Higher)",
+   "Type": "Indicator",
+   "Unit": "Percent",
+   "Latest Year": 2026,
+   "Data Provider": "Global Facility For Disaster Reduction And Recovery / WorldPop Population Data",
+   "Data Codes": "Weighted Mean Of Sums Of Affected Raster Cell Shares; Weights Given By Inverse Of Return Periods",
+   "Last Access": "2026-04-30",
+   "URL": "https://www.geonode-gfdrrlab.org/; https://www.worldpop.org/datacatalog/"
+  },
+  {
+   "Code": "EI_06",
+   "Variable": "Droughts",
+   "Type": "Domain",
+   "Unit": null,
+   "Latest Year": null,
+   "Data Provider": "Own Calculations",
+   "Data Codes": "Geometric Mean Of EI_06a, EI_06b, EI_06c, EI_06d, EI_06e And EI_06f",
+   "Last Access": null,
+   "URL": null
+  },
+  {
+   "Code": "EI_06a",
+   "Variable": "Annually Averaged Population Exposed To Strong Intensity (6-Month SPEI 2.0 Or Higher)",
+   "Type": "Indicator",
+   "Unit": "Number",
+   "Latest Year": 2026,
+   "Data Provider": "Institute for International Law of Peace and Armed Conflict / WorldPop Population Data",
+   "Data Codes": "Weighted Mean Of Sums Of Affected Raster Cell Counts; Weights Given By Inverse Of Return Periods",
+   "Last Access": "2026-04-30",
+   "URL": "https://data.humdata.org/dataset/global-drought-hazard; https://www.worldpop.org/datacatalog/"
+  },
+  {
+   "Code": "EI_06b",
+   "Variable": "Annually Averaged Population Exposed To Strong Intensity (6-Month SPEI 2.0 Or Higher)",
+   "Type": "Indicator",
+   "Unit": "Percent",
+   "Latest Year": 2026,
+   "Data Provider": "Institute for International Law of Peace and Armed Conflict / WorldPop Population Data",
+   "Data Codes": "Weighted Mean Of Sums Of Affected Raster Cell Shares; Weights Given By Inverse Of Return Periods",
+   "Last Access": "2026-04-30",
+   "URL": "https://data.humdata.org/dataset/global-drought-hazard; https://www.worldpop.org/datacatalog/"
+  },
+  {
+   "Code": "EI_06c",
+   "Variable": "Annually Averaged Population Exposed To Severe Intensity (6-Month SPEI 2.5 Or Higher)",
+   "Type": "Indicator",
+   "Unit": "Number",
+   "Latest Year": 2026,
+   "Data Provider": "Institute for International Law of Peace and Armed Conflict / WorldPop Population Data",
+   "Data Codes": "Weighted Mean Of Sums Of Affected Raster Cell Counts; Weights Given By Inverse Of Return Periods",
+   "Last Access": "2026-04-30",
+   "URL": "https://data.humdata.org/dataset/global-drought-hazard; https://www.worldpop.org/datacatalog/"
+  },
+  {
+   "Code": "EI_06d",
+   "Variable": "Annually Averaged Population Exposed To Severe Intensity (6-Month SPEI 2.5 Or Higher)",
+   "Type": "Indicator",
+   "Unit": "Percent",
+   "Latest Year": 2026,
+   "Data Provider": "Institute for International Law of Peace and Armed Conflict / WorldPop Population Data",
+   "Data Codes": "Weighted Mean Of Sums Of Affected Raster Cell Shares; Weights Given By Inverse Of Return Periods",
+   "Last Access": "2026-04-30",
+   "URL": "https://data.humdata.org/dataset/global-drought-hazard; https://www.worldpop.org/datacatalog/"
+  },
+  {
+   "Code": "EI_06e",
+   "Variable": "Annually Averaged Population Exposed To Extreme Intensity (6-Month SPEI 3.0 Or Higher)",
+   "Type": "Indicator",
+   "Unit": "Number",
+   "Latest Year": 2026,
+   "Data Provider": "Institute for International Law of Peace and Armed Conflict / WorldPop Population Data",
+   "Data Codes": "Weighted Mean Of Sums Of Affected Raster Cell Counts; Weights Given By Inverse Of Return Periods",
+   "Last Access": "2026-04-30",
+   "URL": "https://data.humdata.org/dataset/global-drought-hazard; https://www.worldpop.org/datacatalog/"
+  },
+  {
+   "Code": "EI_06f",
+   "Variable": "Annually Averaged Population Exposed To Extreme Intensity (6-Month SPEI 3.0 Or Higher)",
+   "Type": "Indicator",
+   "Unit": "Percent",
+   "Latest Year": 2026,
+   "Data Provider": "Institute for International Law of Peace and Armed Conflict / WorldPop Population Data",
+   "Data Codes": "Weighted Mean Of Sums Of Affected Raster Cell Shares; Weights Given By Inverse Of Return Periods",
+   "Last Access": "2026-04-30",
+   "URL": "https://data.humdata.org/dataset/global-drought-hazard; https://www.worldpop.org/datacatalog/"
+  },
+  {
+   "Code": "EI_07",
+   "Variable": "Sea Level Rise",
+   "Type": "Domain",
+   "Unit": null,
+   "Latest Year": null,
+   "Data Provider": "Own Calculations",
+   "Data Codes": "Geometric Mean Of EI_07a And EI_07b",
+   "Last Access": null,
+   "URL": null
+  },
+  {
+   "Code": "EI_07a",
+   "Variable": "Potentially Exposed Population To Projected Sea Level Rise (Inundation Height Up To 1.0 m)",
+   "Type": "Indicator",
+   "Unit": "Number",
+   "Latest Year": 2026,
+   "Data Provider": "Center For Remote Sensing Of Ice Sheets / WorldPop Population Data",
+   "Data Codes": "Weighted Mean Of Sums Of Affected Raster Cell Counts; Weights Given By Inverse Of Return Periods",
+   "Last Access": "2026-04-30",
+   "URL": "https://data.cresis.ku.edu/; https://www.worldpop.org/datacatalog/"
+  },
+  {
+   "Code": "EI_07b",
+   "Variable": "Potentially Exposed Population To Projected Sea Level Rise (Inundation Height Up To 1.0 m)",
+   "Type": "Indicator",
+   "Unit": "Percent",
+   "Latest Year": 2026,
+   "Data Provider": "Center For Remote Sensing Of Ice Sheets / WorldPop Population Data",
+   "Data Codes": "Weighted Mean Of Sums Of Affected Raster Cell Shares; Weights Given By Inverse Of Return Periods",
+   "Last Access": "2026-04-30",
+   "URL": "https://data.cresis.ku.edu/; https://www.worldpop.org/datacatalog/"
+  },
+  {
+   "Code": "V",
+   "Variable": "Vulnerability",
+   "Type": "Sphere",
+   "Unit": null,
+   "Latest Year": null,
+   "Data Provider": "Own Calculations",
+   "Data Codes": "Geometric Mean Of S, C And A",
+   "Last Access": null,
+   "URL": null
+  },
+  {
+   "Code": "S",
+   "Variable": "Susceptibility",
+   "Type": "Dimension",
+   "Unit": null,
+   "Latest Year": null,
+   "Data Provider": "Own Calculations",
+   "Data Codes": "Geometric Mean Of S_01, S_02, S_03, S_04 And S_05",
+   "Last Access": null,
+   "URL": null
+  },
+  {
+   "Code": "S_01",
+   "Variable": "Socio-Economic Development",
+   "Type": "Component",
+   "Unit": null,
+   "Latest Year": null,
+   "Data Provider": "Own Calculations",
+   "Data Codes": "Geometric Mean Of SI_01, SI_02, SI_03 And SI_04",
+   "Last Access": null,
+   "URL": null
+  },
+  {
+   "Code": "SI_01",
+   "Variable": "Prospects Of Healthy Lifespans",
+   "Type": "Domain",
+   "Unit": null,
+   "Latest Year": null,
+   "Data Provider": "Own Calculations",
+   "Data Codes": "Geometric Mean Of SI_01a And SI_01b",
+   "Last Access": null,
+   "URL": null
+  },
+  {
+   "Code": "SI_01a",
+   "Variable": "Life Expectancy At Birth",
+   "Type": "Indicator",
+   "Unit": "Years",
+   "Latest Year": 2023,
+   "Data Provider": "United Nations Population Division",
+   "Data Codes": "World Population Prospects 2022",
+   "Last Access": "2026-04-30",
+   "URL": "https://population.un.org/wpp/"
+  },
+  {
+   "Code": "SI_01b",
+   "Variable": "Life Expectancy At Age 70",
+   "Type": "Indicator",
+   "Unit": "Years",
+   "Latest Year": 2023,
+   "Data Provider": "United Nations Population Division",
+   "Data Codes": "World Population Prospects 2022",
+   "Last Access": "2026-04-30",
+   "URL": "https://population.un.org/wpp/"
+  },
+  {
+   "Code": "SI_02",
+   "Variable": "Prospects Of Education And Training",
+   "Type": "Domain",
+   "Unit": null,
+   "Latest Year": null,
+   "Data Provider": "Own Calculations",
+   "Data Codes": "Geometric Mean Of SI_02a And SI_02b",
+   "Last Access": null,
+   "URL": null
+  },
+  {
+   "Code": "SI_02a",
+   "Variable": "Mean Years Of Schooling",
+   "Type": "Indicator",
+   "Unit": "Years",
+   "Latest Year": 2023,
+   "Data Provider": "United Nations Development Program",
+   "Data Codes": "mys",
+   "Last Access": "2026-04-30",
+   "URL": "https://hdr.undp.org/data-center"
+  },
+  {
+   "Code": "SI_02b",
+   "Variable": "School Life Expectancy From Primary To Tertiary Education",
+   "Type": "Indicator",
+   "Unit": "Years",
+   "Latest Year": 2023,
+   "Data Provider": "United Nations Development Program",
+   "Data Codes": "eys",
+   "Last Access": "2026-04-30",
+   "URL": "https://hdr.undp.org/data-center"
+  },
+  {
+   "Code": "SI_03",
+   "Variable": "Prospects Of High Standards Of Living",
+   "Type": "Domain",
+   "Unit": null,
+   "Latest Year": null,
+   "Data Provider": "Own Calculations",
+   "Data Codes": "Geometric Mean Of SI_03a And SI_03b",
+   "Last Access": null,
+   "URL": null
+  },
+  {
+   "Code": "SI_03a",
+   "Variable": "Gross National Income Per Capita",
+   "Type": "Indicator",
+   "Unit": "USD PPP per Capita",
+   "Latest Year": 2023,
+   "Data Provider": "World Bank",
+   "Data Codes": "NY.GNP.MKTP.CN / SP.POP.TOTL",
+   "Last Access": "2026-04-30",
+   "URL": "https://databank.worldbank.org/source/world-development-indicators"
+  },
+  {
+   "Code": "SI_03b",
+   "Variable": "Gross National Savings Per Capita",
+   "Type": "Indicator",
+   "Unit": "USD PPP per Capita",
+   "Latest Year": 2023,
+   "Data Provider": "World Bank",
+   "Data Codes": "NY.GNS.ICTR.CN / SP.POP.TOTL",
+   "Last Access": "2026-04-30",
+   "URL": "https://databank.worldbank.org/source/world-development-indicators"
+  },
+  {
+   "Code": "SI_04",
+   "Variable": "Prospects Of Self-Reliance",
+   "Type": "Domain",
+   "Unit": null,
+   "Latest Year": null,
+   "Data Provider": "Own Calculations",
+   "Data Codes": "Geometric Mean Of SI_04a And SI_04b",
+   "Last Access": null,
+   "URL": null
+  },
+  {
+   "Code": "SI_04a",
+   "Variable": "Net Volume Of Official Aid Received Per Capita",
+   "Type": "Indicator",
+   "Unit": "USD PPP per Capita",
+   "Latest Year": 2023,
+   "Data Provider": "World Bank",
+   "Data Codes": "DT.ODA.ALLD.CD / SP.POP.TOTL",
+   "Last Access": "2026-04-30",
+   "URL": "https://databank.worldbank.org/source/world-development-indicators"
+  },
+  {
+   "Code": "SI_04b",
+   "Variable": "Net Volume Of Personal Remittances Received Per Capita",
+   "Type": "Indicator",
+   "Unit": "USD PPP per Capita",
+   "Latest Year": 2023,
+   "Data Provider": "World Bank",
+   "Data Codes": "(BX.TRF.PWKR.CD.DT – BM.TRF.PWKR.CD.DT) / SP.POP.TOTL",
+   "Last Access": "2026-04-30",
+   "URL": "https://databank.worldbank.org/source/world-development-indicators"
+  },
+  {
+   "Code": "S_02",
+   "Variable": "Socio-Economic Deprivation",
+   "Type": "Component",
+   "Unit": null,
+   "Latest Year": null,
+   "Data Provider": "Own Calculations",
+   "Data Codes": "Geometric Mean Of SI_05, SI_06, SI_07 And SI_08",
+   "Last Access": null,
+   "URL": null
+  },
+  {
+   "Code": "SI_05",
+   "Variable": "Lacking Access To Civil Infrastructure",
+   "Type": "Domain",
+   "Unit": null,
+   "Latest Year": null,
+   "Data Provider": "Own Calculations",
+   "Data Codes": "Geometric Mean Of SI_05a And SI_05b",
+   "Last Access": null,
+   "URL": null
+  },
+  {
+   "Code": "SI_05a",
+   "Variable": "Access To At Least Basic Drinking Water Services",
+   "Type": "Indicator",
+   "Unit": "Percent",
+   "Latest Year": 2023,
+   "Data Provider": "World Bank",
+   "Data Codes": "SH.H2O.BASW.ZS",
+   "Last Access": "2026-04-30",
+   "URL": "https://databank.worldbank.org/source/world-development-indicators"
+  },
+  {
+   "Code": "SI_05b",
+   "Variable": "Access To At Least Basic Sanitation Services",
+   "Type": "Indicator",
+   "Unit": "Percent",
+   "Latest Year": 2023,
+   "Data Provider": "World Bank",
+   "Data Codes": "SH.STA.BASS.ZS",
+   "Last Access": "2026-04-30",
+   "URL": "https://databank.worldbank.org/source/world-development-indicators"
+  },
+  {
+   "Code": "SI_06",
+   "Variable": "Lacking Access To Energy Infrastructure",
+   "Type": "Domain",
+   "Unit": null,
+   "Latest Year": null,
+   "Data Provider": "Own Calculations",
+   "Data Codes": "Geometric Mean Of SI_06a And SI_06b",
+   "Last Access": null,
+   "URL": null
+  },
+  {
+   "Code": "SI_06a",
+   "Variable": "Access To Electricity",
+   "Type": "Indicator",
+   "Unit": "Percent",
+   "Latest Year": 2023,
+   "Data Provider": "World Bank",
+   "Data Codes": "EG.ELC.ACCS.ZS",
+   "Last Access": "2026-04-30",
+   "URL": "https://databank.worldbank.org/source/world-development-indicators"
+  },
+  {
+   "Code": "SI_06b",
+   "Variable": "Access To Clean Cooking Fuels",
+   "Type": "Indicator",
+   "Unit": "Percent",
+   "Latest Year": 2022,
+   "Data Provider": "World Health Organization",
+   "Data Codes": "PHE_HHAIR_PROP_POP_CLEAN_FUELS (5651)",
+   "Last Access": "2026-04-30",
+   "URL": "https://www.who.int/data/gho"
+  },
+  {
+   "Code": "SI_07",
+   "Variable": "Lacking Access To Communication Technology",
+   "Type": "Domain",
+   "Unit": null,
+   "Latest Year": null,
+   "Data Provider": "Own Calculations",
+   "Data Codes": "Geometric Mean Of SI_07a And SI_07b",
+   "Last Access": null,
+   "URL": null
+  },
+  {
+   "Code": "SI_07a",
+   "Variable": "Fixed Broadband Subscriptions",
+   "Type": "Indicator",
+   "Unit": "Units per 1'000 Persons",
+   "Latest Year": 2023,
+   "Data Provider": "World Bank",
+   "Data Codes": "IT.NET.BBND / (SP.POP.TOTL / 1000)",
+   "Last Access": "2026-04-30",
+   "URL": "https://databank.worldbank.org/source/world-development-indicators"
+  },
+  {
+   "Code": "SI_07b",
+   "Variable": "Mobile Cellular Subscriptions",
+   "Type": "Indicator",
+   "Unit": "Units per 1'000 Persons",
+   "Latest Year": 2023,
+   "Data Provider": "World Bank",
+   "Data Codes": "IT.CEL.SETS / (SP.POP.TOTL / 1000)",
+   "Last Access": "2026-04-30",
+   "URL": "https://databank.worldbank.org/source/world-development-indicators"
+  },
+  {
+   "Code": "SI_08",
+   "Variable": "Lacking Food Security",
+   "Type": "Domain",
+   "Unit": null,
+   "Latest Year": null,
+   "Data Provider": "Own Calculations",
+   "Data Codes": "Geometric Mean Of SI_08a And SI_08b",
+   "Last Access": null,
+   "URL": null
+  },
+  {
+   "Code": "SI_08a",
+   "Variable": "Prevalence Of Undernourishment",
+   "Type": "Indicator",
+   "Unit": "Percent",
+   "Latest Year": 2023,
+   "Data Provider": "FAO Food Security Suite",
+   "Data Codes": 210041,
+   "Last Access": "2026-04-30",
+   "URL": "https://www.fao.org/faostat/en/#data"
+  },
+  {
+   "Code": "SI_08b",
+   "Variable": "Average Dietary Energy Supply Adequacy",
+   "Type": "Indicator",
+   "Unit": "Percent",
+   "Latest Year": 2023,
+   "Data Provider": "FAO Food Security Suite",
+   "Data Codes": "21010",
+   "Last Access": "2026-04-30",
+   "URL": "https://www.fao.org/faostat/en/#data"
+  },
+  {
+   "Code": "S_03",
+   "Variable": "Societal Disparities",
+   "Type": "Component",
+   "Unit": null,
+   "Latest Year": null,
+   "Data Provider": "Own Calculations",
+   "Data Codes": "Geometric Mean Of SI_09, SI_10 And SI_11",
+   "Last Access": null,
+   "URL": null
+  },
+  {
+   "Code": "SI_09",
+   "Variable": "Economic Disparities",
+   "Type": "Domain",
+   "Unit": null,
+   "Latest Year": null,
+   "Data Provider": "Own Calculations",
+   "Data Codes": "Geometric Mean Of SI_09a And SI_09b",
+   "Last Access": null,
+   "URL": null
+  },
+  {
+   "Code": "SI_09a",
+   "Variable": "Pre-Tax Income Gini Coefficient",
+   "Type": "Indicator",
+   "Unit": "Coefficient",
+   "Latest Year": 2023,
+   "Data Provider": "World Inequality Database",
+   "Data Codes": "Pre-Tax Income Shares",
+   "Last Access": "2026-04-30",
+   "URL": "https://wid.world/data/"
+  },
+  {
+   "Code": "SI_09b",
+   "Variable": "Pre-Tax Top-Buttom Decile Income Share Ratio",
+   "Type": "Indicator",
+   "Unit": "Coefficient",
+   "Latest Year": 2023,
+   "Data Provider": "World Inequality Database",
+   "Data Codes": "Pre-Tax Income Shares",
+   "Last Access": "2026-04-30",
+   "URL": "https://wid.world/data/"
+  },
+  {
+   "Code": "SI_10",
+   "Variable": "Demographic Disparities",
+   "Type": "Domain",
+   "Unit": null,
+   "Latest Year": null,
+   "Data Provider": "Own Calculations",
+   "Data Codes": "Sum Of SI_10a And SI_10b",
+   "Last Access": null,
+   "URL": null
+  },
+  {
+   "Code": "SI_10a",
+   "Variable": "Young Age Dependency",
+   "Type": "Indicator",
+   "Unit": "Coefficient",
+   "Latest Year": 2023,
+   "Data Provider": "World Bank",
+   "Data Codes": "SP.POP.DPND.YG",
+   "Last Access": "2026-04-30",
+   "URL": "https://databank.worldbank.org/source/world-development-indicators"
+  },
+  {
+   "Code": "SI_10b",
+   "Variable": "Old Age Dependency",
+   "Type": "Indicator",
+   "Unit": "Coefficient",
+   "Latest Year": 2023,
+   "Data Provider": "World Bank",
+   "Data Codes": "SP.POP.DPND.OL",
+   "Last Access": "2026-04-30",
+   "URL": "https://databank.worldbank.org/source/world-development-indicators"
+  },
+  {
+   "Code": "SI_11",
+   "Variable": "Gender Disparities",
+   "Type": "Domain",
+   "Unit": null,
+   "Latest Year": null,
+   "Data Provider": "Own Calculations",
+   "Data Codes": "Reproduction Of UNDP Gender Inequality Index With SI_11a, SI_11b, SI_11c And SI_11d",
+   "Last Access": null,
+   "URL": null
+  },
+  {
+   "Code": "SI_11a",
+   "Variable": "Gender Disparity In Adolescent Fertility",
+   "Type": "Indicator",
+   "Unit": "Coefficient",
+   "Latest Year": 2023,
+   "Data Provider": "United Nations Development Program",
+   "Data Codes": "abr",
+   "Last Access": "2026-04-30",
+   "URL": "https://hdr.undp.org/data-center"
+  },
+  {
+   "Code": "SI_11b",
+   "Variable": "Gender Disparity Of Mean Years Of Schooling",
+   "Type": "Indicator",
+   "Unit": "Coefficient",
+   "Latest Year": 2023,
+   "Data Provider": "United Nations Development Program",
+   "Data Codes": "mys_f; mys_m",
+   "Last Access": "2026-04-30",
+   "URL": "https://hdr.undp.org/data-center"
+  },
+  {
+   "Code": "SI_11c",
+   "Variable": "Gender Disparity Of School Life Expectancy From Primary To Tertiary Education",
+   "Type": "Indicator",
+   "Unit": "Coefficient",
+   "Latest Year": 2023,
+   "Data Provider": "United Nations Development Program",
+   "Data Codes": "eys_f; eys_m",
+   "Last Access": "2026-04-30",
+   "URL": "https://hdr.undp.org/data-center"
+  },
+  {
+   "Code": "SI_11d",
+   "Variable": "Gender Disparity Of Labour Force Participation",
+   "Type": "Indicator",
+   "Unit": "Coefficient",
+   "Latest Year": 2024,
+   "Data Provider": "International Labour Organization",
+   "Data Codes": "EAP_2EAP_SEX_AGE_NB_A",
+   "Last Access": "2026-04-30",
+   "URL": "https://ilostat.ilo.org/data/"
+  },
+  {
+   "Code": "S_04",
+   "Variable": "Vulnerable Populations Due To Violence, Conflicts And Disaster",
+   "Type": "Component",
+   "Unit": null,
+   "Latest Year": null,
+   "Data Provider": "Own Calculations",
+   "Data Codes": "Geometric Mean Of SI_12, SI_13 And SI_14",
+   "Last Access": null,
+   "URL": null
+  },
+  {
+   "Code": "SI_12",
+   "Variable": "Refugees, Asylum Seekers, Returned Refugees And Other Displaced",
+   "Type": "Domain",
+   "Unit": null,
+   "Latest Year": null,
+   "Data Provider": "Own Calculations",
+   "Data Codes": "Sum Of SI_12a And SI_12b",
+   "Last Access": null,
+   "URL": null
+  },
+  {
+   "Code": "SI_12a",
+   "Variable": "Refugees, Asylum Seekers, Returned Refugees And Other Displaced",
+   "Type": "Indicator",
+   "Unit": "Number",
+   "Latest Year": 2025,
+   "Data Provider": "UNHCR Refugee Data Finder",
+   "Data Codes": "REF + ROC + ASY + IDP + IOC + VDA + OOC + STA + RET + RDP",
+   "Last Access": "2026-04-30",
+   "URL": "https://www.unhcr.org/refugee-statistics"
+  },
+  {
+   "Code": "SI_12b",
+   "Variable": "Refugees, Asylum Seekers, Returned Refugees And Other Displaced",
+   "Type": "Indicator",
+   "Unit": "Percent",
+   "Latest Year": 2025,
+   "Data Provider": "UNHCR Refugee Data Finder / World Bank",
+   "Data Codes": "(REF + ROC + ASY + IDP + IOC + VDA + OOC + STA + RET + RDP) / SP.POP.TOTL",
+   "Last Access": "2026-04-30",
+   "URL": "https://www.unhcr.org/refugee-statistics; https://databank.worldbank.org/source/world-development-indicators"
+  },
+  {
+   "Code": "SI_13",
+   "Variable": "Internally Displaced Persons Due To Natural Disasters",
+   "Type": "Domain",
+   "Unit": null,
+   "Latest Year": null,
+   "Data Provider": "Own Calculations",
+   "Data Codes": "Sum Of SI_13a And SI_13b",
+   "Last Access": null,
+   "URL": null
+  },
+  {
+   "Code": "SI_13a",
+   "Variable": "Internally Displaced Persons Due To Natural Disasters",
+   "Type": "Indicator",
+   "Unit": "Number",
+   "Latest Year": 2024,
+   "Data Provider": "International Displacement Monitoring Center",
+   "Data Codes": "Total Number Of IDPs Due To Disasters (Prior To 2008 Extreme Gradient Boosting Is Used To Plausibly Estimate Counts)",
+   "Last Access": "2026-04-30",
+   "URL": "https://www.internal-displacement.org/database/displacement-data"
+  },
+  {
+   "Code": "SI_13b",
+   "Variable": "Internally Displaced Persons Due To Natural Disasters",
+   "Type": "Indicator",
+   "Unit": "Percent",
+   "Latest Year": 2024,
+   "Data Provider": "International Displacement Monitoring Center / World Bank",
+   "Data Codes": "Total Number Of IDPs Due To Disasters / SP.POP.TOTL",
+   "Last Access": "2026-04-30",
+   "URL": "https://www.internal-displacement.org/database/displacement-data; https://databank.worldbank.org/source/world-development-indicators"
+  },
+  {
+   "Code": "SI_14",
+   "Variable": "Internally Displaced Persons Due To Violence And Conflict",
+   "Type": "Domain",
+   "Unit": null,
+   "Latest Year": null,
+   "Data Provider": "Own Calculations",
+   "Data Codes": "Sum Of SI_14a And SI_14b",
+   "Last Access": null,
+   "URL": null
+  },
+  {
+   "Code": "SI_14a",
+   "Variable": "Internally Displaced Persons Due To Violence And Conflict",
+   "Type": "Indicator",
+   "Unit": "Number",
+   "Latest Year": 2024,
+   "Data Provider": "International Displacement Monitoring Center",
+   "Data Codes": "Total Number Of IDPs Due To Conflict (Prior To 2009 Extreme Gradient Boosting Is Used To Plausibly Estimate Counts)",
+   "Last Access": "2026-04-30",
+   "URL": "https://www.internal-displacement.org/database/displacement-data"
+  },
+  {
+   "Code": "SI_14b",
+   "Variable": "Internally Displaced Persons Due To Violence And Conflict",
+   "Type": "Indicator",
+   "Unit": "Percent",
+   "Latest Year": 2024,
+   "Data Provider": "International Displacement Monitoring Center / World Bank",
+   "Data Codes": "Total Number Of IDPs Due To Conflict / SP.POP.TOTL",
+   "Last Access": "2026-04-30",
+   "URL": "https://www.internal-displacement.org/database/displacement-data; https://databank.worldbank.org/source/world-development-indicators"
+  },
+  {
+   "Code": "S_05",
+   "Variable": "Vulnerable Populations Due To Diseases And Epidemics",
+   "Type": "Component",
+   "Unit": null,
+   "Latest Year": null,
+   "Data Provider": "Own Calculations",
+   "Data Codes": "Geometric Mean Of SI_15a, SI_15b, SI_15c And SI_15d",
+   "Last Access": null,
+   "URL": null
+  },
+  {
+   "Code": "SI_15a",
+   "Variable": "Prevalence Of HIV And AIDS",
+   "Type": "Indicator",
+   "Unit": "Cases per 100'000 Persons",
+   "Latest Year": 2023,
+   "Data Provider": "Institute for Health Metrics and Evaluation Global Burden Of Disease Study",
+   "Data Codes": "Measure: Prevalence - Cause: 'HIV/AIDS'",
+   "Last Access": "2026-04-30",
+   "URL": "https://vizhub.healthdata.org/gbd-results/"
+  },
+  {
+   "Code": "SI_15b",
+   "Variable": "Prevalence Of Tuberculosis And Respiratory Diseases",
+   "Type": "Indicator",
+   "Unit": "Cases per 100'000 Persons",
+   "Latest Year": 2023,
+   "Data Provider": "Institute for Health Metrics and Evaluation Global Burden Of Disease Study",
+   "Data Codes": "Measure: Prevalence - Cause: 'Respiratory Infections and Tuberculosis'",
+   "Last Access": "2026-04-30",
+   "URL": "https://vizhub.healthdata.org/gbd-results/"
+  },
+  {
+   "Code": "SI_15c",
+   "Variable": "Prevalence Of Neglegted Tropical Diseases And Malaria",
+   "Type": "Indicator",
+   "Unit": "Cases per 100'000 Persons",
+   "Latest Year": 2023,
+   "Data Provider": "Institute for Health Metrics and Evaluation Global Burden Of Disease Study",
+   "Data Codes": "Measure: Prevalence - Cause: 'Neglected Tropical Diseases and Malaria'",
+   "Last Access": "2026-04-30",
+   "URL": "https://vizhub.healthdata.org/gbd-results/"
+  },
+  {
+   "Code": "SI_15d",
+   "Variable": "Prevalence Of Other Infectious Diseases",
+   "Type": "Indicator",
+   "Unit": "Cases per 100'000 Persons",
+   "Latest Year": 2023,
+   "Data Provider": "Institute for Health Metrics and Evaluation Global Burden Of Disease Study",
+   "Data Codes": "Measure: Prevalence - Cause: 'Other Infectious Diseases'",
+   "Last Access": "2026-04-30",
+   "URL": "https://vizhub.healthdata.org/gbd-results/"
+  },
+  {
+   "Code": "C",
+   "Variable": "Lack Of Coping Capacities",
+   "Type": "Dimension",
+   "Unit": null,
+   "Latest Year": null,
+   "Data Provider": "Own Calculations",
+   "Data Codes": "Geometric Mean Of C_01, C_02 And C_03",
+   "Last Access": null,
+   "URL": null
+  },
+  {
+   "Code": "C_01",
+   "Variable": "Recent Societal Shocks",
+   "Type": "Component",
+   "Unit": null,
+   "Latest Year": null,
+   "Data Provider": "Own Calculations",
+   "Data Codes": "Geometric Mean Of CI_01 And CI_02",
+   "Last Access": null,
+   "URL": null
+  },
+  {
+   "Code": "CI_01",
+   "Variable": "Recent Societal Shocks Due To Natural Disasters",
+   "Type": "Domain",
+   "Unit": null,
+   "Latest Year": null,
+   "Data Provider": "Own Calculations",
+   "Data Codes": "Geometric Mean Of CI_01a And CI_01b",
+   "Last Access": null,
+   "URL": null
+  },
+  {
+   "Code": "CI_01a",
+   "Variable": "Average Population Affected By Disasters In The Last 5 Years",
+   "Type": "Indicator",
+   "Unit": "Number",
+   "Latest Year": 2025,
+   "Data Provider": "Emergency Event Database",
+   "Data Codes": "Five-Year-Average Of Total Number Of Affected (Linearly Weighted 5-Year Moving Average With Higher Weight On Recent Years)",
+   "Last Access": "2026-04-30",
+   "URL": "https://public.emdat.be/"
+  },
+  {
+   "Code": "CI_01b",
+   "Variable": "Average Population Affected By Disasters In The Last 5 Years",
+   "Type": "Indicator",
+   "Unit": "Percent",
+   "Latest Year": 2025,
+   "Data Provider": "Emergency Event Database / World Bank",
+   "Data Codes": "Five-Year-Average Of Total Number Of Affected / SP.POP.TOTL (Linearly Weighted 5-Year Moving Average With Higher Weight On Recent Years)",
+   "Last Access": "2026-04-30",
+   "URL": "https://public.emdat.be/; https://databank.worldbank.org/source/world-development-indicators"
+  },
+  {
+   "Code": "CI_02",
+   "Variable": "Recent Societal Shocks Due To Violence And Conflicts",
+   "Type": "Domain",
+   "Unit": null,
+   "Latest Year": null,
+   "Data Provider": "Own Calculations",
+   "Data Codes": "Geometric Mean Of CI_02a And CI_02b",
+   "Last Access": null,
+   "URL": null
+  },
+  {
+   "Code": "CI_02a",
+   "Variable": "Average Population Killed In Conflicts In The Last 5 Years",
+   "Type": "Indicator",
+   "Unit": "Number",
+   "Latest Year": 2024,
+   "Data Provider": "Uppsala Conflict Data Program",
+   "Data Codes": "Five-Year-Average Of Total Number Of Fatalities",
+   "Last Access": "2026-04-30",
+   "URL": "https://ucdp.uu.se/"
+  },
+  {
+   "Code": "CI_02b",
+   "Variable": "Average Population Killed In Conflicts In The Last 5 Years",
+   "Type": "Indicator",
+   "Unit": "Percent",
+   "Latest Year": 2024,
+   "Data Provider": "Uppsala Conflict Data Program / World Bank",
+   "Data Codes": "Five-Year-Average Of Total Number Of Fatalities / SP.POP.TOTL",
+   "Last Access": "2026-04-30",
+   "URL": "https://ucdp.uu.se/; https://databank.worldbank.org/source/world-development-indicators"
+  },
+  {
+   "Code": "C_02",
+   "Variable": "State And Government",
+   "Type": "Component",
+   "Unit": null,
+   "Latest Year": null,
+   "Data Provider": "Own Calculations",
+   "Data Codes": "Geometric Mean Of CI_03 And CI_04",
+   "Last Access": null,
+   "URL": null
+  },
+  {
+   "Code": "CI_03",
+   "Variable": "Democratic Principles",
+   "Type": "Domain",
+   "Unit": null,
+   "Latest Year": null,
+   "Data Provider": "Own Calculations",
+   "Data Codes": "Geometric Mean Of CI_03a And CI_03b",
+   "Last Access": null,
+   "URL": null
+  },
+  {
+   "Code": "CI_03a",
+   "Variable": "Control Of Corrpution",
+   "Type": "Indicator",
+   "Unit": "Score",
+   "Latest Year": 2023,
+   "Data Provider": "World Bank",
+   "Data Codes": "CC.EST",
+   "Last Access": "2026-04-30",
+   "URL": "https://databank.worldbank.org/source/worldwide-governance-indicators"
+  },
+  {
+   "Code": "CI_03b",
+   "Variable": "Rule Of Law",
+   "Type": "Indicator",
+   "Unit": "Score",
+   "Latest Year": 2023,
+   "Data Provider": "World Bank",
+   "Data Codes": "RL.EST",
+   "Last Access": "2026-04-30",
+   "URL": "https://databank.worldbank.org/source/worldwide-governance-indicators"
+  },
+  {
+   "Code": "CI_04",
+   "Variable": "Governmental Responsibilities",
+   "Type": "Domain",
+   "Unit": null,
+   "Latest Year": null,
+   "Data Provider": "Own Calculations",
+   "Data Codes": "Geometric Mean Of CI_04a And CI_04b",
+   "Last Access": null,
+   "URL": null
+  },
+  {
+   "Code": "CI_04a",
+   "Variable": "Government Effectiveness",
+   "Type": "Indicator",
+   "Unit": "Score",
+   "Latest Year": 2023,
+   "Data Provider": "World Bank",
+   "Data Codes": "GE.EST",
+   "Last Access": "2026-04-30",
+   "URL": "https://databank.worldbank.org/source/worldwide-governance-indicators"
+  },
+  {
+   "Code": "CI_04b",
+   "Variable": "Political Stability And Abscence Of Violence And Terror",
+   "Type": "Indicator",
+   "Unit": "Score",
+   "Latest Year": 2023,
+   "Data Provider": "World Bank",
+   "Data Codes": "PV.EST",
+   "Last Access": "2026-04-30",
+   "URL": "https://databank.worldbank.org/source/worldwide-governance-indicators"
+  },
+  {
+   "Code": "C_03",
+   "Variable": "Health Care Capacities",
+   "Type": "Component",
+   "Unit": null,
+   "Latest Year": null,
+   "Data Provider": "Own Calculations",
+   "Data Codes": "Geometric Mean Of CI_05, CI_06 And CI_07",
+   "Last Access": null,
+   "URL": null
+  },
+  {
+   "Code": "CI_05",
+   "Variable": "Personnel Capacities",
+   "Type": "Domain",
+   "Unit": null,
+   "Latest Year": null,
+   "Data Provider": "Own Calculations",
+   "Data Codes": "Geometric Mean Of CI_05a And CI_05b",
+   "Last Access": null,
+   "URL": null
+  },
+  {
+   "Code": "CI_05a",
+   "Variable": "Medical Doctors And Practitioners",
+   "Type": "Indicator",
+   "Unit": "Persons per 1'000 Persons",
+   "Latest Year": 2023,
+   "Data Provider": "World Health Organization / World Bank",
+   "Data Codes": "5315 / SP.POP.TOTL",
+   "Last Access": "2026-04-30",
+   "URL": "https://www.who.int/data/gho; https://databank.worldbank.org/source/world-development-indicators"
+  },
+  {
+   "Code": "CI_05b",
+   "Variable": "Nurses And Midwives",
+   "Type": "Indicator",
+   "Unit": "Persons per 1'000 Persons",
+   "Latest Year": 2023,
+   "Data Provider": "World Health Organization / World Bank",
+   "Data Codes": "5320 / SP.POP.TOTL",
+   "Last Access": "2026-04-30",
+   "URL": "https://www.who.int/data/gho; https://databank.worldbank.org/source/world-development-indicators"
+  },
+  {
+   "Code": "CI_06",
+   "Variable": "Structural Capacities",
+   "Type": "Domain",
+   "Unit": null,
+   "Latest Year": null,
+   "Data Provider": "Own Calculations",
+   "Data Codes": "Geometric Mean Of CI_06a And CI_06b",
+   "Last Access": null,
+   "URL": null
+  },
+  {
+   "Code": "CI_06a",
+   "Variable": "Hospital Beds",
+   "Type": "Indicator",
+   "Unit": "Units per 1'000 Persons",
+   "Latest Year": 2023,
+   "Data Provider": "World Health Organization / World Bank",
+   "Data Codes": "97 / SP.POP.TOTL",
+   "Last Access": "2026-04-30",
+   "URL": "https://www.who.int/data/gho; https://databank.worldbank.org/source/world-development-indicators"
+  },
+  {
+   "Code": "CI_06b",
+   "Variable": "Current Health Expenditures per Capita",
+   "Type": "Indicator",
+   "Unit": "USD PPP per Capita",
+   "Latest Year": 2023,
+   "Data Provider": "World Bank",
+   "Data Codes": "(SH.XPD.CHEX.PC.CD * NY.GDP.MKTP.CD) / PA.NUS.PPP / SP.POP.TOTL",
+   "Last Access": "2026-04-30",
+   "URL": "https://databank.worldbank.org/source/world-development-indicators"
+  },
+  {
+   "Code": "CI_07",
+   "Variable": "Vulnerabale Groups",
+   "Type": "Domain",
+   "Unit": null,
+   "Latest Year": null,
+   "Data Provider": "Own Calculations",
+   "Data Codes": "Geometric Mean Of CI_07a And CI_07b",
+   "Last Access": null,
+   "URL": null
+  },
+  {
+   "Code": "CI_07a",
+   "Variable": "Maternal Mortality Rate",
+   "Type": "Indicator",
+   "Unit": "Deaths per 100'000 Births",
+   "Latest Year": 2023,
+   "Data Provider": "United Nations Development Program",
+   "Data Codes": "mmr",
+   "Last Access": "2023-04-30",
+   "URL": "https://hdr.undp.org/data-center"
+  },
+  {
+   "Code": "CI_07b",
+   "Variable": "U5 Child Mortality Rate",
+   "Type": "Indicator",
+   "Unit": "Deaths per 100'000 Births",
+   "Latest Year": 2023,
+   "Data Provider": "World Bank",
+   "Data Codes": "SH.DYN.MORT",
+   "Last Access": "2023-04-30",
+   "URL": "https://databank.worldbank.org/source/world-development-indicators"
+  },
+  {
+   "Code": "A",
+   "Variable": "Lack Of Adaptive Capacities",
+   "Type": "Dimension",
+   "Unit": null,
+   "Latest Year": null,
+   "Data Provider": "Own Calculations",
+   "Data Codes": "Geometric Mean Of A_01, A_02 And A_03",
+   "Last Access": null,
+   "URL": null
+  },
+  {
+   "Code": "A_01",
+   "Variable": "Research And Educaction",
+   "Type": "Component",
+   "Unit": null,
+   "Latest Year": null,
+   "Data Provider": "Own Calculations",
+   "Data Codes": "Geometric Mean Of AI_01 And AI_02",
+   "Last Access": null,
+   "URL": null
+  },
+  {
+   "Code": "AI_01",
+   "Variable": "Education Dimension",
+   "Type": "Domain",
+   "Unit": null,
+   "Latest Year": null,
+   "Data Provider": "Own Calculations",
+   "Data Codes": "Geometric Mean Of AI_01a, AI_01b And AI_01c",
+   "Last Access": null,
+   "URL": null
+  },
+  {
+   "Code": "AI_01a",
+   "Variable": "Government Expenditure On Primary And Secondary Education Per Capita",
+   "Type": "Indicator",
+   "Unit": "USD PPP per Capita",
+   "Latest Year": 2024,
+   "Data Provider": "UNESCO Institute for Statistics",
+   "Data Codes": "XGDP_1_FSGOV + XGDP_2T3_FSGOV",
+   "Last Access": "2026-04-30",
+   "URL": "http://data.uis.unesco.org/"
+  },
+  {
+   "Code": "AI_01b",
+   "Variable": "Number Of Teachers In Primary And Secondary Education",
+   "Type": "Indicator",
+   "Unit": "Persons per 1'000 Students",
+   "Latest Year": 2024,
+   "Data Provider": "UNESCO Institute for Statistics",
+   "Data Codes": "(20162 + 20182) / (20062 + 20082) / 1000)",
+   "Last Access": "2026-04-30",
+   "URL": "http://data.uis.unesco.org/"
+  },
+  {
+   "Code": "AI_01c",
+   "Variable": "Gross Enrolment Rate In Primary And Secondary Education",
+   "Type": "Indicator",
+   "Unit": "Rate",
+   "Latest Year": 2024,
+   "Data Provider": "UNESCO Institute for Statistics",
+   "Data Codes": "GER_1T3",
+   "Last Access": "2026-04-30",
+   "URL": "http://data.uis.unesco.org/"
+  },
+  {
+   "Code": "AI_02",
+   "Variable": "Research Dimension",
+   "Type": "Domain",
+   "Unit": null,
+   "Latest Year": null,
+   "Data Provider": "Own Calculations",
+   "Data Codes": "Geometric Mean Of AI_02a, AI_02b And AI_02c",
+   "Last Access": null,
+   "URL": null
+  },
+  {
+   "Code": "AI_02a",
+   "Variable": "Government Expenditure On Research And Development Per Capita",
+   "Type": "Indicator",
+   "Unit": "USD PPP per Capita",
+   "Latest Year": 2023,
+   "Data Provider": "UNESCO Institute for Statistics / World Bank",
+   "Data Codes": "20600 / SP.POP.TOTL",
+   "Last Access": "2026-04-30",
+   "URL": "http://data.uis.unesco.org/; https://databank.worldbank.org/source/world-development-indicators"
+  },
+  {
+   "Code": "AI_02b",
+   "Variable": "Personnel In Research And Development",
+   "Type": "Indicator",
+   "Unit": "Persons per 1'000 Persons",
+   "Latest Year": 2023,
+   "Data Provider": "UNESCO Institute for Statistics",
+   "Data Codes": "RESDEN_INHAB_TFTE",
+   "Last Access": "2026-04-30",
+   "URL": "http://data.uis.unesco.org/"
+  },
+  {
+   "Code": "AI_02c",
+   "Variable": "Gross Enrolment Rate In Tertiary Education",
+   "Type": "Indicator",
+   "Unit": "Rate",
+   "Latest Year": 2023,
+   "Data Provider": "World Bank",
+   "Data Codes": "SE.TER.ENRR",
+   "Last Access": "2026-04-30",
+   "URL": "https://databank.worldbank.org/source/world-development-indicators"
+  },
+  {
+   "Code": "A_02",
+   "Variable": "Long-Term Health And Deprivation Effects",
+   "Type": "Component",
+   "Unit": null,
+   "Latest Year": null,
+   "Data Provider": "Own Calculations",
+   "Data Codes": "Gemetric Mean OF AI_03 And AI_04",
+   "Last Access": null,
+   "URL": null
+  },
+  {
+   "Code": "AI_03",
+   "Variable": "Long-Term Deprivative Effects",
+   "Type": "Domain",
+   "Unit": null,
+   "Latest Year": null,
+   "Data Provider": "Own Calculations",
+   "Data Codes": "Geometric Mean Of AI_03a, AI_03b And AI_03c",
+   "Last Access": null,
+   "URL": null
+  },
+  {
+   "Code": "AI_03a",
+   "Variable": "Risk Due To Unsafe Water And Sanitation Sources",
+   "Type": "Indicator",
+   "Unit": "Disability-Adjusted Years Of Lost Life",
+   "Latest Year": 2023,
+   "Data Provider": "Institute for Health Metrics and Evaluation Global Burden Of Disease Study",
+   "Data Codes": "Measure: Disability-Adjusted Years Of Lost Life - Risk: 'Unsafe Water, Sanitation and Handwashing'",
+   "Last Access": "2026-04-30",
+   "URL": "https://vizhub.healthdata.org/gbd-results/"
+  },
+  {
+   "Code": "AI_03b",
+   "Variable": "Risk Due To Particulate Matter Air Pollution",
+   "Type": "Indicator",
+   "Unit": "Disability-Adjusted Years Of Lost Life",
+   "Latest Year": 2023,
+   "Data Provider": "Institute for Health Metrics and Evaluation Global Burden Of Disease Study",
+   "Data Codes": "Measure: Disability-Adjusted Years Of Lost Life - Risk: 'Particulate Matter Pollution'",
+   "Last Access": "2026-04-30",
+   "URL": "https://vizhub.healthdata.org/gbd-results/"
+  },
+  {
+   "Code": "AI_03c",
+   "Variable": "Risk Due To Child And Maternal Malnutrition",
+   "Type": "Indicator",
+   "Unit": "Disability-Adjusted Years Of Lost Life",
+   "Latest Year": 2023,
+   "Data Provider": "Institute for Health Metrics and Evaluation Global Burden Of Disease Study",
+   "Data Codes": "Measure: Disability-Adjusted Years Of Lost Life - Risk: 'Child and Maternal Malnutrition'",
+   "Last Access": "2026-04-30",
+   "URL": "https://vizhub.healthdata.org/gbd-results/"
+  },
+  {
+   "Code": "AI_04",
+   "Variable": "Long-Term Health Effects",
+   "Type": "Domain",
+   "Unit": null,
+   "Latest Year": null,
+   "Data Provider": "Own Calculations",
+   "Data Codes": "Geometric Mean Of AI_04a, AI_04b And AI_04c",
+   "Last Access": null,
+   "URL": null
+  },
+  {
+   "Code": "AI_04a",
+   "Variable": "Percentage Of Children With Third DTP Dosage",
+   "Type": "Indicator",
+   "Unit": "Percent",
+   "Latest Year": 2023,
+   "Data Provider": "World Health Organization",
+   "Data Codes": "WHS4_100",
+   "Last Access": "2026-04-30",
+   "URL": "https://www.who.int/data/gho"
+  },
+  {
+   "Code": "AI_04b",
+   "Variable": "Percentage Of Children With Third Polio Dosage",
+   "Type": "Indicator",
+   "Unit": "Percent",
+   "Latest Year": 2023,
+   "Data Provider": "World Health Organization",
+   "Data Codes": "WHS4_544",
+   "Last Access": "2026-04-30",
+   "URL": "https://www.who.int/data/gho"
+  },
+  {
+   "Code": "AI_04c",
+   "Variable": "Percentage Of Children With Second Measles Dosage",
+   "Type": "Indicator",
+   "Unit": "Percent",
+   "Latest Year": 2023,
+   "Data Provider": "World Health Organization",
+   "Data Codes": "MCV2",
+   "Last Access": "2026-04-30",
+   "URL": "https://www.who.int/data/gho"
+  },
+  {
+   "Code": "A_03",
+   "Variable": "Investment Capacities",
+   "Type": "Component",
+   "Unit": null,
+   "Latest Year": null,
+   "Data Provider": "Own Calculations",
+   "Data Codes": "Geometric Mean Of AI_05a And AI_05b",
+   "Last Access": null,
+   "URL": null
+  },
+  {
+   "Code": "AI_05a",
+   "Variable": "Gross Fixed Capital Formation Per Capita",
+   "Type": "Indicator",
+   "Unit": "USD PPP per Capita",
+   "Latest Year": 2024,
+   "Data Provider": "World Bank",
+   "Data Codes": "NE.GDI.FTOT.CD / SP.POP.TOTL (Linearly Weighted 5-Year Moving Average With Higher Weight On Recent Years)",
+   "Last Access": "2026-04-30",
+   "URL": "https://databank.worldbank.org/source/world-development-indicators"
+  },
+  {
+   "Code": "AI_05b",
+   "Variable": "General Consumer Price Instability",
+   "Type": "Indicator",
+   "Unit": "Rate",
+   "Latest Year": 2025,
+   "Data Provider": "International Monetary Fund",
+   "Data Codes": "Average Consumer Price Inflation Rate (Linearly Weighted 5-Year Moving Average With Higher Weight On Recent Years)",
+   "Last Access": "2026-04-30",
+   "URL": "https://www.imf.org/external/datamapper/PCPIPCH@WEO/OEMDC/ADVEC/WEOWORLD"
+  }
+ ],
+ "_countries": {
+  "multi_unit": [
+   [
+    "AUS",
+    "Ashmore and Cartier Islands; Australia; Indian Ocean Territories"
+   ]
+  ]
+ },
+ "_latest_year": 2026,
+ "_source": {
+  "package_metadata_modified": "2026-09-23T06:13:35.150036",
+  "trend_csv": {
+   "url": "https://data.humdata.org/dataset/1efb6ee7-051a-440f-a2cf-e652fecccf73/resource/3a2320fa-41b4-4dda-a847-3f397d865378/download/worldriskindex-trend.csv",
+   "file": "worldriskindex-trend.csv",
+   "sha256": "750cabad9ddbd01365b9eaf030d6ccaa8ca39ce0152b50669d90038185867880",
+   "size": 7388728,
+   "last_modified": "2026-09-23T06:06:56.496053"
+  },
+  "archive_csv": {
+   "url": "https://data.humdata.org/dataset/1efb6ee7-051a-440f-a2cf-e652fecccf73/resource/9dd7ca94-94fe-473a-9f53-277bf6544df1/download/worldriskindex-datasets.zip",
+   "file": "worldriskindex-datasets.zip",
+   "sha256": "8a9344b24cfa18318f357403bf8732209f1f371c1a44a6ed2bf82a4f25ab6eda",
+   "size": 2775065,
+   "last_modified": "2026-09-23T06:07:25.131977"
+  },
+  "meta_xlsx": {
+   "url": "https://data.humdata.org/dataset/1efb6ee7-051a-440f-a2cf-e652fecccf73/resource/6aca2f09-ab01-4ff7-a17d-8cac9686cbba/download/worldriskindex-meta.xlsx",
+   "file": "worldriskindex-meta.xlsx",
+   "sha256": "b6693a6f1623dda8f673b10ac7d9b6e6f8dd047bce8e4dc10306c5d6229581d0",
+   "size": 41637,
+   "last_modified": "2026-09-23T06:06:32.210899"
+  }
+ }
+}

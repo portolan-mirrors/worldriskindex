@@ -1,0 +1,52 @@
+{
+  "version": 8,
+  "name": "WorldRiskIndex trend: Change in the WorldRiskIndex since 2000",
+  "metadata": {
+    "portolan:collection": "trend",
+    "description": "Latest-year W minus the 2000 W of the same longitudinal series, in index points. Teal: risk fell, red: risk rose."
+  },
+  "sources": {
+    "trend": {
+      "type": "vector",
+      "url": "pmtiles://../trend.pmtiles",
+      "attribution": "WorldRiskIndex by Bündnis Entwicklung Hilft and the Institute for International Law of Peace and Armed Conflict (IFHV), Ruhr University Bochum, CC BY 4.0. Country polygons: Natural Earth"
+    }
+  },
+  "layers": [
+    {
+      "id": "change-since-2000",
+      "type": "fill",
+      "source": "trend",
+      "source-layer": "trend",
+      "paint": {
+        "fill-color": [
+          "step",
+          [
+            "get",
+            "W_change_2000"
+          ],
+          "#018571",
+          -2.0,
+          "#80cdc1",
+          -0.5,
+          "#f5f5f5",
+          0.5,
+          "#f4a582",
+          2.0,
+          "#ca0020"
+        ],
+        "fill-opacity": 0.85
+      }
+    },
+    {
+      "id": "change-since-2000-outline",
+      "type": "line",
+      "source": "trend",
+      "source-layer": "trend",
+      "paint": {
+        "line-color": "rgba(60,60,60,0.45)",
+        "line-width": 0.4
+      }
+    }
+  ]
+}

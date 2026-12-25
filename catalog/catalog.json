@@ -2,16 +2,24 @@
   "type": "Catalog",
   "stac_version": "1.1.0",
   "stac_extensions": [
-    "https://schemas.portolan-sdi.org/portolan/v0.2.0/schema.json"
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
   ],
-  "id": "example-catalog",
-  "title": "Example Catalog",
-  "description": "TODO(setup): one or two sentences saying what this catalog holds, who produced the data, and who it is for. A person and an agent both read this first.",
+  "id": "worldriskindex",
+  "title": "WorldRiskIndex",
+  "description": "Mirror of the WorldRiskIndex of [Bündnis Entwicklung Hilft](https://weltrisikobericht.de/worldriskreport/) and [IFHV](https://www.ifhv.de/publications/world-risk-report), Ruhr University Bochum: a disaster risk score for 193 countries from exposure to natural hazards and societal vulnerability, with every component and indicator. The trend data and the archive of stand-alone yearly datasets, joined to Natural Earth country polygons, as GeoParquet with PMTiles and map styles. Converted from the [HDX record](https://data.humdata.org/dataset/worldriskindex) with values unchanged, under CC BY 4.0. Start with the [agent guide](AGENTS.md).",
+  "updated": "2026-12-25T04:53:40Z",
   "links": [
     {
       "rel": "root",
       "href": "./catalog.json",
-      "type": "application/json"
+      "type": "application/json",
+      "title": "WorldRiskIndex"
+    },
+    {
+      "rel": "self",
+      "href": "https://data.source.coop/portolan-mirrors/worldriskindex/catalog.json",
+      "type": "application/json",
+      "title": "WorldRiskIndex"
     },
     {
       "rel": "describedby",
@@ -26,14 +34,64 @@
       "title": "Catalog agent guide"
     },
     {
+      "rel": "icon",
+      "href": "./_assets/icon.png",
+      "type": "image/png",
+      "title": "Five risk classes over a globe outline (not a producer logo)"
+    },
+    {
+      "rel": "via",
+      "href": "https://data.humdata.org/dataset/worldriskindex",
+      "type": "text/html",
+      "title": "WorldRiskIndex on the Humanitarian Data Exchange (original source)"
+    },
+    {
+      "rel": "license",
+      "href": "https://creativecommons.org/licenses/by/4.0/",
+      "type": "text/html",
+      "title": "Creative Commons Attribution 4.0 International (CC BY 4.0)"
+    },
+    {
+      "rel": "related",
+      "href": "https://data.source.coop/portolan-mirrors/global-drought-hazard/catalog.json",
+      "type": "application/json",
+      "title": "Global Drought Hazard (IFHV), a sibling Portolan catalog"
+    },
+    {
+      "rel": "child",
+      "href": "./trend/collection.json",
+      "type": "application/json",
+      "title": "WorldRiskIndex trend data (longitudinal)"
+    },
+    {
+      "rel": "child",
+      "href": "./archive/collection.json",
+      "type": "application/json",
+      "title": "WorldRiskIndex data archive (stand-alone yearly datasets)"
+    },
+    {
+      "rel": "alternate",
+      "href": "https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/worldriskindex/catalog.json",
+      "type": "text/html",
+      "title": "WorldRiskIndex in the Portolan data browser"
+    },
+    {
       "rel": "vcs",
-      "href": "https://github.com/TODO(setup)",
+      "href": "https://github.com/portolan-mirrors/worldriskindex",
+      "type": "text/html",
       "title": "Source repository"
     },
     {
       "rel": "issues",
-      "href": "https://github.com/TODO(setup)/issues",
+      "href": "https://github.com/portolan-mirrors/worldriskindex/issues",
+      "type": "text/html",
       "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/portolan-mirrors/worldriskindex",
+      "type": "text/html",
+      "title": "Hosting page on Source Cooperative"
     }
   ]
 }

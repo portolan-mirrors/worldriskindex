@@ -1,0 +1,52 @@
+{
+  "version": 8,
+  "name": "WorldRiskIndex archive: WorldRiskIndex 2020 (stand-alone dataset)",
+  "metadata": {
+    "portolan:collection": "archive",
+    "description": "W of the stand-alone 2020 dataset in the WorldRiskReport 2026 classes."
+  },
+  "sources": {
+    "archive": {
+      "type": "vector",
+      "url": "pmtiles://../archive.pmtiles",
+      "attribution": "WorldRiskIndex by Bündnis Entwicklung Hilft and the Institute for International Law of Peace and Armed Conflict (IFHV), Ruhr University Bochum, CC BY 4.0. Country polygons: Natural Earth"
+    }
+  },
+  "layers": [
+    {
+      "id": "worldriskindex-2020",
+      "type": "fill",
+      "source": "archive",
+      "source-layer": "archive",
+      "paint": {
+        "fill-color": [
+          "step",
+          [
+            "get",
+            "W_2020"
+          ],
+          "#feebe2",
+          2.08,
+          "#fbb4b9",
+          3.36,
+          "#f768a1",
+          6.32,
+          "#c51b8a",
+          13.73,
+          "#7a0177"
+        ],
+        "fill-opacity": 0.85
+      }
+    },
+    {
+      "id": "worldriskindex-2020-outline",
+      "type": "line",
+      "source": "archive",
+      "source-layer": "archive",
+      "paint": {
+        "line-color": "rgba(60,60,60,0.45)",
+        "line-width": 0.4
+      }
+    }
+  ]
+}

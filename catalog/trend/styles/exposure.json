@@ -1,0 +1,52 @@
+{
+  "version": 8,
+  "name": "WorldRiskIndex trend: Exposure, latest year",
+  "metadata": {
+    "portolan:collection": "trend",
+    "description": "Exposure (E) to earthquakes, tsunamis, coastal and riverine floods, cyclones, droughts and sea level rise, in the WorldRiskReport 2026 classes."
+  },
+  "sources": {
+    "trend": {
+      "type": "vector",
+      "url": "pmtiles://../trend.pmtiles",
+      "attribution": "WorldRiskIndex by Bündnis Entwicklung Hilft and the Institute for International Law of Peace and Armed Conflict (IFHV), Ruhr University Bochum, CC BY 4.0. Country polygons: Natural Earth"
+    }
+  },
+  "layers": [
+    {
+      "id": "exposure",
+      "type": "fill",
+      "source": "trend",
+      "source-layer": "trend",
+      "paint": {
+        "fill-color": [
+          "step",
+          [
+            "get",
+            "E"
+          ],
+          "#eff3ff",
+          0.23,
+          "#bdd7e7",
+          0.75,
+          "#6baed6",
+          2.14,
+          "#3182bd",
+          8.77,
+          "#08519c"
+        ],
+        "fill-opacity": 0.85
+      }
+    },
+    {
+      "id": "exposure-outline",
+      "type": "line",
+      "source": "trend",
+      "source-layer": "trend",
+      "paint": {
+        "line-color": "rgba(60,60,60,0.45)",
+        "line-width": 0.4
+      }
+    }
+  ]
+}

@@ -1,97 +1,66 @@
-# Portolan Catalog Template
+# WorldRiskIndex: Portolan mirror
 
-A starting point for a [Portolan](https://www.portolan-sdi.org/) catalog whose
-metadata lives in git. Click **Use this template**, work through
-[SETUP.md](SETUP.md), and you have a repository whose CI validates every change
-before it publishes.
+A [Portolan](https://www.portolan-sdi.org/) catalog of the WorldRiskIndex of
+[Bündnis Entwicklung Hilft](https://weltrisikobericht.de/worldriskreport/) and the
+[Institute for International Law of Peace and Armed Conflict (IFHV)](https://www.ifhv.de/publications/world-risk-report),
+Ruhr University Bochum, as GeoParquet country polygons with PMTiles map tiles, data-driven
+styles and documentation.
 
-**`catalog/` is the published catalog.** Everything in it is published.
-Everything outside it never is. That boundary is the whole publish contract,
-and `tools/publish.py` has no flag or config key that widens it.
+- Catalog: <https://data.source.coop/portolan-mirrors/worldriskindex/catalog.json>
+- Hosting page: <https://source.coop/portolan-mirrors/worldriskindex>
+- Data browser: <https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/worldriskindex/catalog.json>
+- Source: [WorldRiskIndex on HDX](https://data.humdata.org/dataset/worldriskindex)
+- Request: [portolan-data#61](https://github.com/portolan-sdi/portolan-data/issues/61)
+- Contact: nissim@radiant.earth
 
-## Three kinds of file
-
-| Kind | Where | Example |
-|---|---|---|
-| Tracked and published | inside `catalog/` | STAC JSON, `README.md`, `AGENTS.md`, thumbnails, logos |
-| Tracked, never published | outside `catalog/` | `tools/`, `tests/`, `docs/`, this README, `catalog.publish.yaml` |
-| Neither | gitignored | GeoParquet, COGs, PMTiles, credentials |
-
-The data lives in object storage next to the published metadata. The
-repository references it by URL and never stores it.
-
-## Layout
-
-| Path | What it is |
+| Collection | What it holds |
 |---|---|
-| `catalog/` | The published tree, synced 1:1 to object storage |
-| `catalog.publish.yaml` | Where it publishes, and under what public URL |
-| `tools/publish.py` | The sync. Dry run by default |
-| `tools/upload_data.py` | The data upload. Dry run by default |
-| `tests/` | The gates CI runs on every pull request |
-| `docs/conformance.md` | Any validator finding this catalog accepts, and why |
-| `SETUP.md` | The checklist. Delete it when you are done |
+| `trend` | the longitudinal dataset, every country and year with the index, its components and indicators |
+| `archive` | the stand-alone yearly datasets from IFHV's CSV data archive, with each file's methodology and notes |
 
-## Publish
-
-```bash
-python3 tools/publish.py            # dry run: what would change
-python3 tools/publish.py --confirm  # upload; needs AWS credentials
-```
-
-It never deletes. Removing a file from `catalog/` does not unpublish it, so
-delete the object yourself if that is what you meant.
-
-## Upload the data
-
-The data is too large for git, so it lives outside `catalog/`.
-`tools/upload_data.py` carries it to the same bucket prefix. Set `data_dir` in
-`catalog.publish.yaml` to the directory that holds it.
-
-```bash
-python3 tools/upload_data.py            # dry run: what would change
-python3 tools/upload_data.py --confirm  # upload; needs AWS credentials
-```
-
-Both scripts share one set of rules. `upload_data.py` imports the sentinel
-guard, the content types, the change detection, and the upload pool from
-`publish.py`. It changes one thing, the directory it walks. Only the suffixes
-in its allow-list upload, so staged scratch files stay out of the bucket.
-
-## Test
-
-```bash
-python3 tests/run_all.py
-```
-
-| Gate | What it checks |
-|---|---|
-| `test_setup.py` | Template placeholders are all edited, or all untouched |
-| `test_links.py` | Every relative link and asset href resolves |
-| `test_publish.py` | Nothing outside `catalog/` can be uploaded |
-| `test_upload_data.py` | Only staged files with an allowed suffix upload |
-| `test_stac_valid.py` | Valid STAC 1.1.0 and declared extensions, via `stac-node-validator` |
-| `test_conformance.py` | Portolan conformance, via `rashid` |
-
-Both validator gates fail when their tools are absent. CI installs both.
-For local runs, install them first (Node.js 22.12.0 or newer is required):
-
-```bash
-python -m pip install 'rashid>=0.5.2,<0.6.0'
-npm install --global stac-node-validator@2.0.0
-```
-
-## What this template does not decide
-
-How a published catalog points back at the repository that maintains it. Three
-encodings are in use across real catalogs and none is standardized, so this
-template ships none of them rather than freezing one in by default. The
-tradeoffs are in
-[portolan-spec#145](https://github.com/portolan-sdi/portolan-spec/issues/145)
-and in the
-[git-backed catalogs guidance](https://github.com/portolan-sdi/portolan-spec/blob/main/specs/best-practices/git-backed-catalogs.md).
+The indicator dictionary from IFHV's metadata XLSX is in the
+[trend README](catalog/trend/README.md#indicator-dictionary). The sibling
+[Global Drought Hazard](https://source.coop/portolan-mirrors/global-drought-hazard) mirror holds
+the IFHV drought rasters behind the drought exposure indicators.
 
 ## License
 
-Apache-2.0, covering the tooling in this repository. The data you catalog
-carries its own license, which belongs in `catalog/README.md`.
+The data is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The
+producers state on the [WorldRiskReport page](https://weltrisikobericht.de/worldriskreport/):
+"The data of the WorldRiskIndex by Bündnis Entwicklung Hilft and Institute of International
+Law of Peace and Armed Conflict is licensed under a Creative Commons Attribution 4.0
+International license (CC BY 4.0)." HDX lists the record as "cc-by" without a version. Cite:
+
+> Bündnis Entwicklung Hilft / IFHV (2026): WorldRiskReport 2026. Berlin: Bündnis Entwicklung Hilft.
+
+The country polygons are [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/)
+1:50m admin 0 countries v5.1.2, in the public domain. The code in this repository is under the
+license in [LICENSE](LICENSE).
+
+## How this mirror stays current
+
+IFHV publishes a new edition once a year, in September or October, and HDX lists the record
+with a 365-day update frequency. The [Sync workflow](.github/workflows/sync.yml) runs every
+Monday with no person or agent involved:
+
+1. **Probe** (one request, about 70 KB): CKAN `package_show` for the record. The id, URL, size
+   and `last_modified` of the seven tracked resources are compared with
+   [`tools/upstream.json`](tools/upstream.json). Almost every week the run stops here.
+2. **Rebuild**, only when a tracked resource changed: `tools/build_data.py` downloads the trend
+   CSV, the CSV data archive and the metadata XLSX (about 10 MB) and rebuilds both collections.
+   Its guards stop the run if the release no longer matches what the docs describe. When a
+   collection's order-independent row hash changed, the GeoParquet the bucket serves is checked
+   against its `file:checksum` and archived as `versions/<date>.parquet` (never overwritten, a
+   `version-*` asset), so each earlier edition stays available. Then the new data and the
+   metadata are uploaded with the portolan-mirrors org OIDC role, and a separate job commits
+   the new metadata.
+3. **New resource**: a resource with a name the mirror does not know fails the run and opens
+   an issue. A person reviews it; nothing is ingested automatically.
+
+A [Docs check](.github/workflows/docs-check.yml) runs every documented query against the bucket
+each week, runs rashid on the published catalog, and opens an issue when either fails.
+
+## Working on it
+
+See [AGENTS.md](AGENTS.md) for the generators, the rebuild commands and the publish path, and
+[docs/conformance.md](docs/conformance.md) for the validator gate.

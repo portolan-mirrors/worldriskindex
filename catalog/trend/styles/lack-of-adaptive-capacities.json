@@ -1,0 +1,52 @@
+{
+  "version": 8,
+  "name": "WorldRiskIndex trend: Lack of adaptive capacities, latest year",
+  "metadata": {
+    "portolan:collection": "trend",
+    "description": "Lack of adaptive capacities (A) in five quintile classes of the latest year. IFHV publishes no classes for A; these are this mirror's."
+  },
+  "sources": {
+    "trend": {
+      "type": "vector",
+      "url": "pmtiles://../trend.pmtiles",
+      "attribution": "WorldRiskIndex by Bündnis Entwicklung Hilft and the Institute for International Law of Peace and Armed Conflict (IFHV), Ruhr University Bochum, CC BY 4.0. Country polygons: Natural Earth"
+    }
+  },
+  "layers": [
+    {
+      "id": "lack-of-adaptive-capacities",
+      "type": "fill",
+      "source": "trend",
+      "source-layer": "trend",
+      "paint": {
+        "fill-color": [
+          "step",
+          [
+            "get",
+            "A"
+          ],
+          "#edf8e9",
+          28.38,
+          "#bae4b3",
+          39.85,
+          "#74c476",
+          48.66,
+          "#31a354",
+          59.02,
+          "#006d2c"
+        ],
+        "fill-opacity": 0.85
+      }
+    },
+    {
+      "id": "lack-of-adaptive-capacities-outline",
+      "type": "line",
+      "source": "trend",
+      "source-layer": "trend",
+      "paint": {
+        "line-color": "rgba(60,60,60,0.45)",
+        "line-width": 0.4
+      }
+    }
+  ]
+}

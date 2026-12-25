@@ -1,0 +1,52 @@
+{
+  "version": 8,
+  "name": "WorldRiskIndex trend: Susceptibility, latest year",
+  "metadata": {
+    "portolan:collection": "trend",
+    "description": "Susceptibility (S) in five quintile classes of the latest year. IFHV publishes no classes for S; these are this mirror's."
+  },
+  "sources": {
+    "trend": {
+      "type": "vector",
+      "url": "pmtiles://../trend.pmtiles",
+      "attribution": "WorldRiskIndex by Bündnis Entwicklung Hilft and the Institute for International Law of Peace and Armed Conflict (IFHV), Ruhr University Bochum, CC BY 4.0. Country polygons: Natural Earth"
+    }
+  },
+  "layers": [
+    {
+      "id": "susceptibility",
+      "type": "fill",
+      "source": "trend",
+      "source-layer": "trend",
+      "paint": {
+        "fill-color": [
+          "step",
+          [
+            "get",
+            "S"
+          ],
+          "#feedde",
+          8.84,
+          "#fdbe85",
+          14.44,
+          "#fd8d3c",
+          21.97,
+          "#e6550d",
+          44.08,
+          "#a63603"
+        ],
+        "fill-opacity": 0.85
+      }
+    },
+    {
+      "id": "susceptibility-outline",
+      "type": "line",
+      "source": "trend",
+      "source-layer": "trend",
+      "paint": {
+        "line-color": "rgba(60,60,60,0.45)",
+        "line-width": 0.4
+      }
+    }
+  ]
+}
